@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web gratuita de tests SCS – Preguntas oficiales del Servicio Canario de la Salud</title>
+  <style>
+    :root{--bg:#0b1020;--card:#111832;--ink:#e9ecf1;--muted:#bac2cf;--accent:#6dd6ff;--good:#1bc47d;--bad:#ff5869}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Inter,Arial,sans-serif;background:linear-gradient(180deg,#0b1020,#0b1020 40%,#0a142a 100%);color:var(--ink)}
+    .container{max-width:980px;margin:0 auto;padding:24px}
+    header{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+    h1{font-size:22px;margin:0;letter-spacing:.3px}
+    .badge{font-size:12px;color:#091022;background:var(--accent);padding:4px 8px;border-radius:999px;font-weight:700}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:18px;box-shadow:0 6px 22px rgba(0,0,0,.25)}
+    .row{display:flex;gap:16px;flex-wrap:wrap}
+    .grow{flex:1 1 520px}
+    .side{flex:1 1 320px}
+    textarea{width:100%;min-height:220px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0e1530;color:var(--ink);padding:12px;font-size:14px;resize:vertical}
+    button{cursor:pointer;border:0;border-radius:12px;padding:10px 14px;font-weight:700}
+    .primary{background:var(--accent);color:#0a1022}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,.15);color:var(--ink)}
+    .danger{background:var(--bad);color:#fff}
+    .success{background:var(--good);color:#001b12}
+    .muted{color:var(--muted);font-size:13px}
+    .qtext{white-space:pre-wrap}
+    .options{display:grid;gap:10px;margin:12px 0}
+    .option{background:#0d1735;border:1px solid rgba(255,255,255,.10);border-radius:12px;padding:10px;display:flex;gap:10px;align-items:flex-start}
+    .option input{margin-top:3px}
+    .pill{display:inline-block;padding:2px 8px;border-radius:999px;background:#0b1e40;color:var(--muted);font-size:12px;margin-left:6px}
+    .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .stat{display:inline-flex;gap:6px;align-items:center;background:#0b1e40;border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:6px 10px}
+    .footer{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+    .toast{padding:10px 12px;border-radius:10px;background:#0b1e40;border:1px solid rgba(255,255,255,.12)}
+    a{color:var(--accent)}
+    .toggle{display:inline-flex;align-items:center;gap:6px}
+    .toggle input{accent-color:var(--accent)}
+    code{background:#0b1e40;padding:2px 6px;border-radius:6px}
+    details.dev{margin-top:16px}
+    details.dev summary{cursor:pointer}
+  </style>
+  <!-- SEO basics -->
+  <meta name="description" content="Web gratuita de tests con preguntas oficiales del Servicio Canario de la Salud (SCS). Practica por categorías A1, A2, C1, C2: Enfermería, Celador/a, Administrativo, Auxiliar, FEA, etc. Guarda tu progreso por categoría sin registrarte.">
+  <meta name="robots" content="index,follow">
+  <meta name="keywords" content="Servicio Canario de la Salud, SCS, oposiciones SCS, tests SCS, preguntas oficiales, simulacros, A1, A2, C1, C2, enfermería, celador, administrativo, auxiliar, FEA">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Web gratuita de tests SCS – Preguntas oficiales del Servicio Canario de la Salud">
+  <meta property="og:description" content="Practica con las preguntas oficiales del SCS por categoría. Tests gratis y progreso guardado en tu navegador.">
+  
+  <!-- Structured data: Website / App -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"SoftwareApplication",
+    "name":"Web gratuita de tests SCS",
+    "applicationCategory":"EducationalApplication",
+    "operatingSystem":"Any",
+    "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
+    "description":"Practica gratis con preguntas oficiales del Servicio Canario de la Salud por categoría."
+  }
+  </script>
+  
+  <!-- Structured data: FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "mainEntity":[
+      {"@type":"Question","name":"¿Las preguntas son oficiales?","acceptedAnswer":{"@type":"Answer","text":"Sí. La web permite cargar bancos oficiales publicados por el SCS. Puedes usar archivos JSON por categoría o pegar el repertorio con formato tipo test."}},
+      {"@type":"Question","name":"¿Tengo que registrarme?","acceptedAnswer":{"@type":"Answer","text":"No. El progreso se guarda en cookies locales por categoría; no se envía información a ningún servidor."}},
+      {"@type":"Question","name":"¿Puedo practicar varias categorías?","acceptedAnswer":{"@type":"Answer","text":"Sí. Cada archivo/categoría tiene su propia cookie (scs_mastered_<archivo.json>) para no mezclar progresos."}}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Web gratuita de tests SCS <span class="badge">beta</span></h1>
+        <p class="muted" style="margin:.3rem 0 0">Practica con las <strong>preguntas oficiales del Servicio Canario de la Salud</strong> por categorías (A1, A2, C1, C2). Progreso guardado en tu navegador.</p>
+      </div>
+      <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap">
+        <label class="toggle" for="selCategory" style="gap:8px"><span class="muted">Categoría:</span>
+          <select id="selCategory" style="background:#0b1e40;color:var(--ink);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:6px 10px">
+            <option value="">— elige categoría —</option>
+            <!-- A1 Sanitario (FEA) -->
+            <optgroup label="A1 – Sanitario (FEA)">
+              <option value="A1-fea-alergologia.json">A1 – FEA Alergología</option>
+              <option value="A1-fea-analisis-clinicos.json">A1 – FEA Análisis Clínicos</option>
+              <option value="A1-fea-anatomia-patologica.json">A1 – FEA Anatomía Patológica</option>
+              <option value="A1-fea-anestesiologia-reanimacion.json">A1 – FEA Anestesiología y Reanimación</option>
+              <option value="A1-fea-angiologia-cirugia-vascular.json">A1 – FEA Angiología y Cirugía Vascular</option>
+              <option value="A1-fea-aparato-digestivo.json">A1 – FEA Aparato Digestivo</option>
+              <option value="A1-fea-bioquimica-clinica.json">A1 – FEA Bioquímica Clínica</option>
+              <option value="A1-fea-cardiologia.json">A1 – FEA Cardiología</option>
+              <option value="A1-fea-cirugia-cardiovascular.json">A1 – FEA Cirugía Cardiovascular</option>
+              <option value="A1-fea-cirugia-general-aparato-digestivo.json">A1 – FEA Cirugía General y A. Digestivo</option>
+              <option value="A1-fea-cirugia-plastica-estetica-reparadora.json">A1 – FEA Cirugía Plástica, Estética y Reparadora</option>
+              <option value="A1-fea-cirugia-oral-maxilofacial.json">A1 – FEA Cirugía Oral y Maxilofacial</option>
+              <option value="A1-fea-cirugia-ortopedica-traumatologia.json">A1 – FEA Cirugía Ortopédica y Traumatología</option>
+              <option value="A1-fea-cirugia-pediatrica.json">A1 – FEA Cirugía Pediátrica</option>
+              <option value="A1-fea-cirugia-toracica.json">A1 – FEA Cirugía Torácica</option>
+              <option value="A1-fea-dermatologia-mq-venereologia.json">A1 – FEA Dermatología M‑Q y Venereología</option>
+              <option value="A1-fea-endocrinologia-nutricion.json">A1 – FEA Endocrinología y Nutrición</option>
+              <option value="A1-fea-farmacologia-clinica.json">A1 – FEA Farmacología Clínica</option>
+              <option value="A1-fea-farmacia-hospitalaria.json">A1 – FEA Farmacia Hospitalaria</option>
+              <option value="A1-fea-geriatria.json">A1 – FEA Geriatría</option>
+              <option value="A1-fea-hematologia-hemoterapia.json">A1 – FEA Hematología y Hemoterapia</option>
+              <option value="A1-fea-medicina-trabajo.json">A1 – FEA Medicina del Trabajo</option>
+              <option value="A1-fea-medicina-fisica-rehabilitacion.json">A1 – FEA Medicina Física y Rehabilitación</option>
+              <option value="A1-fea-medicina-familiar-comunitaria.json">A1 – FEA Medicina Familiar y Comunitaria</option>
+              <option value="A1-fea-medicina-intensiva.json">A1 – FEA Medicina Intensiva</option>
+              <option value="A1-fea-medicina-interna.json">A1 – FEA Medicina Interna</option>
+              <option value="A1-fea-medicina-nuclear.json">A1 – FEA Medicina Nuclear</option>
+              <option value="A1-fea-medicina-preventiva-salud-publica.json">A1 – FEA Medicina Preventiva y Salud Pública</option>
+              <option value="A1-fea-microbiologia-parasitologia.json">A1 – FEA Microbiología y Parasitología</option>
+              <option value="A1-fea-nefrologia.json">A1 – FEA Nefrología</option>
+              <option value="A1-fea-neumologia.json">A1 – FEA Neumología</option>
+              <option value="A1-fea-neurocirugia.json">A1 – FEA Neurocirugía</option>
+              <option value="A1-fea-neurofisiologia-clinica.json">A1 – FEA Neurofisiología Clínica</option>
+              <option value="A1-fea-neurologia.json">A1 – FEA Neurología</option>
+              <option value="A1-fea-obstetricia-ginecologia.json">A1 – FEA Obstetricia y Ginecología</option>
+              <option value="A1-fea-oncologia-medica.json">A1 – FEA Oncología Médica</option>
+              <option value="A1-fea-oncologia-radioterapica.json">A1 – FEA Oncología Radioterápica</option>
+              <option value="A1-fea-otorrinolaringologia.json">A1 – FEA Otorrinolaringología</option>
+              <option value="A1-fea-pediatria-areas-especificas.json">A1 – FEA Pediatría y Áreas Específicas</option>
+              <option value="A1-fea-psicologia-clinica.json">A1 – FEA Psicología Clínica</option>
+              <option value="A1-fea-psiquiatria.json">A1 – FEA Psiquiatría</option>
+              <option value="A1-fea-radiodiagnostico.json">A1 – FEA Radiodiagnóstico</option>
+              <option value="A1-fea-radiofisica-hospitalaria.json">A1 – FEA Radiofísica Hospitalaria</option>
+              <option value="A1-fea-reumatologia.json">A1 – FEA Reumatología</option>
+              <option value="A1-fea-urologia.json">A1 – FEA Urología</option>
+            </optgroup>
+            <optgroup label="A1 – Sanitario (varias categorías)">
+              <option value="A1-medica-admision-documentacion.json">A1 – Médica/o de Admisión y Documentación</option>
+              <option value="A1-medico-familia.json">A1 – Médica/o de Familia</option>
+              <option value="A1-medico-urgencia-hospitalaria.json">A1 – Médica/o de Urgencia Hospitalaria</option>
+              <option value="A1-odontoestomatologia.json">A1 – Odontoestomatología</option>
+              <option value="A1-pediatra-equipo-atencion-primaria.json">A1 – Pediatra de Equipo de Atención Primaria</option>
+              <option value="A1-tecnico-salud-publica.json">A1 – Técnica/o de Salud Pública</option>
+            </optgroup>
+            <optgroup label="A1 – Gestión y Servicios">
+              <option value="A1-grupo-tecnico-funcion-administrativa.json">A1 – Grupo Técnico de la Función Administrativa</option>
+              <option value="A1-ingenieria-superior.json">A1 – Ingeniera/o Superior</option>
+              <option value="A1-titulado-superior.json">A1 – Técnica/o Titulada/o Superior</option>
+              <option value="A1-titulado-superior-ade.json">A1 – Técnica/o Titulada/o Superior (ADE)</option>
+              <option value="A1-titulado-superior-biologia.json">A1 – Técnica/o Titulada/o Superior (Biología)</option>
+              <option value="A1-titulado-superior-economico.json">A1 – Técnica/o Titulada/o Superior (Económico)</option>
+              <option value="A1-titulado-superior-informatica.json">A1 – Técnica/o Titulada/o Superior (Informática)</option>
+              <option value="A1-titulado-superior-juridico.json">A1 – Técnica/o Titulada/o Superior (Jurídico)</option>
+              <option value="A1-titulado-superior-psicologia.json">A1 – Técnica/o Titulada/o Superior (Psicología)</option>
+            </optgroup>
+            <optgroup label="A2 – Sanitario">
+              <option value="A2-enfermeria.json">A2 – Enfermera/o</option>
+              <option value="A2-fisioterapia.json">A2 – Fisioterapeuta</option>
+              <option value="A2-logopedia.json">A2 – Logopeda</option>
+              <option value="A2-matron.json">A2 – Matrona/Matron</option>
+              <option value="A2-terapia-ocupacional.json">A2 – Terapeuta Ocupacional</option>
+            </optgroup>
+            <optgroup label="A2 – Gestión y Servicios">
+              <option value="A2-arquitectura-tecnica.json">A2 – Arquitecta/o Técnica/o</option>
+              <option value="A2-diplomado-relaciones-laborales.json">A2 – Diplomado/a en Relaciones Laborales</option>
+              <option value="A2-grupo-gestion-funcion-administrativa.json">A2 – Grupo de Gestión de la Función Administrativa</option>
+              <option value="A2-ingenieria-tecnica.json">A2 – Ingeniera/o Técnica/o</option>
+              <option value="A2-ingenieria-tecnica-industrial.json">A2 – Ingeniera/o Técnica/o Industrial</option>
+              <option value="A2-titulado-medio.json">A2 – Técnica/o Titulado Medio</option>
+              <option value="A2-titulado-medio-informatica.json">A2 – Técnica/o Titulado Medio (Informática)</option>
+              <option value="A2-trabajo-social.json">A2 – Trabajadora/or Social</option>
+            </optgroup>
+            <optgroup label="C1 – Sanitario">
+              <option value="C1-tecnico-especialista-anatomia-patologica.json">C1 – Técnico/a Especialista en Anatomía Patológica</option>
+              <option value="C1-tecnico-especialista-documentacion-sanitaria.json">C1 – Técnico/a Especialista en Documentación Sanitaria</option>
+              <option value="C1-tecnico-especialista-higiene-bucodental.json">C1 – Técnico/a Especialista en Higiene Bucodental</option>
+              <option value="C1-tecnico-especialista-laboratorio.json">C1 – Técnico/a Especialista de Laboratorio</option>
+              <option value="C1-tecnico-especialista-medicina-nuclear.json">C1 – Técnico/a Especialista en Medicina Nuclear</option>
+              <option value="C1-tecnico-especialista-radiodiagnostico.json">C1 – Técnico/a Especialista en Radiodiagnóstico</option>
+              <option value="C1-tecnico-especialista-radioterapia.json">C1 – Técnico/a Especialista en Radioterapia</option>
+            </optgroup>
+            <optgroup label="C1 – Gestión y Servicios">
+              <option value="C1-cocinero.json">C1 – Cocinera/o</option>
+              <option value="C1-grupo-administrativo-funcion-administrativa.json">C1 – Grupo Administrativo de la Función Administrativa</option>
+              <option value="C1-tecnico-superior-gestion-servicios.json">C1 – Técnico/a Superior Gestión y Servicios</option>
+            </optgroup>
+            <optgroup label="C2 – Sanitario">
+              <option value="C2-auxiliar-enfermeria.json">C2 – Auxiliar de Enfermería</option>
+            </optgroup>
+            <optgroup label="C2 – Gestión y Servicios">
+              <option value="C2-albanil.json">C2 – Albañil</option>
+              <option value="C2-calefactor.json">C2 – Calefactor/a</option>
+              <option value="C2-carpintero.json">C2 – Carpintera/o</option>
+              <option value="C2-conductor.json">C2 – Conductor/a</option>
+              <option value="C2-conductor-instalaciones.json">C2 – Conductor/a de instalaciones</option>
+              <option value="C2-electricista.json">C2 – Electricista</option>
+              <option value="C2-fontanero.json">C2 – Fontanera/o</option>
+              <option value="C2-grupo-auxiliar-administrativo-funcion-administrativa.json">C2 – Grupo Auxiliar Administrativo de la Función Administrativa</option>
+              <option value="C2-gobernanta.json">C2 – Gobernanta</option>
+              <option value="C2-mecanico.json">C2 – Mecánico/a</option>
+              <option value="C2-pintor.json">C2 – Pintor/a</option>
+              <option value="C2-telefonista.json">C2 – Telefonista</option>
+            </optgroup>
+            <optgroup label="OAP – Otras Agrupaciones Profesionales">
+              <option value="OAP-celador.json">OAP – Celador/a</option>
+              <option value="OAP-lavandera.json">OAP – Lavandera</option>
+              <option value="OAP-limpiador.json">OAP – Limpiador/a</option>
+              <option value="OAP-peon.json">OAP – Peón/a</option>
+              <option value="OAP-pinche.json">OAP – Pinche</option>
+            </optgroup>
+            <optgroup label="Personal Laboral – A1/A2/C2/Otras">
+              <option value="A1L-adjunto-cardiologia.json">A1‑L – Adjunto Cardiología</option>
+              <option value="A1L-adjunto-geriatria.json">A1‑L – Adjunto Geriatría</option>
+              <option value="A1L-titulado-superior.json">A1‑L – Técnico/a Titulado/a Superior</option>
+              <option value="A1L-titulado-superior-biologia.json">A1‑L – Técnico/a Titulado/a Superior (Biología)</option>
+              <option value="A2L-enfermeria.json">A2‑L – Enfermera/o</option>
+              <option value="C2L-auxiliar-enfermeria.json">C2‑L – Auxiliar de Enfermería</option>
+              <option value="C2L-auxiliar-almacen.json">C2‑L – Auxiliar de Almacén</option>
+              <option value="C2L-grupo-auxiliar-administrativo-funcion-administrativa.json">C2‑L – Grupo Auxiliar Administrativo de la Función Administrativa</option>
+              <option value="OAPL-ayudante-cocina.json">OAPL – Ayudante de Cocina</option>
+              <option value="OAPL-costurera-lavandera-planchadora.json">OAPL – Costurera/Lavandera/Planchadora</option>
+              <option value="OAPL-lencera.json">OAPL – Lencera/o</option>
+              <option value="OAPL-limpiador.json">OAPL – Limpiador/a</option>
+            </optgroup>
+            <option value="OTRO">Otra / Personalizada…</option>
+          </select>
+        </label>
+        <div class="stat" id="statInfo">0/0</div>
+        <span class="muted pill" id="catLabel" title="Categoría activa">—</span>
+      </div>
+    </header>
+
+    <div class="row">
+      <section class="grow card" id="playArea" aria-live="polite">
+        <div class="muted" style="margin-bottom:8px">Pregunta <span id="qIndex">–</span></div>
+        <div id="qText" class="qtext">Carga o pega preguntas en el panel derecho →</div>
+        <div id="optList" class="options"></div>
+        <div class="toolbar">
+          <button class="primary" id="btnCheck" disabled>Comprobar</button>
+          <button class="ghost" id="btnNext" disabled>Siguiente ▶</button>
+          <span class="toggle"><input type="checkbox" id="chkIncludeMastered"> <label for="chkIncludeMastered">Incluir acertadas (maestría)</label></span>
+        </div>
+        <div class="footer">
+          <div id="feedback" class="toast muted">–</div>
+        </div>
+      </section>
+
+      <aside class="side card">
+        <h3 style="margin-top:0">Importar preguntas</h3>
+        <p class="muted">Tres formas de cargar:</p>
+        <ol class="muted" style="margin-top:-6px">
+          <li><b>Pegar texto</b> con formato tipo test (A–D + "Respuesta Correcta: X").</li>
+          <li><b>Subir JSON</b> (recomendado) con formato compacto: <code>[{ "q":"pregunta", "o":["A","B","C","D"], "a":1 }]</code>.</li>
+          <li><b>Banco embebido</b> según la categoría (si está disponible).</li>
+        </ol>
+        <textarea id="txtInput" placeholder="Pega aquí…"></textarea>
+        <label class="toggle" style="margin-top:8px;display:block"><input type="checkbox" id="manualMode"> <span>Modo manual (ignora el selector)</span></label>
+        <div class="toolbar">
+          <button class="primary" id="btnParse">Cargar desde texto</button>
+          <input type="file" id="fileJson" accept="application/json" style="display:none">
+          <button class="ghost" id="btnLoadJson">Subir JSON…</button>
+          <button class="ghost" id="btnSample">Cargar ejemplo</button>
+          <button class="ghost" id="btnLoadEmbedded">Cargar embebido</button>
+        </div>
+        <hr style="opacity:.15;border:none;height:1px;background:linear-gradient(90deg,transparent,#ffffff33,transparent);margin:14px 0">
+        <h3 style="margin-top:0">Progreso</h3>
+        <p class="muted">Se guarda en <b>cookie</b> por categoría (<code>scs_mastered_&lt;archivo.json&gt;</code>). Puedes vaciarla si quieres reiniciar.</p>
+        <div class="toolbar">
+          <button class="danger" id="btnReset">Borrar progreso</button>
+          <button class="success" id="btnExport">Exportar cookie</button>
+        </div>
+        <p class="muted" id="cookieOut" style="word-break:break-all"></p>
+      </aside>
+    </div>
+
+    <p class="muted" style="margin-top:18px">Privacidad: las cookies se guardan solo en tu navegador. No se envían a ningún servidor.</p>
+
+    <details class="dev">
+      <summary class="muted">Verificación interna (tests)</summary>
+      <pre id="testStatus" class="muted">Pendiente…</pre>
+    </details>
+  </div>
+
+<script>
+// =====================
+// Utilidades de cookies
+// =====================
+function setCookie(name, value, days=365){
+  const d=new Date();d.setTime(d.getTime()+days*24*60*60*1000);
+  document.cookie = name+"="+encodeURIComponent(value)+";expires="+d.toUTCString()+";path=/";
+}
+function getCookie(name){
+  const v = (document.cookie||"").split("; ").find(row=>row.startsWith(name+"="));
+  return v? decodeURIComponent(v.split("=")[1]) : "";
+}
+function delCookie(name){ setCookie(name, "", -1); }
+
+// ==============
+// Estado global
+// ==============
+let QUESTIONS = []; // {id, q, opts:['A','B','C','D'], correct:'A'..'D'}
+let currentIdx = 0;
+let selected = null;
+let mastered = new Set(); // IDs de preguntas acertadas (maestría)
+let currentCategory = 'personalizada';
+
+// =============================================
+// Bancos embebidos (solo demo, puedes ampliarlos)
+// =============================================
+const EMBEDDED_BANKS = {
+  GTFA: [
+    {q:'En el art. 43 de la Constitución Española se dispone:', o:[
+      'Los poderes públicos mantendrán un régimen público de Seguridad Social...',
+      'Los poderes públicos aseguran la protección social, económica y jurídica de la familia.',
+      'Compete a los poderes públicos organizar y tutelar la salud pública...',
+      'Se reconoce el derecho a la propiedad privada y a la herencia.'
+    ], a:2},
+    {q:'¿En qué artículo de la Constitución Española se reconoce el derecho a la protección de la salud?', o:[
+      'Artículo 40 de la CE.', 'Artículo 43 de la CE.', 'Artículo 14 de la CE.', 'Artículo 10 de la CE.'
+    ], a:1}
+  ]
+};
+
+// ==============================
+// Elementos del DOM (cache refs)
+// ==============================
+const els = {
+  qIndex: document.getElementById('qIndex'),
+  qText: document.getElementById('qText'),
+  optList: document.getElementById('optList'),
+  feedback: document.getElementById('feedback'),
+  statInfo: document.getElementById('statInfo'),
+  chkIncludeMastered: document.getElementById('chkIncludeMastered'),
+  btnCheck: document.getElementById('btnCheck'),
+  btnNext: document.getElementById('btnNext'),
+  btnParse: document.getElementById('btnParse'),
+  btnSample: document.getElementById('btnSample'),
+  btnReset: document.getElementById('btnReset'),
+  btnExport: document.getElementById('btnExport'),
+  txtInput: document.getElementById('txtInput'),
+  cookieOut: document.getElementById('cookieOut'),
+  selCategory: document.getElementById('selCategory'),
+  btnLoadJson: document.getElementById('btnLoadJson'),
+  fileJson: document.getElementById('fileJson'),
+  btnLoadEmbedded: document.getElementById('btnLoadEmbedded'),
+  catLabel: document.getElementById('catLabel'),
+  manualMode: document.getElementById('manualMode'),
+  testStatus: document.getElementById('testStatus'),
+};
+
+// =====================================
+// Helpers de categoría y claves/cookies
+// =====================================
+function cookieKey(){ return 'scs_mastered_'+currentCategory; }
+
+// ==================
+// Parseador de texto
+// ==================
+function parseBlock(text){
+  text = text.replace(/\r\n?/g,'\n');
+  const chunks = text.split(/\n?(?=\d+\.\s)/g).filter(s=>s.trim());
+  const out = [];
+  for(const chunk of chunks){
+    const numMatch = chunk.match(/^(\d+)\.\s*/);
+    if(!numMatch) continue;
+    const id = parseInt(numMatch[1],10);
+    const opts = {A:"",B:"",C:"",D:""};
+    const optRegex = /\n([ABCD])\)\s([\s\S]*?)(?=\n[ABCD]\)|\nRespuesta|$)/g;
+    let m; let baseText = chunk.replace(/^\d+\.\s*/,"");
+    let questionOnly = baseText.split(/\nA\)/)[0]?.trim();
+    while((m = optRegex.exec(chunk))){ opts[m[1]] = m[2].trim(); }
+    const corr = (chunk.match(/Respuesta\s*Correcta\s*:\s*([ABCD])/i)||[])[1] || null;
+    const finalQ = (questionOnly || '').trim();
+    if(!finalQ || !opts.A || !opts.B || !opts.C || !opts.D || !corr) continue;
+    out.push({ id, q: finalQ, opts:[opts.A,opts.B,opts.C,opts.D], correct: corr.toUpperCase() });
+  }
+  return out;
+}
+
+// ======================
+// Conversión desde JSON
+// ======================
+function fromJSONBank(arr){
+  // Admite 3 formatos:
+  // 1) Compacto: { q:'..', o:['A','B','C','D'], a:0..3 }
+  // 2) Clásico SCS: { numero, pregunta, A,B,C,D, respuesta_correcta:'A'..'D' }
+  // 3) Interno: { id, q, opts:['A'..'D'], correct:'A'..'D' }
+  const out=[];
+  for(const item of (arr||[])){
+    if(!item || typeof item!== 'object') continue;
+
+    // 3) Interno (pass-through)
+    if('q' in item && Array.isArray(item.opts) && typeof item.correct === 'string'){
+      const qText = String(item.q||'').trim();
+      const opts = item.opts.map(x=>String(x||'').trim()).slice(0,4);
+      const corr = String(item.correct||'').trim().toUpperCase();
+      if(!qText || opts.length<4 || opts.some(x=>!x) || !/[ABCD]/.test(corr)) continue;
+      const id = item.id ?? stableQuestionId(qText, opts);
+      out.push({ id, q:qText, opts, correct:corr });
+      continue;
+    }
+
+    // 1) Compacto
+    if('q' in item && Array.isArray(item.o)){
+      const qText = String(item.q||'').trim();
+      const opts = item.o.map(x=>String(x||'').trim()).slice(0,4);
+      const ansIdx = (typeof item.a==='number') ? item.a : null;
+      if(!qText || opts.length<4 || opts.some(x=>!x) || ansIdx==null || ansIdx<0 || ansIdx>3) continue;
+      const id = stableQuestionId(qText, opts);
+      out.push({ id, q:qText, opts, correct:['A','B','C','D'][ansIdx] });
+      continue;
+    }
+
+    // 2) Clásico SCS
+    if('pregunta' in item){
+      const qText = String(item.pregunta||'').trim();
+      const opts = [item.A,item.B,item.C,item.D].map(x=>String(x||'').trim());
+      const corr = String(item.respuesta_correcta||'').trim().toUpperCase();
+      if(!qText || opts.length<4 || opts.some(x=>!x) || !/[ABCD]/.test(corr)) continue;
+      const id = (item.numero!=null && !isNaN(parseInt(item.numero,10))) ? parseInt(item.numero,10) : stableQuestionId(qText, opts);
+      out.push({ id, q:qText, opts, correct:corr });
+    }
+  }
+  return out;
+}
+
+// ==============================
+// ID estable por contenido (hash)
+// ==============================
+function stableQuestionId(q, opts){
+  const s = q+'|'+opts.join('|');
+  let h=5381; for(let i=0;i<s.length;i++){ h=((h<<5)+h) + s.charCodeAt(i); h|=0 }
+  return Math.abs(h);
+}
+
+// =====================
+// Lógica de cuestionario
+// =====================
+function shuffle(arr){ for(let i=arr.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [arr[i],arr[j]]=[arr[j],arr[i]] } return arr }
+
+function updateStats(){
+  const total = QUESTIONS.length;
+  const masteredCount = [...mastered].filter(id=>QUESTIONS.some(q=>q.id===id)).length;
+  els.statInfo.textContent = `${masteredCount}/${total}`;
+  els.catLabel.textContent = currentCategory || '—';
+}
+
+function pickNextIndex(){
+  if(QUESTIONS.length===0) return 0;
+  const includeMastered = els.chkIncludeMastered.checked;
+  const candidates = QUESTIONS.map((q,i)=>({q,i})).filter(x=> includeMastered || !mastered.has(x.q.id));
+  if(candidates.length===0) return Math.floor(Math.random()*QUESTIONS.length);
+  return candidates[Math.floor(Math.random()*candidates.length)].i;
+}
+
+function render(){
+  updateStats();
+  const total = QUESTIONS.length;
+  if(total===0){
+    els.qIndex.textContent = '–';
+    els.qText.textContent = 'Carga o pega preguntas en el panel derecho →';
+    els.optList.innerHTML = '';
+    els.btnCheck.disabled = true; els.btnNext.disabled = true;
+    els.feedback.textContent = '–';
+    return;
+  }
+  const q = QUESTIONS[currentIdx];
+  els.qIndex.textContent = `#${q.id}`;
+  els.qText.textContent = q.q;
+  els.optList.innerHTML = '';
+  const labels = ['A','B','C','D'];
+  q.opts.forEach((t,idx)=>{
+    const lab = labels[idx];
+    const div = document.createElement('label');
+    div.className = 'option';
+    div.innerHTML = `<input type="radio" name="opt" value="${lab}"> <div><b>${lab})</b> ${t}</div>`;
+    div.querySelector('input').addEventListener('change', e=>{ selected = e.target.value; });
+    els.optList.appendChild(div);
+  });
+  selected = null;
+  els.btnCheck.disabled = false; els.btnNext.disabled = false;
+  els.feedback.textContent = 'Elige una opción y pulsa Comprobar.';
+}
+
+function check(){
+  if(selected==null){ els.feedback.textContent = 'Selecciona una opción.'; return; }
+  const q = QUESTIONS[currentIdx];
+  const ok = (selected === q.correct);
+  if(ok){
+    els.feedback.textContent = `✅ ¡Correcta! La respuesta es ${q.correct}. Marcada como dominada.`;
+    mastered.add(q.id);
+    persistMastered();
+  } else {
+    els.feedback.textContent = `❌ Incorrecta. La correcta es ${q.correct}.`;
+  }
+  updateStats(); // no re-render para no borrar el feedback
+}
+
+function next(){ currentIdx = pickNextIndex(); render(); }
+
+// ==================
+// Persistencia cookie
+// ==================
+function persistMastered(){
+  const value = [...mastered].sort((a,b)=>a-b).join(',');
+  setCookie(cookieKey(), value, 365);
+}
+function loadMastered(){
+  const value = getCookie(cookieKey());
+  mastered = new Set((value? value.split(',') : []).map(x=>parseInt(x,10)).filter(n=>!isNaN(n)));
+}
+
+// ==================
+// Carga de bancos
+// ==================
+function loadEmbedded(){
+  if(!EMBEDDED_BANKS[currentCategory]||!EMBEDDED_BANKS[currentCategory].length){ els.feedback.textContent = 'No hay banco embebido para esta categoría.'; return; }
+  QUESTIONS = fromJSONBank(EMBEDDED_BANKS[currentCategory]);
+  shuffle(QUESTIONS); currentIdx = 0; loadMastered(); render();
+}
+
+function loadFromJSONFile(file){
+  const reader = new FileReader();
+  reader.onload = e => {
+    try{
+      const data = JSON.parse(e.target.result);
+      const blocks = fromJSONBank(data);
+      if(blocks.length===0){ els.feedback.textContent = 'El JSON no tiene el formato esperado.'; return; }
+      QUESTIONS = blocks; shuffle(QUESTIONS); currentIdx=0; loadMastered(); render();
+    }catch(err){ els.feedback.textContent = 'JSON inválido: '+err.message; }
+  };
+  reader.readAsText(file,'utf-8');
+}
+
+// =================
+// Eventos de la UI
+// =================
+els.btnParse.addEventListener('click', ()=>{
+  const v = els.selCategory?.value || '';
+  currentCategory = (els.manualMode?.checked || !v || v==='OTRO') ? 'manual' : v;
+  const blocksClassic = parseBlock(els.txtInput.value.trim());
+  if(blocksClassic.length===0){ els.feedback.textContent = 'No se detectaron preguntas con el formato esperado.'; return; }
+  const classic = blocksClassic.map(b=>({numero:b.id,pregunta:b.q,A:b.opts[0],B:b.opts[1],C:b.opts[2],D:b.opts[3],respuesta_correcta:b.correct}));
+  QUESTIONS = fromJSONBank(classic);
+  shuffle(QUESTIONS); currentIdx=0; loadMastered(); render();
+});
+
+els.btnSample.addEventListener('click', ()=>{
+  els.manualMode.checked = true;
+  const sample = `1. En el art. 43 de la Constitución Española se dispone:
+A) Los poderes públicos mantendrán un régimen público de Seguridad Social...
+B) Los poderes públicos aseguran la protección social, económica y jurídica de la familia.
+C) Compete a los poderes públicos organizar y tutelar la salud pública...
+D) Se reconoce el derecho a la propiedad privada y a la herencia.
+Respuesta Correcta: C
+
+2. ¿En qué artículo de la Constitución Española se reconoce el derecho a la protección de la salud?
+A) Artículo 40 de la CE.
+B) Artículo 43 de la CE.
+C) Artículo 14 de la CE.
+D) Artículo 10 de la CE.
+Respuesta Correcta: B`;
+  els.txtInput.value = sample; els.btnParse.click();
+});
+
+els.btnReset.addEventListener('click', ()=>{
+  mastered.clear();
+  delCookie(cookieKey());
+  els.cookieOut.textContent = '';
+  updateStats();
+  els.feedback.textContent = 'Progreso borrado para '+(currentCategory||'—');
+});
+
+els.btnExport.addEventListener('click', ()=>{
+  els.cookieOut.textContent = document.cookie || '(sin cookies)';
+});
+
+els.btnCheck.addEventListener('click', check);
+els.btnNext.addEventListener('click', next);
+els.chkIncludeMastered.addEventListener('change', ()=>updateStats());
+
+els.btnLoadJson?.addEventListener('click', ()=> els.fileJson.click());
+els.fileJson?.addEventListener('change', (e)=>{ const f=e.target.files?.[0]; if(!f){return;} currentCategory = f.name || 'subida.json'; loadFromJSONFile(f); });
+
+els.btnLoadEmbedded?.addEventListener('click', ()=>{ const v=els.selCategory?.value||''; if(v && v!=='OTRO'){ currentCategory=v; } loadMastered(); loadEmbedded(); });
+
+els.selCategory?.addEventListener('change', (e)=>{
+  if(els.manualMode?.checked){ currentCategory='manual'; els.feedback.textContent='Modo manual activo: el selector no carga JSON.'; updateStats(); return; }
+  const file = e.target.value || '';
+  if(!file || file==='OTRO'){ currentCategory='personalizada'; loadMastered(); render(); return; }
+  currentCategory = file;
+  fetch(file)
+    .then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+    .then(data=>{ QUESTIONS = fromJSONBank(data); shuffle(QUESTIONS); currentIdx=0; loadMastered(); render(); })
+    .catch(()=>{ els.feedback.textContent='No se encontró el archivo '+file; loadMastered(); render(); });
+});
+
+// ==========================
+// Tests mínimos de regresión
+// ==========================
+function runSelfTests(){
+  const results=[]; const ok=(name,cond)=>results.push({name,ok:!!cond});
+  try{
+    // 1) Compacto → interno
+    const r1 = fromJSONBank([{q:'Q1',o:['A','B','C','D'],a:2}]);
+    ok('fromJSONBank compacto', r1.length===1 && r1[0].correct==='C');
+
+    // 2) Clásico → interno
+    const r2 = fromJSONBank([{numero:1,pregunta:'Q2',A:'A',B:'B',C:'C',D:'D',respuesta_correcta:'D'}]);
+    ok('fromJSONBank clásico', r2.length===1 && r2[0].correct==='D');
+
+    // 3) Interno pass‑through
+    const r3 = fromJSONBank([{id:7,q:'Q3',opts:['a','b','c','d'],correct:'B'}]);
+    ok('fromJSONBank interno', r3.length===1 && r3[0].id===7 && r3[0].correct==='B');
+
+    // 4) parseBlock básico
+    const parsed = parseBlock('1. P?\nA) a\nB) b\nC) c\nD) d\nRespuesta Correcta: B');
+    ok('parseBlock', parsed.length===1 && parsed[0].correct==='B');
+
+    // 5) stableQuestionId determinista
+    const id1 = stableQuestionId('QX',['a','b','c','d']);
+    const id2 = stableQuestionId('QX',['a','b','c','d']);
+    ok('stableQuestionId', id1===id2);
+
+    // 6) render/flow básico
+    QUESTIONS = r1; currentIdx=0; mastered=new Set();
+    render(); ok('render()', els.optList.children.length===4);
+  }catch(e){ console.error('SelfTests error:', e); }
+  const passed = results.filter(x=>x.ok).length;
+  const msg = `${passed}/${results.length} tests OK` + (passed!==results.length? ' (revisa la consola)' : '');
+  if(els.testStatus){ els.testStatus.textContent = [msg, ...results.map(x=>`• ${x.ok?'✅':'❌'} ${x.name}`)].join('\n'); }
+}
+
+// =====
+// Init
+// =====
+currentCategory = document.getElementById('selCategory').value || 'personalizada';
+loadMastered();
+render();
+runSelfTests();
+</script>
+</body>
+</html>
