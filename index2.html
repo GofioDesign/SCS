@@ -236,7 +236,7 @@
         <p class="muted">Tres formas de cargar:</p>
         <ol class="muted" style="margin-top:-6px">
           <li><b>Pegar texto</b> con formato tipo test (A–D + "Respuesta Correcta: X").</li>
-          <li><b>Subir JSON</b> del SCS (campos: <code>numero,pregunta,A,B,C,D,respuesta_correcta</code>).</li>
+          <li><b>Subir JSON</b> (recomendado) con formato compacto: <code>[{ "q":"pregunta", "o":["A","B","C","D"], "a":1 }]</code>.</li>
           <li><b>Banco embebido</b> según la categoría (si está disponible).</li>
         </ol>
         <textarea id="txtInput" placeholder="Pega aquí…"></textarea>
@@ -282,10 +282,16 @@ let currentCategory = 'GTFA';
 
 // Bancos embebidos opcionales por categoría (ejemplo mínimo)
 const EMBEDDED_BANKS = {
-  // GTFA: Grupo Técnico de la Función Administrativa (A1)
   GTFA: [
-    {numero:1,pregunta:'En el art. 43 de la Constitución Española se dispone:',A:'Los poderes públicos mantendrán un régimen público de Seguridad Social...',B:'Los poderes públicos aseguran la protección social, económica y jurídica de la familia.',C:'Compete a los poderes públicos organizar y tutelar la salud pública...',D:'Se reconoce el derecho a la propiedad privada y a la herencia.',respuesta_correcta:'C'},
-    {numero:2,pregunta:'¿En qué artículo de la Constitución Española se reconoce el derecho a la protección de la salud?',A:'Artículo 40 de la CE.',B:'Artículo 43 de la CE.',C:'Artículo 14 de la CE.',D:'Artículo 10 de la CE.',respuesta_correcta:'B'}
+    {q:'En el art. 43 de la Constitución Española se dispone:', o:[
+      'Los poderes públicos mantendrán un régimen público de Seguridad Social...',
+      'Los poderes públicos aseguran la protección social, económica y jurídica de la familia.',
+      'Compete a los poderes públicos organizar y tutelar la salud pública...',
+      'Se reconoce el derecho a la propiedad privada y a la herencia.'
+    ], a:2},
+    {q:'¿En qué artículo de la Constitución Española se reconoce el derecho a la protección de la salud?', o:[
+      'Artículo 40 de la CE.', 'Artículo 43 de la CE.', 'Artículo 14 de la CE.', 'Artículo 10 de la CE.'
+    ], a:1}
   ]
 };
 
@@ -421,7 +427,40 @@ function loadMastered(){
 
 // —— Cargas desde JSON/Embebido ——
 function fromJSONBank(arr){
-  // Espera [{numero,pregunta,A,B,C,D,respuesta_correcta}]
+  // Admite dos formatos:
+  // 1) Compacto recomendado: { q: 'pregunta', o: ['A','B','C','D'], a: 0..3 }
+  // 2) SCS clásico: { numero, pregunta, A,B,C,D, respuesta_correcta: 'A'..'D' }
+  const out=[];
+  for(const item of arr||[]){
+    let qText="", opts=[], ansIdx=null;
+    if(item && typeof item==='object' && 'q' in item && Array.isArray(item.o)){
+      // Formato compacto
+      qText = String(item.q||'').trim();
+      opts = item.o.map(x=>String(x||'').trim()).slice(0,4);
+      ansIdx = (typeof item.a==='number')? item.a : null;
+    } else {
+      // Formato clásico
+      qText = String(item.pregunta||'').trim();
+      opts = [item.A,item.B,item.C,item.D].map(x=>String(x||'').trim());
+      const corr = String(item.respuesta_correcta||'').trim().toUpperCase();
+      const map = {A:0,B:1,C:2,D:3};
+      ansIdx = (corr in map)? map[corr] : null;
+    }
+    if(!qText || opts.length<4 || opts.some(x=>!x) || ansIdx==null || ansIdx<0 || ansIdx>3) continue;
+    const id = stableQuestionId(qText, opts);
+    out.push({ id, q:qText, opts, correct:['A','B','C','D'][ansIdx] });
+  }
+  return out;
+}
+
+// ID estable por contenido (para cookies y progreso)
+function stableQuestionId(q, opts){
+  const s = q+'|'+opts.join('|');
+  // djb2
+  let h=5381; for(let i=0;i<s.length;i++){ h=((h<<5)+h) + s.charCodeAt(i); h|=0 }
+  // Evita negativos y colisiones visibles
+  return Math.abs(h);
+}]
   const out=[];
   for(const item of arr||[]){
     const id = parseInt(item.numero,10);
