@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tests SCS – Función Administrativa</title>
+  <style>
+    :root{--bg:#0b1020;--card:#111832;--ink:#e9ecf1;--muted:#bac2cf;--accent:#6dd6ff;--good:#1bc47d;--bad:#ff5869}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Inter,Arial,sans-serif;background:linear-gradient(180deg,#0b1020,#0b1020 40%,#0a142a 100%);color:var(--ink)}
+    .container{max-width:980px;margin:0 auto;padding:24px}
+    header{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+    h1{font-size:22px;margin:0;letter-spacing:.3px}
+    .badge{font-size:12px;color:#091022;background:var(--accent);padding:4px 8px;border-radius:999px;font-weight:700}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:18px;box-shadow:0 6px 22px rgba(0,0,0,.25)}
+    .row{display:flex;gap:16px;flex-wrap:wrap}
+    .grow{flex:1 1 520px}
+    .side{flex:1 1 320px}
+    textarea{width:100%;min-height:220px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0e1530;color:var(--ink);padding:12px;font-size:14px;resize:vertical}
+    button{cursor:pointer;border:0;border-radius:12px;padding:10px 14px;font-weight:700}
+    .primary{background:var(--accent);color:#0a1022}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,.15);color:var(--ink)}
+    .danger{background:var(--bad);color:#fff}
+    .success{background:var(--good);color:#001b12}
+    .muted{color:var(--muted);font-size:13px}
+    .qtext{white-space:pre-wrap}
+    .options{display:grid;gap:10px;margin:12px 0}
+    .option{background:#0d1735;border:1px solid rgba(255,255,255,.10);border-radius:12px;padding:10px;display:flex;gap:10px;align-items:flex-start}
+    .option input{margin-top:3px}
+    .pill{display:inline-block;padding:2px 8px;border-radius:999px;background:#0b1e40;color:var(--muted);font-size:12px;margin-left:6px}
+    .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .stat{display:inline-flex;gap:6px;align-items:center;background:#0b1e40;border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:6px 10px}
+    .footer{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+    .toast{padding:10px 12px;border-radius:10px;background:#0b1e40;border:1px solid rgba(255,255,255,.12)}
+    a{color:var(--accent)}
+    .toggle{display:inline-flex;align-items:center;gap:6px}
+    .toggle input{accent-color:var(--accent)}
+    code{background:#0b1e40;padding:2px 6px;border-radius:6px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Tests SCS – Función Administrativa <span class="badge">beta</span></h1>
+      <div class="stat" id="statInfo">0/0</div>
+    </header>
+
+    <div class="row">
+      <section class="grow card" id="playArea" aria-live="polite">
+        <div class="muted" style="margin-bottom:8px">Pregunta <span id="qIndex">–</span></div>
+        <div id="qText" class="qtext">Carga o pega preguntas en el panel derecho →</div>
+        <div id="optList" class="options"></div>
+        <div class="toolbar">
+          <button class="primary" id="btnCheck" disabled>Comprobar</button>
+          <button class="ghost" id="btnNext" disabled>Siguiente ▶</button>
+          <span class="toggle"><input type="checkbox" id="chkIncludeMastered"> <label for="chkIncludeMastered">Incluir acertadas (maestría)</label></span>
+        </div>
+        <div class="footer">
+          <div id="feedback" class="toast muted">–</div>
+        </div>
+      </section>
+
+      <aside class="side card">
+        <h3 style="margin-top:0">Importar preguntas</h3>
+        <p class="muted">Pega aquí bloques con este formato (del repertorio):<br>
+          <code>1. Texto...\nA) ...\nB) ...\nC) ...\nD) ...\nRespuesta Correcta: C</code>
+        </p>
+        <textarea id="txtInput" placeholder="Pega aquí…"></textarea>
+        <div class="toolbar">
+          <button class="primary" id="btnParse">Cargar preguntas</button>
+          <button class="ghost" id="btnSample">Cargar ejemplo</button>
+        </div>
+        <hr style="opacity:.15;border:none;height:1px;background:linear-gradient(90deg,transparent,#ffffff33,transparent);margin:14px 0">
+        <h3 style="margin-top:0">Progreso</h3>
+        <p class="muted">Se guarda en <b>cookie</b> (<code>scs_mastered</code>). Puedes vaciarla si quieres reiniciar.</p>
+        <div class="toolbar">
+          <button class="danger" id="btnReset">Borrar progreso</button>
+          <button class="success" id="btnExport">Exportar cookie</button>
+        </div>
+        <p class="muted" id="cookieOut" style="word-break:break-all"></p>
+      </aside>
+    </div>
+
+    <p class="muted" style="margin-top:18px">Privacidad: las cookies se guardan solo en tu navegador. No se envían a ningún servidor.</p>
+  </div>
+
+<script>
+// —— Utilidades de cookies ——
+function setCookie(name, value, days=365){
+  const d=new Date();d.setTime(d.getTime()+days*24*60*60*1000);
+  document.cookie = name+"="+encodeURIComponent(value)+";expires="+d.toUTCString()+";path=/";
+}
+function getCookie(name){
+  const v = (document.cookie||"").split("; ").find(row=>row.startsWith(name+"="));
+  return v? decodeURIComponent(v.split("=")[1]) : "";
+}
+function delCookie(name){ setCookie(name, "", -1); }
+
+// —— Estado global ——
+let QUESTIONS = []; // {id, q, opts:[A,B,C,D], correct:'A'}
+let currentIdx = 0;
+let selected = null;
+let mastered = new Set(); // IDs de preguntas acertadas (maestría)
+
+const els = {
+  qIndex: document.getElementById('qIndex'),
+  qText: document.getElementById('qText'),
+  optList: document.getElementById('optList'),
+  feedback: document.getElementById('feedback'),
+  statInfo: document.getElementById('statInfo'),
+  chkIncludeMastered: document.getElementById('chkIncludeMastered'),
+  btnCheck: document.getElementById('btnCheck'),
+  btnNext: document.getElementById('btnNext'),
+  btnParse: document.getElementById('btnParse'),
+  btnSample: document.getElementById('btnSample'),
+  btnReset: document.getElementById('btnReset'),
+  btnExport: document.getElementById('btnExport'),
+  txtInput: document.getElementById('txtInput'),
+  cookieOut: document.getElementById('cookieOut'),
+};
+
+// —— Parser del repertorio ——
+function parseBlock(text){
+  // Normaliza saltos
+  text = text.replace(/\r\n?/g,'\n');
+  // Separa por inicio de número + punto
+  const chunks = text.split(/\n?(?=\d+\.\s)/g).filter(s=>s.trim());
+  const out = [];
+  for(const chunk of chunks){
+    const numMatch = chunk.match(/^(\d+)\.\s*/);
+    if(!numMatch) continue;
+    const id = parseInt(numMatch[1],10);
+    // Extrae opciones A-D y respuesta
+    const qText = chunk.replace(/^\d+\.\s*/,"")
+      .replace(/\nRespuesta\s*Correcta\s*:\s*[ABCD]\s*$/i,'')
+      .replace(/\n?A\)\s[\s\S]*/,'') // provisional; se reconstruye abajo
+      .trim();
+
+    // Alternativamente, extraemos todo con grupos
+    const opts = {A:"",B:"",C:"",D:""};
+    const optRegex = /\n([ABCD])\)\s([\s\S]*?)(?=\n[ABCD]\)|\nRespuesta|$)/g;
+    let m; let baseText = chunk.replace(/^\d+\.\s*/,"");
+    let questionOnly = baseText.split(/\nA\)/)[0]?.trim();
+    if(questionOnly){}
+    while((m = optRegex.exec(chunk))){
+      opts[m[1]] = m[2].trim();
+    }
+    const corr = (chunk.match(/Respuesta\s*Correcta\s*:\s*([ABCD])/i)||[])[1] || null;
+    const finalQ = (questionOnly || qText || '').trim();
+    if(!finalQ || !opts.A || !opts.B || !opts.C || !opts.D || !corr) continue;
+    out.push({ id, q: finalQ, opts:[opts.A,opts.B,opts.C,opts.D], correct: corr.toUpperCase() });
+  }
+  return out;
+}
+
+// —— Lógica de test ——
+function shuffle(arr){ for(let i=arr.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [arr[i],arr[j]]=[arr[j],arr[i]] } return arr }
+
+function pickNextIndex(){
+  if(QUESTIONS.length===0) return 0;
+  const includeMastered = els.chkIncludeMastered.checked;
+  const candidates = QUESTIONS.map((q,i)=>({q,i}))
+    .filter(x=> includeMastered || !mastered.has(x.q.id));
+  if(candidates.length===0){ return Math.floor(Math.random()*QUESTIONS.length); }
+  return candidates[Math.floor(Math.random()*candidates.length)].i;
+}
+
+function render(){
+  const total = QUESTIONS.length;
+  const masteredCount = [...mastered].filter(id=>QUESTIONS.some(q=>q.id===id)).length;
+  els.statInfo.textContent = `${masteredCount}/${total}`;
+  if(total===0){
+    els.qIndex.textContent = '–';
+    els.qText.textContent = 'Carga o pega preguntas en el panel derecho →';
+    els.optList.innerHTML = '';
+    els.btnCheck.disabled = true; els.btnNext.disabled = true;
+    els.feedback.textContent = '–';
+    return;
+  }
+  const q = QUESTIONS[currentIdx];
+  els.qIndex.textContent = `#${q.id}`;
+  els.qText.textContent = q.q;
+  els.optList.innerHTML = '';
+  const labels = ['A','B','C','D'];
+  q.opts.forEach((t,idx)=>{
+    const lab = labels[idx];
+    const div = document.createElement('label');
+    div.className = 'option';
+    div.innerHTML = `<input type="radio" name="opt" value="${lab}"> <div><b>${lab})</b> ${t}</div>`;
+    div.querySelector('input').addEventListener('change', e=>{ selected = e.target.value; });
+    els.optList.appendChild(div);
+  });
+  selected = null;
+  els.btnCheck.disabled = false; els.btnNext.disabled = false;
+  els.feedback.textContent = 'Elige una opción y pulsa Comprobar.';
+}
+
+function check(){
+  if(selected==null){ els.feedback.textContent = 'Selecciona una opción.'; return; }
+  const q = QUESTIONS[currentIdx];
+  const ok = (selected === q.correct);
+  if(ok){
+    els.feedback.textContent = `✅ ¡Correcta! La respuesta es ${q.correct}. Marcada como dominada.`;
+    mastered.add(q.id);
+    persistMastered();
+  } else {
+    els.feedback.textContent = `❌ Incorrecta. La correcta es ${q.correct}.`;
+  }
+  render(); // actualiza stats
+}
+
+function next(){
+  currentIdx = pickNextIndex();
+  render();
+}
+
+// —— Persistencia en cookie ——
+function persistMastered(){
+  const value = [...mastered].sort((a,b)=>a-b).join(',');
+  setCookie('scs_mastered', value, 365);
+}
+function loadMastered(){
+  const value = getCookie('scs_mastered');
+  mastered = new Set((value? value.split(',') : []).map(x=>parseInt(x,10)).filter(n=>!isNaN(n)));
+}
+
+// —— Acciones UI ——
+els.btnParse.addEventListener('click', ()=>{
+  const blocks = parseBlock(els.txtInput.value.trim());
+  if(blocks.length===0){ els.feedback.textContent = 'No se detectaron preguntas con el formato esperado.'; return; }
+  QUESTIONS = blocks; shuffle(QUESTIONS);
+  currentIdx = 0; render();
+});
+
+els.btnSample.addEventListener('click', ()=>{
+  const sample = `1. En el art. 43 de la Constitución Española se dispone:\nA) Los poderes públicos mantendrán un régimen público de Seguridad Social...\nB) Los poderes públicos aseguran la protección social, económica y jurídica de la familia.\nC) Compete a los poderes públicos organizar y tutelar la salud pública...\nD) Se reconoce el derecho a la propiedad privada y a la herencia.\nRespuesta Correcta: C\n\n2. ¿En qué artículo de la Constitución Española se reconoce el derecho a la protección de la salud?\nA) Artículo 40 de la CE.\nB) Artículo 43 de la CE.\nC) Artículo 14 de la CE.\nD) Artículo 10 de la CE.\nRespuesta Correcta: B\n\n3. La Constitución Española de 1978 consta de:\nA) 169 artículos, y se estructura en un Preámbulo, un Título Preliminar y 10 Títulos.\nB) 168 artículos, y se estructura en un Preámbulo, un Título Preliminar y 10 Capítulos.\nC) 170 artículos, y se estructura en un Preámbulo, un Título Preliminar y 10 Capítulos.\nD) 169 artículos, y se estructura en un Título Preliminar y 10 Capítulos.\nRespuesta Correcta: A`;
+  els.txtInput.value = sample; els.btnParse.click();
+});
+
+els.btnReset.addEventListener('click', ()=>{
+  mastered.clear(); persistMastered();
+  delCookie('scs_mastered');
+  els.cookieOut.textContent = '';
+  render();
+});
+
+els.btnExport.addEventListener('click', ()=>{
+  els.cookieOut.textContent = document.cookie || '(sin cookies)';
+});
+
+els.btnCheck.addEventListener('click', check);
+els.btnNext.addEventListener('click', next);
+els.chkIncludeMastered.addEventListener('change', ()=>render());
+
+// Init
+loadMastered();
+render();
+</script>
+</body>
+</html>
