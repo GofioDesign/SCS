@@ -12,7 +12,13 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - run: pip install beautifulsoup4 requests pymupdf
+      - name: Instalar OCR para los repertorios escaneados
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-spa
       - run: python scripts/scs.py
+        env:
+          OMP_THREAD_LIMIT: 1
       - name: Publicar los bancos verificados
         if: github.ref == 'refs/heads/main' && success()
         run: |
