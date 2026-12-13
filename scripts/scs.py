@@ -53,7 +53,8 @@ def extract(pdf, row):
     else:
         pages=[page.get_text() for page in pdf]
     lines=[]
-    for page_text in pages:
+    pages_by_line=[]
+    for page_no,page_text in enumerate(pages,2 if scanned else 1):
         page_text=re.split(r'(?im)^[ \t]*En la dirección https://sede\.',page_text)[0]
         if scanned:
             page_text=re.split(r'(?im)^.{0,6}P.gina\s*\d+\s*de\s*\d+',page_text)[0]
@@ -63,25 +64,36 @@ def extract(pdf, row):
             line=' '.join(line.split())
             if line:
                 lines.append(line)
-    return '\n'.join(lines)
+                pages_by_line.append(page_no)
+    return '\n'.join(lines),pages_by_line
 
 def parse(pdf,row):
-    data=extract(pdf,row)
+    import bisect
+    data,pages=extract(pdf,row)
+    offsets=[m.start() for m in re.finditer(r'\n',data)]
+    issues=[]
+    def issue(num,reason,raw,position,item=None):
+        page=pages[min(bisect.bisect_left(offsets,position),len(pages)-1)]
+        issues.append(dict(numero=num,page=page,reason=reason,raw=raw,item=item))
     keys=list(re.finditer(r'(?im)^Respuesta\s*Correcta\s*[:;.]\s*([A-H])[ \t.]*$',data))
     result=[]
     prev=0
     numbers=[]
     for key in keys:
-        block=data[prev:key.start()].strip()
+        pos=prev
+        block=data[pos:key.start()].strip()
+        pos+=len(data[pos:key.start()])-len(data[pos:key.start()].lstrip())
         prev=key.end()
         start=re.search(r'(?m)^(\d{1,3})\s*[.)-]\s*',block)
         if not start:
-            print('SIN NUM',row['file'],len(result),repr(block[:95]),flush=True)
+            issue(None,'Numeración no reconocida',block+'\n'+key[0],pos)
             continue
         num=int(start[1])
         body=block[start.end():]
+        pos+=start.start()
         marks=list(re.finditer(r'(?m)^([A-H])[.)]\s*',body))
         labels=''.join(m[1] for m in marks)
+        original=labels
         if labels not in ('ABCD','EFGH'):
             selected=[]
             for mark in marks:
@@ -92,21 +104,40 @@ def parse(pdf,row):
         labels=''.join(m[1] for m in marks)
         answer=key[1].upper()
         if labels not in ('ABCD','EFGH') or (answer not in labels and not (labels=='EFGH' and answer in 'ABCD')):
-            print('OPC',row['file'],num,labels,answer,repr(body[:80]),flush=True)
+            issue(num,'Opciones o clave sin identificar',block+'\n'+key[0],pos)
             continue
         q=body[:marks[0].start()]
         o=[body[m.end():marks[j+1].start() if j<3 else None] for j,m in enumerate(marks)]
         if not all(t.strip() for t in [q,*o]) or re.search('electrónico siguiente|Listado de preguntas definitivo|verifica_doc|REPERTORIO DEFINITIVO DE PREGUNTAS',body,re.I):
-            print('TEXTO',row['file'],num,repr(body[-90:]),flush=True)
+            issue(num,'Texto incompleto o pie de página',block+'\n'+key[0],pos)
             continue
+        reasons=[]
+        if original!='ABCD': reasons.append('Etiquetas '+original+' · clave '+answer)
+        if re.search(r'(?m)^\d{1,3}\.\s+',body): reasons.append('Posible pregunta adicional')
+        if numbers and num!=numbers[-1]+1: reasons.append('Salto después de '+str(numbers[-1]))
+        if len(set(o))!=4: reasons.append('Opciones repetidas')
+        if row.get('ocr'): reasons.append('OCR')
         numbers.append(num)
         result.append(dict(numero=num,q=' '.join(q.split()),o=[' '.join(t.split()) for t in o],a='ABCDEFGH'.index(answer)%4))
+        if reasons:
+            issue(num,' · '.join(reasons),block+'\n'+key[0],pos,result[-1])
+    if data[prev:].strip() and re.search(r'(?m)^\d+\.|^A\)',data[prev:]):
+        issue(None,'Texto final sin clave',data[prev:],prev)
     if not result:
         raise ValueError('Sin preguntas')
     missing=sorted(set(range(1,max(numbers)+1))-set(numbers))
     if missing or len(result)!=len(keys) or numbers!=sorted(set(numbers)) or re.search(r'(?m)^\d+\.\s|^A\)',data[prev:]):
         row['review']=True
         print('REVISAR',row['file'],len(result),len(keys),max(numbers),missing[:30],repr(data[prev:][:100]),flush=True)
+    for n in missing:
+        if n<=max(len(keys)+5,610) and not any(x['numero']==n for x in issues):
+            near=next((x for x in issues if x['numero'] and x['numero']>n),None)
+            issues.append(dict(numero=n,page=near['page'] if near else 2,reason='Número ausente · comprobar en el PDF',raw='',item=None))
+    row['issues']=len(issues)
+    if issues:
+        folder=OUT/'revision'
+        folder.mkdir(exist_ok=True)
+        (folder/row['file']).write_text(json.dumps(issues,ensure_ascii=False),encoding='utf8')
     return result
 
 def download(row):
