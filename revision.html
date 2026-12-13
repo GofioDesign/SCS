@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revisión de preguntas · SCS</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f6;color:#153342;font:15px/1.45 system-ui}header,nav,footer,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{background:#103344;color:white;padding:16px 3%}h1{font-size:21px;margin:0 auto 0 0}main{max-width:1640px;margin:auto;padding:16px 3%}nav{margin-bottom:14px}select,button,input,textarea,a{font:inherit;border:1px solid #becfd4;border-radius:8px;padding:9px 12px;color:inherit;background:white;max-width:100%}button,a{cursor:pointer;font-weight:600;text-decoration:none;color:#154759}button:hover,a:hover{background:#d6f1ef}button:disabled{opacity:.45}#cat{flex:1;min-width:190px}#panel{display:grid;grid-template-columns:1fr 1.05fr;gap:16px}article,aside{background:white;border:1px solid #d6e1e4;border-radius:14px;padding:16px;min-width:0}textarea{width:100%;resize:vertical;display:block;padding:7px 10px}label{display:block;font-weight:600;margin:9px 0 4px}.opt{display:flex;align-items:center;gap:8px;margin:7px 0}.opt:has(:checked){background:#d4f4e9;border-radius:8px}.opt label{padding:7px;margin:0;cursor:pointer}.opt textarea{flex:1}input[type=radio]{accent-color:#007461}#reason{color:#7a400c;background:#fff0d6;padding:7px 11px;border-radius:7px;overflow-wrap:anywhere}#save{background:#006956;color:white}iframe{width:100%;height:78vh;border:0;background:#eee;margin-top:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}summary{cursor:pointer}footer,details{margin-top:12px}small{display:block;margin:10px 0;color:#516676}#status{margin-left:auto}#num{width:85px}#note{width:100%}#panel[hidden]{display:none} @media(max-width:850px){#panel{grid-template-columns:1fr}iframe{height:65vh}header{gap:6px}h1{width:100%}}
+</style>
+<header><h1>Revisión de preguntas · SCS</h1><span id="stats"></span><button id="export">Exportar revisión</button></header>
+<main><nav><select id="cat" aria-label="Categoría"></select><select id="filter" aria-label="Estado"><option value="">Todas</option><option>Pendiente</option><option>Duda</option><option>Validada</option><option>Corregida</option><option>Descartada</option></select><button id="prev">←</button><select id="list" aria-label="Pregunta"></select><button id="next">→</button></nav>
+<div id="msg" role="status">Cargando incidencias…</div>
+<section id="panel" hidden><article>
+<div class="row"><strong id="counter"></strong><span id="status"></span></div>
+<p id="reason"></p>
+<details><summary>Ver texto extraído sin editar</summary><pre id="raw"></pre></details>
+<label for="num">N.º original <input id="num" type="number" min="1"></label>
+<label for="q">Enunciado</label><textarea rows="4" id="q"></textarea>
+<small>Selecciona la respuesta correcta según el PDF.</small>
+<div id="opts"></div>
+<label for="note">Nota de revisión</label><input id="note" placeholder="Indica qué falta o por qué hay dudas">
+<footer><button id="save">Validar y seguir</button><button id="doubt">Dejar en duda</button><button id="omit">Descartar</button><button id="reset">Restaurar</button></footer>
+<small>Los cambios se guardan en este navegador. Exporta el JSON para incorporarlos al repositorio. Descartar solo marca esta incidencia.</small>
+</article><aside><div class="row"><strong id="page"></strong><a id="pdf" target="_blank" rel="noopener">Abrir PDF ↗</a></div>
+<small>Si el visor no carga, abre el PDF y busca el número original. La página es orientativa.</small><iframe title="Documento oficial del SCS" id="frame"></iframe></aside></section></main>
+<script>
+const $=id=>document.getElementById(id);
+const base=location.protocol==='file:'?'https://raw.githubusercontent.com/GofioDesign/SCS/main/bancos/':'bancos/';
+const prefix='revisionSCS-v1:';
+const get=async path=>{const r=await fetch(base+path,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()};
+let rows=[],items=[],visible=[],row,idx,key,current,version=0;
+const box=[],radio=[];
+for(const [i,l] of [...'ABCD'].entries()){
+ const div=document.createElement('div');div.className='opt';
+ div.innerHTML='<label><input name="answer" type="radio">'+l+'</label><textarea rows="2" aria-label="Opción '+l+'"></textarea>';
+ $('opts').append(div);box.push(div.querySelector('textarea'));radio.push(div.querySelector('input'));
+}
+function read(k){return JSON.parse(localStorage.getItem(k)||'null')}
+function id(i){return prefix+row.file+':'+row.sha256+':'+i}
+function state(i){return read(id(i))?.state||'Pendiente'}
+function stats(){
+ const n=items.filter((_,i)=>['Corregida','Validada','Descartada'].includes(state(i))).length;
+ $('stats').textContent=n+' / '+items.length+' resueltas en esta categoría';
+}
+function form(){return {numero:Number($('num').value)||null,q:$('q').value.trim(),o:box.map(b=>b.value.trim()),a:radio.findIndex(b=>b.checked)}}
+function store(state){
+ if(!current)return false;
+ try{localStorage.setItem(key,JSON.stringify({file:row.file,sha256:row.sha256,index:idx,original:current.numero,page:current.page,state,item:form(),note:$('note').value}));$('status').textContent=state;stats();return true}
+ catch(e){$('msg').textContent='No se pudo guardar. Comprueba el espacio del navegador.';return false}
+}
+function show(i){
+ $('prev').disabled=$('next').disabled=i==null;
+ $('panel').hidden=i==null;
+ if(i==null){current=null;$('msg').textContent='No quedan incidencias con este filtro.';return}
+ $('msg').textContent='';idx=i;key=id(i);current=items[i];$('list').value=i;
+ const saved=read(key), v=saved?.item||current.item;
+ $('counter').textContent='Caso '+(visible.indexOf(i)+1)+' de '+visible.length;
+ $('status').textContent=state(i);$('reason').textContent=current.reason;
+ $('raw').textContent=current.raw||'Sin texto extraído. Comprueba el PDF.';
+ $('num').value=v?.numero??current.numero??'';$('q').value=v?.q||'';
+ box.forEach((b,j)=>{b.value=v?.o[j]||'';radio[j].checked=v?.a===j});
+ $('note').value=saved?.note||'';
+ const url=row.url+'#page='+current.page;
+ $('page').textContent='PDF oficial · pág. '+current.page;
+ $('pdf').href=url;if($('frame').src!==url)$('frame').src=url;
+ $('prev').disabled=i===visible[0];$('next').disabled=i===visible.at(-1);
+}
+function refresh(target){
+ if(!row)return;
+ stats();visible=items.map((_,i)=>i).filter(i=>!$('filter').value||state(i)===$('filter').value);
+ $('list').replaceChildren(...visible.map(i=>new Option('N.º '+(items[i].numero??'?')+' · '+state(i),i)));
+ show(visible.includes(target)?target:visible[0])
+}
+function resolve(s){
+ const v=form();
+ if(s==='Validada'){
+ if(!v.numero||!Number.isInteger(v.numero)||v.numero<1||!v.q||v.o.some(x=>!x)||v.a<0){$('msg').textContent='Completa número, enunciado, cuatro opciones y clave.';return}
+ if(JSON.stringify(v)!==JSON.stringify(current.item))s='Corregida'
+ }
+ if(store(s)){const next=visible[visible.indexOf(idx)+1];refresh(next??idx)}
+}
+async function load(){
+ const request=++version;current=null;$('panel').hidden=true;$('msg').textContent='Cargando…';items=[];visible=[];$('list').replaceChildren();
+ row=rows[$('cat').value];
+ try{const data=await get('revision/'+row.file);if(request!==version)return;items=data;refresh(items.findIndex((_,i)=>state(i)==='Pendiente'))}
+ catch(e){$('msg').textContent='No se pudo cargar el archivo de revisión. '+e.message}
+}
+$('cat').onchange=load;$('filter').onchange=()=>refresh();$('list').onchange=()=>show(Number($('list').value));
+$('prev').onclick=()=>show(visible[visible.indexOf(idx)-1]);$('next').onclick=()=>show(visible[visible.indexOf(idx)+1]);
+$('panel').oninput=()=>store('Duda');
+$('save').onclick=()=>resolve('Validada');$('doubt').onclick=()=>resolve('Duda');$('omit').onclick=()=>resolve('Descartada');
+$('reset').onclick=()=>{if(confirm('¿Restaurar el texto original de esta incidencia?')){localStorage.removeItem(key);refresh(idx)}};
+$('export').onclick=()=>{
+ const data=Object.keys(localStorage).filter(k=>k.startsWith(prefix)).map(read);
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='revision-scs.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+};
+get('catalogo.json').then(data=>{
+ rows=data.filter(x=>x.issues).sort((a,b)=>a.issues-b.issues);
+ if(!rows.length)throw Error('Sin incidencias publicadas');
+ rows.forEach((r,i)=>$('cat').add(new Option(r.name+' · '+r.group+' ('+r.issues+')',i)));
+ const chosen=rows.findIndex(r=>r.file===new URLSearchParams(location.search).get('file'));if(chosen>=0)$('cat').value=chosen;
+ load()
+}).catch(e=>$('msg').textContent='No se pudo abrir la revisión. '+e.message);
+</script></html>
