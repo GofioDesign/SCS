@@ -43,7 +43,10 @@ def catalog():
 def parse(pdf):
     lines=[]
     for page in pdf:
-        for line in page.get_text().splitlines():
+        page_text=page.get_text()
+        page_text=re.split(r'(?im)^\s*Página\s+\d+\s+de\s+\d+|^\s*En la dirección https://sede\.',page_text)[0]
+        page_text=re.split(r'(?i)de preguntas de reserva\s*:\s*\d+',page_text,maxsplit=1)[-1]
+        for line in page_text.splitlines():
             line=' '.join(line.split())
             if line:
                 lines.append(line)
@@ -62,8 +65,8 @@ def parse(pdf):
         if parts[1::2]!=list('ABCD'):
             raise ValueError((i,len(keys),body[:350]))
         q,*o=[' '.join(t.split()) for t in parts[::2]]
-        if not all([q,*o]) or 'electrónico siguiente' in body:
-            raise ValueError((i,len(keys),body[:300]))
+        if not all([q,*o]) or re.search('electrónico siguiente|Listado de preguntas definitivo|verifica_doc',body,re.I):
+            raise ValueError((i,len(keys),body[-450:]))
         result.append(dict(q=q,o=o,a='ABCD'.index(key[1].upper())))
     if not keys or re.search(r'(?m)^\d+\.\s|^A\)',data[prev:]):
         raise ValueError((len(keys),data[prev:][:300]))
