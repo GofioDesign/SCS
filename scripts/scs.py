@@ -44,8 +44,75 @@ def parse(pdf):
     lines=[]
     for page in pdf:
         page_text=page.get_text()
-        page_text=re.split(r'(?im)^\s*Página\s+\d+\s+de\s+\d+|^\s*En la dirección https://sede\.',page_text)[0]
-        page_text=re.split(r'(?i)de preguntas de reserva\s*:\s*\d+',page_text,maxsplit=1)[-1]
+        page_text=re.sub(r'(?im)^[ \t]*Página\s+\d+\s+de\s+\d+[ \t]*
+        for line in page_text.splitlines():
+            line=' '.join(line.split())
+            if line:
+                lines.append(line)
+    data='\n'.join(lines)
+    keys=list(re.finditer(r'(?im)^Respuesta\s*Correcta\s*:\s*([ABCD])[ \t]*$',data))
+    result=[]
+    prev=0
+    for i,key in enumerate(keys,1):
+        block=data[prev:key.start()]
+        prev=key.end()
+        start=re.search(r'(?m)^'+str(i)+r'\.\s*',block)
+        if not start:
+            raise ValueError((i,len(keys),block[:240]))
+        body=block[start.end():]
+        parts=[]
+        for label in 'ABCD':
+            match=re.search(r'(?m)^'+label+r'\)\s*',body)
+            if not match:
+                raise ValueError((i,len(keys),body[:300]))
+            parts.append(body[:match.start()])
+            body=body[match.end():]
+        parts.append(body)
+        q,*o=[' '.join(t.split()) for t in parts]
+        body=' '.join(parts)
+        if not all([q,*o]) or re.search('electrónico siguiente|Listado de preguntas definitivo|verifica_doc',body,re.I):
+            raise ValueError((i,len(keys),body[-450:]))
+        result.append(dict(q=q,o=o,a='ABCD'.index(key[1].upper())))
+    if not keys or re.search(r'(?m)^\d+\.\s|^A\)',data[prev:]):
+        raise ValueError((len(keys),data[prev:][:300]))
+    return result
+
+def download(row):
+    return get(row['url'])
+
+def main():
+    rows=catalog()
+    rows.sort(key=lambda r: not r['file'].startswith('C1-'))
+    with ThreadPoolExecutor(4) as pool:
+        jobs=[pool.submit(download,r) for r in rows]
+        for row,job in zip(rows,jobs):
+            try:
+                raw=job.result()
+                row['sha256']=hashlib.sha256(raw).hexdigest()
+                with pymupdf.open(stream=raw,filetype='pdf') as pdf:
+                    if not pdf[1].get_text().strip():
+                        import subprocess
+                        image=pdf[1].get_pixmap(dpi=240,colorspace=pymupdf.csGRAY)
+                        print('OCR',row['file'],repr(subprocess.check_output(['tesseract','stdin','stdout','--psm','6'],input=image.tobytes()).decode()[:650]),flush=True)
+                    if 'analisis-clinicos' in row['file']:
+                        print('PAGE',repr(pdf[1].get_text()[:460]),repr(pdf[1].get_text()[-300:]),flush=True)
+                    bank=parse(pdf)
+                (OUT/row['file']).write_text(json.dumps(bank,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+                row['count']=len(bank)
+            except Exception as e:
+                print('ERROR',row['file'],repr(e),flush=True)
+    valid=[r for r in rows if r.get('count')]
+    print('TOTAL',len(valid),sum(r['count'] for r in valid),flush=True)
+    if valid:
+        (OUT/'catalogo.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+    if len(valid)<105:
+        raise SystemExit(1)
+
+if __name__=='__main__':
+    main()
+, '',page_text)
+        page_text=re.sub(r'(?ims)^[ \t]*En la dirección https://sede\..*?electrónico siguiente:\s*\S+', '',page_text)
+        page_text=re.sub(r'(?ims)^[ \t]*Listado de preguntas definitivo.*?de preguntas de reserva\s*:\s*\d+', '',page_text)
         for line in page_text.splitlines():
             line=' '.join(line.split())
             if line:
