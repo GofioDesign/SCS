@@ -1,0 +1,3302 @@
+[
+  {
+    "numero": 1,
+    "q": "Pregunta 1 La ley de Ohm es una expresión matemática que relaciona:",
+    "o": [
+      "El voltaje con la sensibilidad de un interruptor diferencial y su calibre.",
+      "El voltaje con la intensidad y la resistencia de un determinado consumo.",
+      "El voltaje con la potencia de cortocircuito y la resistencia de un determinado consumo.",
+      "El voltaje con la diferencia de potencial y la resistencia de un determinado consumo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 2,
+    "q": "El efecto Joule señala que siempre que circula electricidad a traves de un hilo conductor, se produce:",
+    "o": [
+      "Frío.",
+      "Calor.",
+      "Humedad.",
+      "No se produce nada."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 3,
+    "q": "La resistencia equivalente de dos resistencias iguales de 3 Ohmios dispuestas en paralelo es:",
+    "o": [
+      "6 Ohmios.",
+      "3 Ohmios.",
+      "1,5 Ohmios.",
+      "9 Ohmios."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 4,
+    "q": "En un sistema trifásico las ondas de corriente están desfasadas:",
+    "o": [
+      "120º",
+      "90º",
+      "45º",
+      "30º"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 5,
+    "q": "La tensión compuesta o de línea es:",
+    "o": [
+      "Es la tensión entre los bornes de cada uno de los generadores.",
+      "Es la tensión multiplicada por la intensidad.",
+      "Es la tensión entre cada dos fases.",
+      "Es la tensión sumada a la intensidad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 6,
+    "q": "Los sistemas trifásicos que tienen un punto común, llamado Neutro, están conectados en:",
+    "o": [
+      "Triángulo.",
+      "Serie.",
+      "Estrella.",
+      "Paralelo"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 7,
+    "q": "En un sistema trifásico equilibrado:",
+    "o": [
+      "Cuando las fuentes son de amplitud equilibrada",
+      "Cuando las fuentes son de igual amplitud, frecuencia y fase entre ellas constante y las cargas tienen impedancias iguales entre si.",
+      "Cuando las fuentes son de igual amplitud, frecuencia y fase entre ellas constante y las cargas tienen impedancias equilibradas.",
+      "Cuando las cargas con de impedancias iguales entre si."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 8,
+    "q": "Para transmitir la misma potencia a una carga, un sistema trifásico de distribución tiene:",
+    "o": [
+      "La mitad de pérdidas que uno monofásico.",
+      "El doble de pérdidas que uno monofásico.",
+      "Las mismas pérdidas que uno monofásico.",
+      "La cuarta parte de pérdidas que uno monofásico."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 9,
+    "q": "Los responsables de todos los fenómenos eléctricos porque pueden escapar de la órbita del átomo son:",
+    "o": [
+      "Protones.",
+      "Neutrones.",
+      "Electrones.",
+      "Protones y Neutrones."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 10,
+    "q": "Toda carga eléctrica en movimiento origina a su alrededor:",
+    "o": [
+      "Averías en los sistemas electrónicos.",
+      "Un campo magnético.",
+      "Reduce el aislamiento de los conductores.",
+      "Mejora el aislmiento de los conductores."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 11,
+    "q": "La inducción electromagnética es la:",
+    "o": [
+      "Generación magnética en una resistencia.",
+      "Generación magnética en una impedancia.",
+      "Generación de corriente eléctrica en un circuito por efecto de un campo magnético.",
+      "Generación magnética en un generador."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 12,
+    "q": "Cualquier electroimán solo se comportará como un imán:",
+    "o": [
+      "Siempre.",
+      "Mientras la corriente fluya por el cable.",
+      "Nunca.",
+      "Cuando la tensión y la intensidad tienen la misma amplitud."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 13,
+    "q": "La tensión eléctrica es:",
+    "o": [
+      "La diferencia de potencial entre dos puntos de un circuito, y es necesaria para que la corriente circule entre ellos. La unidad de tensión en el Sistema Internacional es el watio.",
+      "La diferencia de potencial entre dos puntos de un circuito, y es necesaria para que la corriente circule entre ellos. La unidad de tensión en el Sistema Internacional es el voltio.",
+      "La diferencia de corriente entre dos puntos de un circuito, y es necesaria para que la corriente circule entre ellos. La unidad de tensión en el Sistema Internacional es el voltio.",
+      "La diferencia de corriente entre dos puntos de un circuito, y es necesaria para que la corriente circule entre ellos. La unidad de tensión en el Sistema Internacional es el amperio."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 14,
+    "q": "La tensión nominal es el valor convencional de la tensión con la que se denomina un sistema o instalación y, para los que ha sido previsto:",
+    "o": [
+      "El funcionamiento en cortocircuito.",
+      "El aislamiento contra intensidades de defecto.",
+      "El funcionamiento de la puesta a tierra.",
+      "Su funcionamiento y aislamiento."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 15,
+    "q": "La resistencia de un conductor depende básicamente de:",
+    "o": [
+      "Resistividad, intensidad, tensión, potencia.",
+      "Resistividad, intensidad, tensión, longitud",
+      "Resistividad, intensidad, tensión, temperatura.",
+      "El material de que está hecho (resistividad), longitud, sección y temperatura."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 16,
+    "q": "La intensidad es:",
+    "o": [
+      "La cantidad de electrones que se desplazan por segundo a través de un hilo conductor.",
+      "La cantidad de protones que se desplazan por hora a través de un hilo conductor.",
+      "La cantidad de electrones que establecen en un punto de un hilo conductor.",
+      "La cantidad de protones que se establecen en un punto de un hilo conductor."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 17,
+    "q": "En una instalación eléctrica:",
+    "o": [
+      "La potencia conectada es la suma de las potencias de los receptores existentes en la instalación estén o no funcionando, y la potencia instalada es la suma de las potencias absorbidas por los receptores que están simultáneamente conectados a la red.",
+      "La potencia instalada es la suma de las potencias de los receptores existentes en la instalación estén o no funcionando, y la potencia conectada es la suma de las potencias absorbidas por los receptores que están simultáneamente conectados a la red.",
+      "La potencia instalada es la suma de las potencias de los receptores de iluminación existentes en la instalación estén o no funcionando, y la potencia conectada es la suma de las potencias de los receptores de fuerza que están simultáneamente conectados a la red.",
+      "La potencia instalada es la suma de las potencias de los receptores de iluminación existentes en la instalación, y la potencia conectada es la suma de las potencias de los receptores de fuerza."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 18,
+    "q": "La resistencia de puesta a tierra es la:",
+    "o": [
+      "Relación entre la potencia de una instalacion de puesta a tierra y la corriente que la recorre.",
+      "Relación entre la tensión y la corriente de cortocircuito.",
+      "Relación entre la tensión que alcanza con respecto a un punto de potencial cero una instalacion de puesta a tierra y la corriente que la recorre.",
+      "Relación entre la intensidad de una instalacion de puesta a tierra y la tensión que la recorre."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 19,
+    "q": "¿Qué partes básicas comprende un sistema de puesta a tierra?.",
+    "o": [
+      "Electrodo, línea de enlace con tierra y punto de puesta a tierra.",
+      "Línea de enlace con tierra y punto de puesta a tierra.",
+      "Resistencia, línea de enlace con tierra y punto de puesta a tierra.",
+      "Resistencia y punto de puesta a tierra."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 20,
+    "q": "Los tres tipos de electrodos más comunes de un sistema de puesta a tierra son:",
+    "o": [
+      "Picas, descargadores y conexiones equipotenciales.",
+      "Picas, placas y cables enterrados.",
+      "Picas, anillos y cables enterrados.",
+      "Anillos, picas y placas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 21,
+    "q": "El valor de la resistencia a tierra será tal que cualquier masa no pueda dar lugar a tensiones de contacto superiores a:",
+    "o": [
+      "24 V en locales o emplazamientos conductores, y 50 V en los demás casos.",
+      "50 V en locales o emplazamientos conductores, y 24 V en los demás casos.",
+      "72 V en locales o emplazamientos conductores, y 48 V en los demás casos.",
+      "48 V en locales o emplazamientos conductores, y 72 V en los demás casos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 22,
+    "q": "Un amperímetro se conecta:",
+    "o": [
+      "En serie con el circuito cuya corriente se quiere medir.",
+      "En paralelo con el circuito cuya corriente se quiere medir.",
+      "En paralelo con el circuito cuya resistencia se quiere medir.",
+      "En serie con el circuito cuya resistencia se quiere medir."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 23,
+    "q": "Un voltímetro tiene una resistencia interna:",
+    "o": [
+      "Muy pequeña.",
+      "Elevada.",
+      "No tiene resistencia interna.",
+      "Es indiferente el valor de la resistencia."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 24,
+    "q": "Un amperímetro ideal tiene una resistencia interna:",
+    "o": [
+      "Infinita.",
+      "Nula.",
+      "50 Ohmios.",
+      "10 Ohmios."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 25,
+    "q": "En una maniobra eléctrica los seccionadores pueden:",
+    "o": [
+      "Interrumpir corrientes de carga, en condiciones normales de funcionamiento, y circuntancialmente sobrecargas.",
+      "Interrumpir corrientes de cortocircuito.",
+      "Abrirse o cerrarse cuando las cargas no están conectadas.",
+      "Operar como protecciones contra cortocircuitos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 26,
+    "q": "Un fusible es un dispositivo que interrumpe el circuito eléctrico en el que está intercalado cuando:",
+    "o": [
+      "La diferencia de potencial entre los extremos del elemento supera los 5 amperios.",
+      "La intensidad que recorre el elemento soprepasa, durante un tiempo determinado, un cierto valor.",
+      "La diferencia de potencial entre los extremos del elemento supera los 5 watios.",
+      "La temperatura ambiental es superior a los 40ºC."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 27,
+    "q": "Los interruptores diferenciales se pueden utilizar para la protección:",
+    "o": [
+      "Contra contactos indirectos.",
+      "Contra sobretensiones.",
+      "Contra cortocircuitos.",
+      "Contra sobrecargas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 28,
+    "q": "En las maniobras eléctricas, los interruptores:",
+    "o": [
+      "Soportan corrientes de cortocircuito.",
+      "No soportan corrientes de cortocircuito.",
+      "No se pueden abrir en carga.",
+      "Solo permiten la apertura cuando circula la intensidad nominal del circuito"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 29,
+    "q": "¿Qué es el poder de corte de un disposito de conexión?",
+    "o": [
+      "Es el valor de la tensión que un aparato es capaz de interrumpir en las condiciones previstas de empleo y funcionamiento.",
+      "Es el valor de la intensidad que un aparato es capaz de interrumpir bajo una tensión dada y en las condiciones previstas de empleo y funcionamiento.",
+      "Es el valor de la resistencia de cortorcircuito de un dispositivo.",
+      "Es el valor en Kilovoltios que un aparato es capaz de interrumpir en las condiciones previstas de empleo y funcionamiento."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 30,
+    "q": "Un enclavamiento debe:",
+    "o": [
+      "Bloquear el paso de corrientes de cortocircuito.",
+      "Bloquear el paso de sobreintensidades.",
+      "Impedir la falsa maniobra.",
+      "Bloquar sobretensiones"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 31,
+    "q": "La primera regla de oro de seguridad eléctrica indica la apertura en corte visible de todas las fuentes de tensión mediante:",
+    "o": [
+      "Maniobra realizada con iluminación adecuada.",
+      "Maniobra realizada con herramientas aislantes y equipos de protección colectiva.",
+      "Maniobra realizada con herramientas aislantes y equipos de protección individual.",
+      "Seccionadores, interruptores seccionadores e interruptores enchufables."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 32,
+    "q": "Los interruptores automáticos magnetotérmicos tienen como función básica:",
+    "o": [
+      "La interrupción de corrientes de sobrecarga y nominales.",
+      "La interrumpción de corrientes de cortocircuito y nominales.",
+      "La interrupción de corrientes de sobrecarga y cortocircuito.",
+      "La interrrupción de corrientes de cortocircuito y de baja intensidad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 33,
+    "q": "En los circuitos de mando eléctrico de una máquina:",
+    "o": [
+      "Las órdenes de parada tienen prioridad sobre las de marcha.",
+      "Las órdenes de marcha tiene prioridad sobre las de parada.",
+      "No existe prioridad entre la parada y la marcha.",
+      "La prioridad de las órdenes que afecten a la seguridad sólo dependerán del operador."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 34,
+    "q": "Un seccionador es un aparato mecánico de conexión en un circuito eléctrico que :",
+    "o": [
+      "En posición de cerrado asegura una distancia de seccioanmiento.",
+      "En posición de abierto asegura una distancia de seccionamiento.",
+      "En posición de abierto permite la formación de arcos eléctricos entre sus bornes.",
+      "En posición de cerrado permite la formación de arcos eléctricos entre sus bornes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 35,
+    "q": "El seccionador de puesta a tierra sirve para:",
+    "o": [
+      "Poner a tierra y en cortocircuito medios de servicio y partes de la instalación que estén aislados.",
+      "Proteger a la puesta a tierra de cortocircuitos.",
+      "Poner en cortocuito medios de servicio y partes de la instalación que estén aislados.",
+      "Proteger a la puesta a tierra ante sobrecargas eléctricas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 36,
+    "q": "Un conmutador tiene la capacidad de:",
+    "o": [
+      "Proteger contra sobrecargas y cambiar el paso de la corriente de un circuito a otro.",
+      "Proteger contra contactos directos y cambiar el paso de la corriente de un circuito a otro.",
+      "Proteger contra contactos indirectos y cambiar el paso de la corriente de un circuito a otro.",
+      "Cambiar el paso de la corriente de un circuito a otro."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 37,
+    "q": "En la previsión de cargas los lugares de consumo de baja tensión según la ITC BT10 del Reglamento electrotécnico para baja tensión se podrán clasificar en:",
+    "o": [
+      "Edificios destinados a: centros comerciales, viviendas e industrias.",
+      "Edificios: destinados principalmente a viviendas, comerciales o de oficinas, destinados a una industria específica, destinados a una concentración de industrias.",
+      "Edificios destinados a usos: administrativos, comerciales, hospitalarios o industrias.",
+      "Edificios destinados a fines especiales, viviendas, comerciales e industriales."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 38,
+    "q": "La demanda de potencia determinará la carga a prever en edificios comerciales o de oficinas y no podrá ser nunca inferior a:",
+    "o": [
+      "125 watios por metro cuadrado y planta, con un mínimo por local de 3450 w a 230 V y coeficiente de simultaneidad 1.",
+      "150 watios por metro cuadrado y planta, con un mínimo por local de 3450 w a 230 V y coeficiente de simultaneidad 1.",
+      "100 watios por metro cuadrado y planta, con un mínimo por local de 3450 w a 230 V y coeficiente de simultaneidad 1.",
+      "125 watios por metro cuadrado y planta, con un mínimo por local de 3450 w a 230 V y coeficiente de simultaneidad 0,8."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 39,
+    "q": "La sección de los conductores eléctricos de baja tensión en viviendas y para otras instalaciones interiores se determinará de forma que la caída de tensión entre el origen de la instalación interior y cualquier punto de utilización sea:",
+    "o": [
+      "de un 3,5% para alumbrado y 5,5% para los demás usos.",
+      "de un 3,5% para alumbrado y 5,5% para fuerza.",
+      "de un 3,0% para alumbrado y 5,0% para los demás usos.",
+      "de un 5,0% para alumbrado y 3,0% para los demás usos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 40,
+    "q": "Para instalaciones industriales con origen en la salida del transformador de la propiedad, las caídas de tensión máximas admisibles serán:",
+    "o": [
+      "de un 3,0% para alumbrado y 5,0% para los demás usos.",
+      "de un 3,5% para alumbrado y 5,5% para fuerza.",
+      "de un 4,5% para alumbrado y 6,5% para los demás usos.",
+      "de un 6,5% para alumbrado y 4,5% para los demás usos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 41,
+    "q": "Si el conductor de protección no forma parte de la canalización de alimentación eléctrica y tiene protección mecánica la sección mínima será de:",
+    "o": [
+      "de 2,5 mm².",
+      "de 4 mm².",
+      "de 6 mm².",
+      "de 1,5 mm²."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 42,
+    "q": "Si el conductor de protección no forma parte de la canalización de alimentación eléctrica y no tiene protección mecánica la sección mínima será de:",
+    "o": [
+      "de 2,5 mm².",
+      "de 4 mm².",
+      "de 6 mm².",
+      "de 1,5 mm²."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 43,
+    "q": "En instalaciones interiores, para tener en cuenta las corrientes armónicas debidas a cargas no lineales y posibles desequilibrios, salvo justificación por cálculo, la sección del conductor neutro será como mínimo:",
+    "o": [
+      "La mitad que la de los conductores de las fases.",
+      "El doble que la de los conductores de las fases.",
+      "Igual al conductor de neutro de la acometida.",
+      "Igual que la de los conductores de las fases."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 44,
+    "q": "En un circuito trifásico de baja tensión de una instalación interior la intensidad admisible máxima será mayor si el aislamiento es de:",
+    "o": [
+      "PVC.",
+      "XLPE.",
+      "Ambos tipos de aislamiento se comportan igual ante el paso de la intensidad.",
+      "Dependerá del aislamiento del conductor de neutro."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 45,
+    "q": "En las redes de baja tensión subterráneas las intensidades máximas admisibles de los conductores se establecerán de acuerdo a la temperaturas máximas de servicio permanentes siguientes:",
+    "o": [
+      "PVC 70ºC; XLPE 90ºC; EPR 90ºC.",
+      "PVC 90ºC; XLPE 90ºC; EPR 90ºC.",
+      "PVC 70ºC; XLPE 70ºC; EPR 90ºC.",
+      "PVC 90ºC; XLPE 70ºC; EPR 70ºC."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 46,
+    "q": "En redes de distribución de baja tensión enterradas, en circuitos de secciones idénticas y aislamiento de XLPE, la intensidad máxima admisible será mayor si los conductores son de:",
+    "o": [
+      "Aluminio.",
+      "Cobre.",
+      "Es indiferente el material del que estén constituidos los conductores.",
+      "El aluminio y el cobre tendrán intensidades máximas admisibles idénticas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 47,
+    "q": "En redes de distribución de baja tensión con cables directamente enterrados, a medida que la profundidad es mayor se aplican factores de corrección a las intensidades máximas admisibles de manera que:",
+    "o": [
+      "A mayor profundidad de montaje, la intensidad máxima admisible de los conductores de idéntica sección es menor.",
+      "A menor profundidad de montaje, la intensidad máxima admisible de conductores de idéntica sección es menor.",
+      "Es indiferente la profundidad de montaje para la determinación de la intensidad máxima admisible.",
+      "La profundidad de montaje no afecta a la intensidad máxima admisible de un conductor si está directamente enterrado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 48,
+    "q": "Si una línea tiene 3 conductores activos (trifásica), cada conductor soportará:",
+    "o": [
+      "Más intensidad que si la línea fuera monofásica (dos conductores activos) de la misma sección, pero solo en el caso de que lleve neutro.",
+      "Más intensidad que si la línea fuera monofásica (dos conductores activos) de la misma sección.",
+      "Es indiferente que la línea sea monofásica que trifásica.",
+      "Menos intensidad que si es monofásica (dos conductores activos) de la misma sección."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 49,
+    "q": "En un esquema eléctrico la representación gráfica de la bobina de control de un contactor (de una sola bobina) lleva consigo las referencias alfanuméricas:",
+    "o": [
+      "A1-A2",
+      "1A-2A",
+      "AA1-AA2",
+      "1AA-2AA"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 50,
+    "q": "Un esquema eléctrico en el que se representa cada conductor con un trazo independiente se denomina:",
+    "o": [
+      "Esquema unifilar.",
+      "Esquema multifilar.",
+      "Esquema de principio.",
+      "Esquema explicativo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 51,
+    "q": "En la representación gráfica de un contacto auxiliar de un esquema desarrollado cada bornes se referencia con dos cifras. Si la segunda cifra del primer borne es un 1 y del segundo un 2:, la función del contacto es:",
+    "o": [
+      "Normalmente cerrado.",
+      "Normalmente abierto.",
+      "Temporizada normalmente cerrada.",
+      "Temporizada normalmente abierta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 52,
+    "q": "Un esquema unifilar representa conjuntos de hilos o cables que intereconectan los mismos dispositivos con:",
+    "o": [
+      "Una sola línea.",
+      "Dos líneas.",
+      "Tres líneas y el neutro.",
+      "Una línea y el neutro."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 53,
+    "q": "Las bornas de los contactos de potencia de un dispositivo tretrapolar se representan gráficamente en un esquema desarrollado con las referencias siguientes:",
+    "o": [
+      "De 1 a 8.",
+      "De 1 a 4.",
+      "De 1 a 6.",
+      "De 1 a 3."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 54,
+    "q": "Cuando un grupo de conductores se representa gráficamente en un esquema unifilar por un trazo único se puede indicar la cantidad de los mismos añadiendo:",
+    "o": [
+      "El mismo número de pequeños trazos oblicuos al trazo único.",
+      "El mismo número de pequeños trazos perpendiculares al trazo único.",
+      "El mismo número de pequeños círculos al final del trazo único.",
+      "El mismo número de pequeños cuadrados al final del trazo único."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 55,
+    "q": "Según la UNE_EN 60617 el símbolo de representación de un terminal se hace con un:",
+    "o": [
+      "Rectágulo.",
+      "Triángulo.",
+      "Cuadrado.",
+      "Circunferencia."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 56,
+    "q": "El símbolo de representación gráfica de la masa o chásis según la UNE_EN 60617 es :",
+    "o": [
+      "Con tres líneas paralelas horizontales.",
+      "Con cuatro líneas paralelas horizontales.",
+      "Con tres líneas paralelas oblicuas.",
+      "Con cuatro líneas paralelas oblicuas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 57,
+    "q": "El símbolo de representación de la corriente alterna es:",
+    "o": [
+      "Una onda senoidal.",
+      "Una onda triangular.",
+      "Una línea horizontal.",
+      "Dos líneas horizontales."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 58,
+    "q": "El símbolo eléctrico de una lámpara es:",
+    "o": [
+      "Un cuadrado con una cruz en su interior.",
+      "Un círculo con una cruz en su interior.",
+      "Un triángulo con una cruz en su interior.",
+      "Un círculo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 59,
+    "q": "Cuando se representa el símbolo eléctrico de un relé, y en el interior del mismo se indica la letra I seguida del símbolo mayor, ¿de qué tipo de relé estamos hablando?:",
+    "o": [
+      "Relé de máxima tensión.",
+      "Relé de corriente diferencial.",
+      "Relé de sobreintensidad.",
+      "Relé de intensidad mínima."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 60,
+    "q": "El símbolo eléctrico de la corriente continua se representa:",
+    "o": [
+      "Con una línea continua.",
+      "Con dos líneas paralelas, una continua y otra discontinua",
+      "Con dos líneas paralelas, una continua y otra discontinua",
+      "Con una onda senoidal."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 61,
+    "q": "¿Cuál es el propósito principal del mantenimiento predictivo en los transformadores eléctricos?",
+    "o": [
+      "Prevenir fallas inesperadas y costosas.",
+      "Realizar inspecciones visuales periódicas.",
+      "Reemplazar todos los componentes internos periódicamente.",
+      "Reducir la vida útil del equipo."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 62,
+    "q": "¿Cuál de los siguientes métodos se utiliza comúnmente para detectar fugas de aceite en un transformador eléctrico?",
+    "o": [
+      "Prueba de hermeticidad con gas trazador",
+      "Inspección visual externa.",
+      "Prueba de resistencia de aislamiento.",
+      "Prueba r.p.m."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 63,
+    "q": "¿Cuál es el deslizamiento nominal en un motor eléctrico trifásico con funcionamiento correcto?",
+    "o": [
+      "2",
+      "3",
+      "Oscila entre 1 y 3",
+      "Oscila entre 0,3 y 0,4"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 64,
+    "q": "La velocidad sincrónica para un motor trabajando a una frecuencia de 50Hz y con 4 polos será de:",
+    "o": [
+      "1800 rpm",
+      "1000 rpm",
+      "2000 rpm",
+      "1500 rpm"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 65,
+    "q": "La intensidad punta absorbida en el arranque a plena carga en arranque directo de un motor eléctrico es de:",
+    "o": [
+      "1,5 a 2 veces la intensidad nominal.",
+      "3 veces la intensidad nominal.",
+      "Oscila entre 1 y 3 veces la intensidad nominal.",
+      "6 a 8 veces la intensidad nominal."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 66,
+    "q": "Un motor trifásico con rotor en jaula de ardilla, su arranque directo tiene una duración media de :",
+    "o": [
+      "De 3 a 7 segundos",
+      "De 7 a 12 segundos.",
+      "Instantáneo , 0 segundos.",
+      "De 2 a 3 segundos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 67,
+    "q": "En el arranque directo de un motor trifásico con rotor en cortocircuito , ¿Qué le ocurre a la Intensidad respecto a la velocidad?:",
+    "o": [
+      "La intensidad aumenta a medida que se alcanza la velocidad nominal.",
+      "La intensidad disminuye a medida que se alcanza la velocidad nominal.",
+      "La intensidad se mantiene constante con respecto a la velocidad.",
+      "No existe relación entre ambas variables"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 68,
+    "q": "En el esquema eléctrico de arranque de un motor, de manera general los fusibles de protección se colocarán:",
+    "o": [
+      "Justo después del contactor eléctrico.",
+      "Justo antes del contactor eléctrico.",
+      "Justo después del relé de protección.",
+      "Entre el contactor y el relé de protección."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 69,
+    "q": "En el arranque directo de un motor trifásico con rotor en cortocircuito , ¿Qué le ocurre a la Intensidad respecto a la velocidad?:",
+    "o": [
+      "La intensidad aumenta a medida que se alcanza la velocidad nominal.",
+      "La intensidad disminuye a medida que se alcanza la velocidad nominal.",
+      "La intensidad se mantiene constante con respecto a la velocidad.",
+      "No existe relación entre ambas variables"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 70,
+    "q": "¿Cuál es la función principal de los anillos rozantes en un generador rotativo de corriente continua?",
+    "o": [
+      "Proporcionar un sistema de enfriamiento adicional al generador.",
+      "Controlar la velocidad de rotación del generador.",
+      "Transferir la corriente eléctrica desde el rotor hacia el estator.",
+      "Mantener el equilibrio del rotor durante la operación."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 71,
+    "q": "¿Cuál es el propósito de realizar pruebas de megado en los devanados de un generador rotativo de corriente continua?",
+    "o": [
+      "Medir la resistencia de los devanados del estator.",
+      "Detectar posibles fallas en el aislamiento de los devanados",
+      "Verificar la polaridad de los imanes del rotor.",
+      "Evaluar la eficiencia del generador en condiciones de carga."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 72,
+    "q": "En un cuadro eléctrico, ¿qué representa el esquema de potencia?",
+    "o": [
+      "La distribución del cableado en el panel.",
+      "La secuencia de arranque y paro de los motores.",
+      "La disposición de los componentes eléctricos y su interconexión.",
+      "La ubicación de los dispositivos de protección."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 73,
+    "q": "¿Cuál es la función principal de los esquemas de mando en un cuadro eléctrico?",
+    "o": [
+      "Controlar la potencia suministrada a los motores eléctricos.",
+      "Proporcionar la distribución adecuada de la energía eléctrica.",
+      "Indicar el estado de funcionamiento de los dispositivos de protección.",
+      "Establecer la lógica de operación de los elementos de control."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 74,
+    "q": "¿Cuál es la finalidad de un relé de tiempo en un esquema de mando?",
+    "o": [
+      "Controlar la temperatura del motor.",
+      "Controlar la temperatura del motor.",
+      "Establecer retardos en las secuencias de operación.",
+      "Proteger contra sobretensiones en el sistema."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 75,
+    "q": "¿Cuál es el propósito de un variador de frecuencia en la regulación de motores eléctricos?",
+    "o": [
+      "Establecer la secuencia de arranque y paro del motor.",
+      "Controlar la velocidad de rotación del motor.",
+      "Proteger contra sobrecargas y cortocircuitos.",
+      "Regular la potencia suministrada al motor."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 76,
+    "q": "¿Qué tipo de protección se utiliza para evitar el sobrecalentamiento de un motor eléctrico?",
+    "o": [
+      "Protección contra cortocircuitos.",
+      "Protección contra sobrecargas.",
+      "Protección contra sobretensiones.",
+      "Protección contra inversión de giro."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 77,
+    "q": "¿Cuál es la función principal de un PLC (Controlador Lógico Programable) en un sistema automatizado?",
+    "o": [
+      "Regular la velocidad de los motores.",
+      "Establecer la comunicación con otros dispositivos.",
+      "Controlar la temperatura de los componentes eléctricos.",
+      "Establecer la secuencia de arranque y paro de los motores."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 78,
+    "q": "¿Cuál es el propósito de un interruptor Automático Magnetotérmico en un cuadro eléctrico?",
+    "o": [
+      "Controlar la velocidad de los motores.",
+      "Regular la potencia suministrada al motor.",
+      "Proteger contra sobrecargas y cortocircuitos.",
+      "Establecer la secuencia de arranque y paro del motor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 79,
+    "q": "¿Cuál es la función de los fusibles en un cuadro eléctrico?",
+    "o": [
+      "Controlar la temperatura del motor.",
+      "Establecer la secuencia de arranque y paro del motor.",
+      "Proteger contra sobrecargas y cortocircuitos.",
+      "Regular la potencia suministrada al motor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 80,
+    "q": "¿Cuál es una de las ventajas principales de utilizar autómatas programables en la industria manufacturera?",
+    "o": [
+      "Mayor durabilidad de los equipos.",
+      "Reducción de costos de producción.",
+      "Mayor precisión en el control de procesos.",
+      "Aumento de la productividad de los trabajadores."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 81,
+    "q": "¿Qué tipo de comunicación se utiliza comúnmente entre autómatas programables en sistemas distribuidos?",
+    "o": [
+      "Ethernet",
+      "USB",
+      "RS-232",
+      "WiFi"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 82,
+    "q": "¿Cuál es el dispositivo más comúnmente utilizado para invertir el giro de un motor eléctrico?",
+    "o": [
+      "Interruptor de encendido/apagado.",
+      "Variador de frecuencia.",
+      "Relé térmico.",
+      "Contactor inversor."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 83,
+    "q": "¿Cuál es el objetivo principal de una instalación de enlace?",
+    "o": [
+      "Suministrar energía eléctrica a una vivienda.",
+      "Garantizar la seguridad de las personas y las instalaciones.",
+      "Controlar el consumo energético.",
+      "Optimizar la eficiencia de los equipos eléctricos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 84,
+    "q": "¿Cuál es la máxima tensión nominal para una instalación de enlace?",
+    "o": [
+      "230 V.",
+      "400 V.",
+      "1 kV",
+      "10 kV."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 85,
+    "q": "¿Cuál es el nivel mínimo de aislamiento requerido para las canalizaciones enterradas de una instalación de enlace?",
+    "o": [
+      "500 V.",
+      "750 V.",
+      "600 V /1 kV.",
+      "1,5 kV."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 86,
+    "q": "¿En qué casos se requiere una puesta a tierra en una instalación de enlace?",
+    "o": [
+      "Siempre que haya instalados equipos electrónicos sensibles.",
+      "Cuando la resistencia de puesta a tierra sea superior a 10 ohmios.",
+      "Siempre que exista un riesgo de contacto directo con partes conductoras.",
+      "Cuando la potencia contratada sea superior a 20 kW."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 87,
+    "q": "En un motor eléctrico trifásico se produce una menor caída de tensión en la línea de alimentación cuando el arranque:",
+    "o": [
+      "Es directo.",
+      "Se realiza con una conexión estrella triángulo.",
+      "Se realiza una conexión triángulo estrella.",
+      "Es indirecto."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 88,
+    "q": "¿Cuál es la causa más común de fallos en los anillos rozantes de un generador rotativo de corriente continua?",
+    "o": [
+      "Desgaste excesivo debido a la fricción.",
+      "Sobrecalentamiento del rotor durante la operación.",
+      "Contaminación por polvo y suciedad.",
+      "Efecto de la corrosión debido a la humedad."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 89,
+    "q": "¿En qué casos se requiere una iluminación de emergencia en un local de pública concurrencia?",
+    "o": [
+      "Cuando la potencia contratada sea superior a 20 kW.",
+      "Siempre que existan zonas de paso o evacuación.",
+      "Cuando se utilicen equipos electrónicos sensibles.",
+      "En plazas y espacios abiertos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 90,
+    "q": "Según la ITC-BT-16, ¿cuál es la precisión mínima exigida para los contadores en instalaciones eléctricas?",
+    "o": [
+      "1%.",
+      "2%.",
+      "5%",
+      "10%."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 91,
+    "q": "Según la ITC-BT-16, ¿cuál es la función principal de un contador de energía en una instalación eléctrica?",
+    "o": [
+      "Controlar la potencia contratada.",
+      "Medir el consumo de energía eléctrica.",
+      "Establecer el perfil de carga.",
+      "Garantizar la seguridad de la instalación."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 92,
+    "q": "Según la ITC-BT-16, ¿cuál es el período máximo de facturación permitido para los contadores en una instalación eléctrica?",
+    "o": [
+      "1 mes.",
+      "2 meses.",
+      "3 meses.",
+      "6 meses."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 93,
+    "q": "Según la ITC-BT-16, ¿qué es la telemedida en relación con los contadores de energía?",
+    "o": [
+      "La capacidad de enviar datos de consumo de forma remota.",
+      "La medición de la potencia reactiva.",
+      "La medición del consumo en tiempo real.",
+      "La capacidad de programar la discriminación horaria."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 94,
+    "q": "Según la ITC-BT-16, ¿ cuál es el período máximo de facturación permitido para los contadores en una instalación eléctrica?",
+    "o": [
+      "1 mes.",
+      "2 meses.",
+      "3 meses.",
+      "6 meses."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 95,
+    "q": "Según ITC-BT-15, en la derivación individual los tubos y canales protectores tendrán una sección nominal que permita ampliar la sección de los conductores inicialmente instalados en un:",
+    "o": [
+      "100 %",
+      "150 %",
+      "0%",
+      "200%"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 96,
+    "q": "Según ITC-BT-15, en la derivación individual los diámetros exteriores nominales mínimos de los tubos serán de:",
+    "o": [
+      "40 mm",
+      "90 mm",
+      "32 mm",
+      "20 mm"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 97,
+    "q": "Según ITC-BT-15, en la derivación individual se dispondrá de un tubo de reserva por cada:",
+    "o": [
+      "Cinco derivaciones individuales o fracción.",
+      "Dos derivaciones individuales o fracción.",
+      "Diez derivaciones individuales o fracción.",
+      "Doce derivaciones individuales o fracción."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 98,
+    "q": "Según ITC-BT-15, en la derivación individual , en locales donde no esté definida la partición, se instalará como mínimo:",
+    "o": [
+      "Un tubo por cada 50 m² de superficie.",
+      "Un tubo por cada 60 m² de superficie.",
+      "Un tubo por cada 100 m² de superficie.",
+      "Un tubo por cada 200 m² de superficie."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 99,
+    "q": "Según ITC-BT-15, para el caso de cables aislados en el interior de tubos enterrados, la derivación individual cumplirá lo que se indica en la :",
+    "o": [
+      "ITC-BT 05",
+      "ITC-BT 12",
+      "ITC-BT 20",
+      "ITC-BT 07"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 100,
+    "q": "Según ITC-BT-15, la caída de tensión máxima admisible será para el caso de contadores concentrados en mas de un lugar del:",
+    "o": [
+      "0,5%",
+      "1%",
+      "2%",
+      "1,5%"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 101,
+    "q": "Según ITC-BT-15, la caída de tensión máxima admisible será para el caso de contadores totalmente concentrados del:",
+    "o": [
+      "0,5%",
+      "1%",
+      "2%",
+      "1,5%"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 102,
+    "q": "Según ITC-BT-15, la caída de tensión máxima admisible será para el caso de derivación individual en suministro para único usuario en que no existe línea de alimentación del:",
+    "o": [
+      "5%",
+      "1%",
+      "2%",
+      "1,5%"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 103,
+    "q": "Según ITC-BT-15, en la derivación individual la sección mínima para los cables polares, neutro y protección será :",
+    "o": [
+      "6 mm",
+      "10 mm",
+      "2,5 mm",
+      "1,5 mm"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 104,
+    "q": "Según ITC-BT-15, en la derivación individual la sección mínima para el hilo de mando de color rojo, será :",
+    "o": [
+      "6 mm",
+      "10 mm",
+      "2,5 mm",
+      "1,5 mm"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 105,
+    "q": "Según Guía de Interpretación Instalaciones de enlace conectadas a la red de distribución. Guía NRZ103, en la derivación individual el grado de resistencia al impacto de las canales será :",
+    "o": [
+      "Baja.",
+      "Alta.",
+      "Media.",
+      "Muy Alta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 106,
+    "q": "Según Guía de Interpretación Instalaciones de enlace conectadas a la red de distribución. Guía NRZ103, la sección mínima recomendada para los cables polares, neutro y protección será:",
+    "o": [
+      "6 mm",
+      "10 mm",
+      "2,5 mm",
+      "1,5 mm"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 107,
+    "q": "Según la ITC-BT-25, ¿cuál es la tensión nominal de una instalación interior de vivienda?",
+    "o": [
+      "120 V.",
+      "230 V.",
+      "400 V.",
+      "600 V."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 108,
+    "q": "Según la ITC-BT-25, ¿cuál es la corriente máxima admisible en un circuito de iluminación en una vivienda?",
+    "o": [
+      "10 A.",
+      "16 A.",
+      "20 A.",
+      "25 A."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 109,
+    "q": "¿Cuál es la altura mínima de los elementos de mando y protección en una instalación interior de un local comercial?",
+    "o": [
+      "0,8 metros.",
+      "1 metro.",
+      "1,2 metros.",
+      "1,5 metros"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 110,
+    "q": "Según la ITC-BT-25, ¿cuál es la protección mínima requerida para los circuitos de enchufes en una vivienda?",
+    "o": [
+      "Interruptor automático de 10 A.",
+      "Interruptor automático de 16 A.",
+      "Interruptor diferencial de 30 mA.",
+      "Interruptor diferencial de 300 mA."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 111,
+    "q": "Según la ITC-BT-25, ¿en qué ubicación se deben instalar los cuadros de protección en una vivienda?",
+    "o": [
+      "En el exterior de la vivienda.",
+      "En el pasillo central.",
+      "En el cuarto de contadores.",
+      "Cerca de la entrada principal."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 112,
+    "q": "Según la ITC-BT-25, el numero mínimo de tomas de corriente que se instalarán en un dormitorio de 10 m² sera de:",
+    "o": [
+      "Dos bases de 10 A 2p+T",
+      "Una base de 16 A 2p+T",
+      "Tres bases de 16 A 2p+T",
+      "Tres bases de 10 A 2p+T"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 113,
+    "q": "¿Qué tipo de altavoces se utilizan en una instalación de megafonía?",
+    "o": [
+      "Altavoces de alta fidelidad.",
+      "Altavoces de ordenador.",
+      "Altavoces inalámbricos.",
+      "Altavoces de techo o pared."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 114,
+    "q": "¿Cuál es el elemento clave para el enrutamiento de señales en una instalación de megafonía?",
+    "o": [
+      "El mezclador de audio .",
+      "El reproductor de música.",
+      "El cable de alimentación.",
+      "El micrófono inalámbrico."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 115,
+    "q": "¿Cuál es la categoría de cable requerida para redes Ethernet de alta velocidad, como 10GBASE-T?",
+    "o": [
+      "Categoría 5e.",
+      "Categoría 6.",
+      "Categoría 6A .",
+      "Categoría 7."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 116,
+    "q": "Según las normas de telefonía, ¿cuál es la función principal de una centralita telefónica?",
+    "o": [
+      "Establecer comunicación con dispositivos móviles.",
+      "Interconectar diferentes líneas telefónicas.",
+      "Proporcionar acceso a internet.",
+      "Transmitir señales de televisión por cable."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 117,
+    "q": "¿Cuál es el estándar más comúnmente utilizado para la transmisión de voz en sistemas de telefonía analógica?",
+    "o": [
+      "GSM.",
+      "VoIP.",
+      "ISDN.",
+      "PSTN."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 118,
+    "q": "Según la ITC-BT-25, en la instalación interior de una vivienda , la instalación que comprende el circuito de aire acondicionado estará formada como mínimo :",
+    "o": [
+      "Conductores de sección mínima de 2´5 mm² e interruptor automático de corte omnipolar de 16 A.",
+      "Conductores de sección mínima de 6 mm² e interruptor automático de corte omnipolar de 16 A.",
+      "Conductores de sección mínima de 6 mm² e interruptor automático de corte omnipolar de 25 A.",
+      "Conductores de sección mínima de 4 mm² e interruptor automático de corte omnipolar de 25 A."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 119,
+    "q": "Según el REBT, ¿Cuál es el objetivo principal de una estación transformadora de energía eléctrica?",
+    "o": [
+      "Generar energía eléctrica a partir de fuentes renovables.",
+      "Transmitir la energía eléctrica a larga distancia.",
+      "Transformar la energía eléctrica a diferentes niveles de tensión.",
+      "Almacenar la energía eléctrica para su uso posterior."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 120,
+    "q": "Según el REBT, ¿Qué tipo de transformador se utiliza comúnmente en una estación transformadora de energía eléctrica?",
+    "o": [
+      "Transformador de distribución.",
+      "Transformador de medida.",
+      "Transformador de potencia.",
+      "Transformador de aislamiento."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 121,
+    "q": "Según el REBT, ¿Cuál es el nivel de tensión nominal utilizado en una estación transformadora de energía eléctrica?",
+    "o": [
+      "220/380 V.",
+      "230/400 V.",
+      "400/690 V.",
+      "1.000/20.000 V."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 122,
+    "q": "Según el REBT, ¿Qué tipo de conexión se utiliza para la interconexión de transformadores en una estación transformadora de energía eléctrica?",
+    "o": [
+      "Conexión en paralelo.",
+      "Conexión en serie.",
+      "Conexión en delta .",
+      "Conexión estrella."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 123,
+    "q": "Según el REBT, ¿cuál es el límite de potencia para considerar una instalación como una estación transformadora de energía eléctrica?",
+    "o": [
+      "Potencia superior a 100 kVA.",
+      "Potencia superior a 1 MVA.",
+      "Potencia superior a 10 MVA.",
+      "Potencia superior a 100 MVA."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 124,
+    "q": "Según el REBT, ¿cuál es la distancia mínima de seguridad entre una estación transformadora de energía eléctrica y una construcción o vía pública?",
+    "o": [
+      "1 metro.",
+      "3 metros.",
+      "5 metros",
+      "10 metros."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 125,
+    "q": "Según el Reglamento de medidas de seguridad en las instalaciones eléctricas de alta tensión, ¿cuál es el voltaje nominal de una red eléctrica de distribución de baja tensión?",
+    "o": [
+      "110 V",
+      "220 V",
+      "400 V",
+      "690 V"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 126,
+    "q": "¿Cuál es el nivel máximo de tensión nominal de una red eléctrica de distribución de tercera categoría?",
+    "o": [
+      "Hasta 1 kV",
+      "Hasta 10 kV",
+      "Hasta 30 kV",
+      "Hasta 110 kV"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 127,
+    "q": "Según el Reglamento de medidas de seguridad en las instalaciones eléctricas de alta tensión, ¿cuál es el límite máximo de caída de tensión permitido en una red eléctrica de distribución?",
+    "o": [
+      "1%",
+      "3%",
+      "5%",
+      "10%"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 128,
+    "q": "¿Qué significa el término \"peaje de acceso\" en el contexto de la tarifación eléctrica?",
+    "o": [
+      "El coste por la utilización de las infraestructuras de transporte y distribución eléctrica.",
+      "La tarifa aplicada a los vehículos eléctricos para el acceso a las estaciones de carga.",
+      "El peaje impuesto a las instalaciones de generación eléctrica renovable.",
+      "La tasa por el consumo excesivo de energía eléctrica."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 129,
+    "q": "Según la normativa española, ¿cuál es el límite máximo de potencia contratada para los hogares con una tarifa de acceso 2.0?",
+    "o": [
+      "3,45 kW",
+      "4,6 kW",
+      "5,75 kW",
+      "6,9 kW"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 130,
+    "q": "El Real Decreto que aprueba el Reglamento electrotécnico para la baja tensión es:",
+    "o": [
+      "Real Decreto 337/2014, de 9 de mayo",
+      "Real Decreto 842/2022, de 2 de agosto",
+      "Real Decreto 223/2008, de 15 de febrero",
+      "Real Decreto 203/2021, de 30 de marzo"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 131,
+    "q": "La profundidad de enterramiento de las tomas de tierra, nunca serán inferior a:",
+    "o": [
+      "0,25 m",
+      "0,10 m",
+      "0,82 m",
+      "0,50 m"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 132,
+    "q": "La ITC que regula las instalaciones de puesta a tierra según el Real Decreto que aprueba el Reglamento electrotécnico es la número:",
+    "o": [
+      "ITC-BT-14",
+      "ITC-BT-6",
+      "ITC-BT-18",
+      "ITC-BT-40"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 133,
+    "q": "Una alimentación automática en los servicios de seguridad, en locales de pública concurrencia, se clasifica, según la duración de conmutación, en las siguientes categorías:",
+    "o": [
+      "Sin corte, corte muy breve",
+      "Corte breve, corte mediano",
+      "Corte largo",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 134,
+    "q": "El alumbrado de evacuación en locales de pública concurrencia es:",
+    "o": [
+      "La parte del alumbrado de seguridad previsto para garantizar el reconocimiento y la utilización de los medios o rutas de evacuación, cuando los locales estén o puedan estar ocupados.",
+      "La parte del alumbrado de seguridad previsto para evitar todo riesgo de pánico.",
+      "Parte del alumbrado de emergencia que permite la continuidad de las actividades normales.",
+      "Es el alumbrado de emergencia previsto para garantizar la seguridad de las personas que evacuen una zona o que tienen que terminar un trabajo potencialmente peligroso antes de abandonar la zona."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 135,
+    "q": "En los locales de pública concurrencia, las fuentes de alimentación para los servicios de seguridad que se pueden utilizar son:",
+    "o": [
+      "Todas son correctas",
+      "Baterías de acumuladores",
+      "Generadores independientes",
+      "Derivaciones separadas de la red de distribución."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 136,
+    "q": "Es obligatorio situar el alumbrado de seguridad en las siguientes zonas de los locales de pública concurrencia:",
+    "o": [
+      "En todos los recintos cuya ocupación sea mayor a 120 personas",
+      "En todos los recintos cuya ocupación sea mayor a 100 personas",
+      "En todos los recintos cuya ocupación sea mayor a 175 personas",
+      "En todos los recintos cuya ocupación sea mayor a 190 personas"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 137,
+    "q": "La ITC-BT-29 regula:",
+    "o": [
+      "La previsión de cargas para suministros en baja tensión",
+      "Las instalaciones en locales de características especiales",
+      "Las prescripciones particulares para la instalaciones eléctricas de los locales con riesgo de incendio o explosión.",
+      "Las instalaciones de alumbrado exterior"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 138,
+    "q": "Según la ITC-BT-29, se considera \"Modo de protección\":",
+    "o": [
+      "Conjunto de medidas específicas aplicadas a un equipo eléctrico para impedir la inflamación de una atmósfera explosiva que lo circunde.",
+      "Conjunto de medidas inespecíficas aplicadas a un equipo eléctrico para impedir la inflamación de una atmósfera explosiva que lo circunde.",
+      "Ninguna es correcta",
+      "No se necesitan medidas de protección según esta Instrucción Técnica."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 139,
+    "q": "Las clases de emplazamiento para la instalaciones eléctricas de los locales con riesgo de incendio o explosión son:",
+    "o": [
+      "Zona de emplazamiento Clase 1 y Clase 4",
+      "Zona de emplazamiento Clase 4 y Clase 2",
+      "Zona de emplazamiento Clase 1 y Clase 2.",
+      "Zona de emplazamiento Clase 3 y Clase 4"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 140,
+    "q": "La ITC-BA-28 se aplica a locales de pública concurrencia como:",
+    "o": [
+      "Locales de espectáculos",
+      "Locales de reunión y trabajo",
+      "Todas son correctas",
+      "Locales de actividades recreativas"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 141,
+    "q": "Son instalaciones en locales de características especiales, aquellas que se realizan en:",
+    "o": [
+      "Locales mojados",
+      "Todas las anteriores son correctas",
+      "Locales a temperatura elevada",
+      "Locales con riesgo de corrosión"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 142,
+    "q": "Son locales o emplazamientos a temperatura elevada aquellos donde la temperatura del aire ambiente es susceptible de sobrepasar frecuentemente:",
+    "o": [
+      "Los 30 grados",
+      "Los 45 grados",
+      "Los 35 grados",
+      "Los 40 grados"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 143,
+    "q": "Los locales afectos a un servicio eléctrico cumplirán con la siguiente condición:",
+    "o": [
+      "Estarán obligatoriamente cerrados con llave cuando no haya en ellos personal de servicio",
+      "Las puertas se abrirán hacia el exterior",
+      "Podrá colocarse en el pasillo cualquier tipo de objeto",
+      "Los locales que tengan personal de servicio permanente, no estarán dotados de un alumbrado de seguridad"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 144,
+    "q": "Las instalaciones en locales en que existan baterías de acumuladores deberán cumplir las siguientes prescripciones:",
+    "o": [
+      "El equipo eléctrico utilizado no estará protegido contra los efectos de vapores y gases desprendidos por el electrolito",
+      "Todas las respuestas son falsas",
+      "Las luminarias no serán de material apropiado para soportar el ambiente corrosivo y evitar la penetración de gases en su interior",
+      "Los locales no tendrán que estar provistos de una ventilación natural o forzada que garantice una renovación perfecta y rápida del aire"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 145,
+    "q": "Son instalaciones con fines especiales:",
+    "o": [
+      "Las instalaciones eléctricas de los gimnasios.",
+      "Las instalaciones eléctricas de las asociaciones de vecinos",
+      "Las instalaciones eléctricas de las piscinas, pediluvios y fuentes ornamentales.",
+      "Las instalaciones eléctricas de centros oftalmológicos"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 146,
+    "q": "El ámbito de aplicación de Instrucción Técnica Complementaria-Baja Tensión-32 trata de los requisitos particulares de los sistemas de instalación del equipo eléctrico de:",
+    "o": [
+      "Grúas",
+      "Aparatos de elevación",
+      "Cintas transportadoras",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 147,
+    "q": "Se entiende por \"Redes de Distribución Pública\" :",
+    "o": [
+      "Las redes eléctricas que pertenecen o son explotadas por empresas cuyo fin principal es la distribución de energía eléctrica para su autoconsumo.",
+      "Las redes eléctricas que pertenecen o son explotadas por empresas públicas cuyo fin principal es la distribución de energía eléctrica principalmente para su autoconsumo y de venta a terceros.",
+      "Las redes eléctricas que pertenecen o son explotadas por la Administración Pública.",
+      "Las redes eléctricas que pertenecen o son explotadas por empresas cuyo fin principal es la distribución de energía eléctrica para su venta a terceros."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 148,
+    "q": "Las Instalaciones Generadoras se clasifican, atendiendo a su funcionamiento respecto a la Red de Distribución Pública, en:",
+    "o": [
+      "Instalaciones generadoras aisladas",
+      "Instalaciones generadoras asistidas",
+      "Instalaciones generadoras interconectadas",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 149,
+    "q": "Los locales donde estén instalados los motores térmicos, cualquiera que sea su potencia, deberán estar:",
+    "o": [
+      "Suficientemente ventilados",
+      "No necesitan ventilación",
+      "Con la mínima calefacción",
+      "Ninguna es correcta"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 150,
+    "q": "El objeto y campo de aplicación de la ITC-BT-40 se aplica a las instalaciones generadoras, entendiendo como tales:",
+    "o": [
+      "Las destinadas a transformar cualquier tipo de energía no eléctrica en energía térmica",
+      "Las destinadas a transformar cualquier tipo de energía no eléctrica en energía eléctrica",
+      "Las destinadas a transformar cualquier tipo de energía no eléctrica en energía nuclear",
+      "Las destinadas a transformar cualquier tipo de energía no eléctrica en energía mecánica"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 151,
+    "q": "Las instalaciones generadoras aisladas, según la ITC-BT-40, son:",
+    "o": [
+      "Aquellas en las que puede existir conexión eléctrica alguna con la Red de Distribución Pública.",
+      "No existe ese tipo de instalaciones",
+      "Aquellas en las que no puede existir conexión eléctrica alguna con la Red de Distribución Pública.",
+      "Ninguna es correctamente"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 152,
+    "q": "La potencia máxima de las centrales interconectadas a una Red de Distribución Pública, estará condicionada por las características de ésta. Entre esas características estarían:",
+    "o": [
+      "Tensión de servicio",
+      "Todas son correctas",
+      "Potencia de cortocircuito",
+      "Potencia consumida en la red de baja tensión"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 153,
+    "q": "¿Cuál es uno de los componentes principales de un sistema de energía solar fotovoltaica?",
+    "o": [
+      "Inversor",
+      "Turbina de viento",
+      "Transformador de corriente alterna",
+      "Célula de combustible"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 154,
+    "q": "¿Cuál de las siguientes aplicaciones es una forma común de utilizar la energía solar fotovoltaica?",
+    "o": [
+      "Calefacción geotérmica",
+      "Generación de energía nuclear",
+      "Carga de vehículos eléctricos",
+      "Producción de biogás"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 155,
+    "q": "¿Qué componente es responsable de convertir la luz solar en electricidad en un sistema fotovoltaico?:",
+    "o": [
+      "Baterías",
+      "Caja de fusibles",
+      "Panel solar",
+      "Regulador de carga"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 156,
+    "q": "La energía solar fotovoltaica se puede aplicar en:",
+    "o": [
+      "Electrificación de fábricas",
+      "Alumbrado de jardín",
+      "Electrificación de viviendas",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 157,
+    "q": "Una instalación correctamente dimensionada, en términos de rentabilidad, es aquella:",
+    "o": [
+      "Que autoconsume instantáneamente el máximo de energía posible sin verter demasiada a la red",
+      "Que autoconsume instantáneamente el máximo de energía posible vertiendo demasiada a la red",
+      "Que verte más energía a la red de la que autoconsume",
+      "La que no verte ninguna energía a la red"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 158,
+    "q": "Para calcular el dimensionamiento de una instalación solar fotovoltaica:",
+    "o": [
+      "No es necesario saber el consumo de electricidad previo a la instalación",
+      "Cualquier espacio es válido",
+      "Ninguna de las respuestas es correcta",
+      "El paso imprescindible es saber cuánta placas solares se van a necesitar, la potencia, el espacio necesario y cuantas baterías, en el caso de instalaciones aisladas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 159,
+    "q": "Un sistema solar conectado a red está compuesto por:",
+    "o": [
+      "Red eléctricas",
+      "Paneles solares",
+      "Inversor de red y equipo de monitoreo",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 160,
+    "q": "En las plantas fotovoltaicas conectadas a red:",
+    "o": [
+      "El consumo utilizado es independiente a la energía generada por los paneles.",
+      "Tienen una autonomía completa a través del uso de baterías que conservan la energía sobrante.",
+      "Tienen que utilizar siempre baterías recargables.",
+      "Hay que tener en cuenta la potencia diaria a consumir"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 161,
+    "q": "Cuál de las siguientes afirmaciones es cierta sobre la energía solar fotovoltaica:",
+    "o": [
+      "Solo puede generar electricidad durante el día",
+      "No se puede utilizar en áreas con climas nublados",
+      "Es una fuente de energía renovable y limpia",
+      "Requiere el uso de combustibles fósiles para funcionar"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 162,
+    "q": "¿Cuál es la función principal de las baterías de condensadores de un sistema eléctrico?",
+    "o": [
+      "Almacenar energía para suministrarla en momentos de alta demanda",
+      "Estabilizar la tensión y mejorar el factor de potencia",
+      "Proporcionar energía de respaldo durante cortes de suministro eléctricos",
+      "Regular la frecuencia y evitar fluctuaciones en la red eléctricas"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 163,
+    "q": "¿Cuál es la aplicación principal de los sistemas de alimentación ininterrumpida (SAIs)?",
+    "o": [
+      "Mantener el suministro de energía en caso de interrupción en la red eléctrica",
+      "Almacenar energía renovable para su uso posterior",
+      "Aumentar la capacidad de carga de los dispositivos electrónicos",
+      "Regular la tensión eléctrica en instalaciones industriales"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 164,
+    "q": "Ventaja principal de utilizar baterías de condensadores en un sistema eléctrico:",
+    "o": [
+      "Reducción de la facturación eléctrica",
+      "Mayor vida útil de los equipos electrónicos",
+      "Aumento de la capacidad de carga de los circuitos",
+      "Optimización de la eficiencia energética"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 165,
+    "q": "Diferencia fundamental entre una batería de condensadores y un sistema de alimentación ininterrumpida:",
+    "o": [
+      "Las baterías de condensadores almacenan energía, mientras que los SAIs la suministran",
+      "Los SAIs mejoran el factor de potencia, mientras que las batería de condensadores mantienen el suministro constante",
+      "Las baterías de condensadores son más eficientes que los SAIs en términos de consumo energético",
+      "Los SAIs son utilizados en instalaciones industriales, mientras que las baterías de condensadores se emplean en aplicaciones residenciales"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 166,
+    "q": "Principal ventaja de utilizar baterías de condensadores en un sistema de alimentación ininterrumpida (UPS)",
+    "o": [
+      "Proporcionar una mayor capacidad de almacenamiento de enegía",
+      "Mejoran la eficiencia energética del sistema",
+      "Aumentan la potencia de salida del sistema",
+      "Reducen el riesgo de cortocircuitos en el sistema"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 167,
+    "q": "¿Cuál es una recomendación importante para el mantenimiento de las baterías de condensadores en un sistema de alimentación ininterrumpida?",
+    "o": [
+      "Reemplazar todas las baterías al mismo tiempo",
+      "Descargar completamente las baterías antes de recargarlas",
+      "Realizar pruebas de capacidad regularmente",
+      "Mantener las baterías en un ambiente extremadamente frío"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 168,
+    "q": "¿Qué riesgo se debe tener en cuenta al manipular baterías de condensadores en un sistema de alimentación ininterrumpida?",
+    "o": [
+      "Riesgo de sobrecalentamiento de las baterías",
+      "Riesgo de exposición a radiación electromagnética",
+      "Riesgo de fuga de gases tóxicos",
+      "Riesgo de explosión por acumulación de carga estática"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 169,
+    "q": "Medida de seguridad básica al manipular baterías de condensadores en un sistema de alimentación ininterrumpida:",
+    "o": [
+      "Usar guantes aislantes para evitar descargas eléctricas",
+      "Mantener las baterías cerca de fuentes de calor para evitar la congelación",
+      "Realizar todas las operaciones de manipulación con las baterías conectadas",
+      "Almacenar las baterías en un lugar sin ventilación para evitar la oxidación"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 170,
+    "q": "El máximo responsable en caso de un incendio en nuestro centro hospitalario",
+    "o": [
+      "Jefe de equipo de primera intervención",
+      "Jefe de Emergencia",
+      "Jefe de Equipo de Alarma y Evacuación",
+      "Jefe de primeros auxilios"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 171,
+    "q": "Si estamos ante un incendio de un cuadro eléctrico, el extintor o medio más adecuado para apagarlo es:",
+    "o": [
+      "Extintor de polvo ABC",
+      "BIE",
+      "Extintor CO2",
+      "Agua"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 172,
+    "q": "En los extintores la letra que aparece, nos indica :",
+    "o": [
+      "Clase del fuego",
+      "Agente extintor",
+      "Tamaño del fuego",
+      "capacidad del extintor"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 173,
+    "q": "¿ Cuáles son los sistemas de detención de incendios actuales ?",
+    "o": [
+      "sistema convencional, convencional direccionable y analógico dirrecionable",
+      "sistema acustico, optico y direccionable",
+      "analógico y estructural",
+      "automáticos, semi automático y manual"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 174,
+    "q": "Si en nuestro centro hospitalario tenemos que instalar un sistema de detención de incendios que tenga la capacidad de ajustar la sensibilidad noche y día, sensibilidad de detector, mensajes de mantenimiento. Que sistema utilizaríamos:",
+    "o": [
+      "sistema convencional",
+      "sistema óptico",
+      "sistema analógico direccionable",
+      "sistema convencional direccionable"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 175,
+    "q": "Si en un centro de salud pequeño, (entre seis y ocho zonas de cinco detectores cada zona ) necesitamos instalar un sistema de detención de incendios, cuyas principales características sean: sencillez pero eficiente, bajo coste y bajo mantenimiento. Que sistema utilizaríamos",
+    "o": [
+      "sistema convencional",
+      "sistema óptico",
+      "sistema analógico convencional",
+      "sistema convencional direccionable"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 176,
+    "q": "De los diferentes tipos de detectores de humos, cual de ellos se encuentra en desuso por utilizar componentes radiactivos",
+    "o": [
+      "detector óptico",
+      "detector fotoeléctrico",
+      "detectores iónicos",
+      "detectores infrarrojos"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 177,
+    "q": "¿Qué tipo de detector utilizaríamos, en una zona donde la propagación del humo seria rápida, como puede ser almacenes de uniformes, maderas y en general cualquier producto que no tenga componentes líquidos, gaseosos o químicos?",
+    "o": [
+      "detector óptico",
+      "detector fotoeléctrico",
+      "detectores iónicos",
+      "detectores infrarrojos"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 178,
+    "q": "¿Qué detector utilizaríamos en la sala de calderas o en cocina, donde la temperatura es por lo general alta y ademas se producen aumentos de temperatura repentinos de forma habitual?",
+    "o": [
+      "detector infrarrojos",
+      "detector fotoeléctrico",
+      "detectores iónicos",
+      "detectores términos"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 179,
+    "q": "¿Qué tipo de detectores utilizan haces de luz infrarroja para detectar objetos. Esta constituido por un emisor y receptor de infrarrojos, cuando detecta humo, este interrumpe el haz de luz y activa una alarma. Se utiliza en grandes naves donde la instalación de otro sistema tendría un coste muy elevado?",
+    "o": [
+      "detector lineal de infrarrojos",
+      "detector lineal fotoeléctrico",
+      "detector exponencial de infrarrojos",
+      "detectores exponencial fotoeléctricos"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 180,
+    "q": "Los grupos contra incendios tienen una bomba auxiliar, para mantener la presión en la instalación:",
+    "o": [
+      "bomba de presión",
+      "bomba jockey",
+      "bomba centrifuga",
+      "bomba sumergible"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 181,
+    "q": "Los detectores de humos son sensible a:",
+    "o": [
+      "incremento rápido de la temperatura",
+      "sensibles a las radiaciones ultravioletas",
+      "sensibles a los infrarrojos",
+      "son sensibles a las partículas visibles de luz azul"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 182,
+    "q": "¿Qué instrucción tecnico complementaria de baja tensión ( ITC BT ) habla de instalaciones de sistemas de automatización, gestion técnica de la energía y seguridad para viviendas y edificios?",
+    "o": [
+      "ITC BT 19",
+      "ITC BT 38",
+      "ITC BT 09",
+      "ITC BT 51"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 183,
+    "q": "Cuando hablamos de un \"nodo\" en un sistema de automatización y gestión de la energía, a que nos referimos:",
+    "o": [
+      "Cada una de las unidades del sistema capaces de recibir y procesar información comunicando, cuando proceda con otras unidades , dentro del mismo sistema.",
+      "Es el dispositivo encargado de realizar el control de algún elemento del Sistema, como por ejemplo, electroválvulas (suministro de agua, gas, etc.), motores (persianas, puertas, etc.), sirenas de alarma, reguladores de luz, etc.",
+      "Sensor, mando a distancia, teclado u otro dispositivo que envía información.",
+      "Todas las señales de entrada al sistema para procesar y posterior actuar sobre las salidas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 184,
+    "q": "Cuando hablamos de un \"actuador\" en un sistema de automatización y gestión de la energía, a que nos referimos:",
+    "o": [
+      "Cada una de las unidades del sistema capaces de recibir y procesar información comunicando, cuando proceda con otras unidades , dentro del mismo sistema.",
+      "Es el dispositivo encargado de realizar el control de algún elemento del Sistema, como por ejemplo, electroválvulas (suministro de agua, gas, etc.), motores (persianas, puertas, etc.), sirenas de alarma, reguladores de luz, etc.",
+      "Sensor, mando a distancia, teclado u otro dispositivo que envía información.",
+      "Todas las señales de entrada al sistema para procesar y posterior actuar sobre las salidas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 185,
+    "q": "Los sistemas de automatización, gestión técnica de la energía y seguridad para viviendas y edificios, también son conocidos como:",
+    "o": [
+      "Sistemas domóticos",
+      "sistemas autónomos",
+      "sistemas robótico",
+      "sistemas empíricos"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 186,
+    "q": "Los sistemas de automatización, gestión técnica de la energía y seguridad para viviendas las siglas ITC hacen referencia a:",
+    "o": [
+      "instrucciones técnicas complementarias",
+      "instrucciones comunes de telecomunicaciones",
+      "instalaciones central de televisión",
+      "reglamento de infraestructuras común de telecomunicaciones"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 187,
+    "q": "Los sistemas de automatización, gestión técnica de la energía y seguridad para viviendas, la topología domótica puede ser :",
+    "o": [
+      "anillo y árbol",
+      "estrella",
+      "bus o línea",
+      "todas las anteriores y sus combinaciones son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 188,
+    "q": "Los sistemas domóticos en el cual todos los componentes se unen a un nodo central que dispone de funciones de control y mando se le denominan:",
+    "o": [
+      "sistema árbol",
+      "sistema descentralizado",
+      "sistema concentrado",
+      "sistema centralizado"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 189,
+    "q": "En una instalación domótica, a cada una de las unidades del sistema capaces de recibir y procesar información, comunicando, cuando proceda con otras unidades, dentro del mismo sistema, se le denominan:",
+    "o": [
+      "actuadores",
+      "nodos",
+      "centralita",
+      "RITI"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 190,
+    "q": "En una instalación domótica cuando la transmisión sea por radio, La norma UNE-EN 50.065-1 establece los requisitos de compatibilidad electromagnéticas para la señales:",
+    "o": [
+      "de 3 kHz hasta 148 kHz.",
+      "de 3 kHz hasta 148,5 kHz.",
+      "de 30 kHz hasta 148,5 kHz.",
+      "de 5 kHz hasta 148,5 kHz."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 191,
+    "q": "¿Qué instrucción tecnico complementaria de baja tensión ( ITC BT ) habla instalaciones con fines especiales, infraestructura para la recarga de vehículos eléctricos?",
+    "o": [
+      "ITC BT 34",
+      "ITC BT 05",
+      "ITC BT 52",
+      "ITC BT 09"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 192,
+    "q": "En una instalación domótica, los sistemas que usan en todo o en parte señales transmitidas por cables específicos para dicha función, tales como cable de pares trenzados, paralelo, coaxial, fibra óptica son sistemas:",
+    "o": [
+      "sistemas que usa señales radiadas",
+      "sistema de corrientes portadoras",
+      "sistemas que usan señales transmitidas por cables específicos",
+      "sistemas satélite"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 193,
+    "q": "Las lámparas de quirófano deben disponer de un suministro especial complementario que debe entrar en servIcIo:",
+    "o": [
+      "Antes de 15 segundos.",
+      "Antes de 5 segundos.",
+      "Antes de 0,5 segundos.",
+      "Antes de 0,1 segundos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 194,
+    "q": "Los suelos de quirófanos y salas de intervención serán de tipo antielectrostático y su resistencia de aislamiento será como máximo de :",
+    "o": [
+      "10 ohmios",
+      "100 ohmios.",
+      "1 megaohmio.",
+      "30 ohmios."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 195,
+    "q": "El reglamento REBT correspondiente a salas de intervención y quirófano, en el apartado de Muy Baja Tensión de Seguridad (MBTS), nos habla de los valores de tensión empleados en AC y DC.",
+    "o": [
+      "No superior a 24 V en corriente alterna y 50 V en corriente continua",
+      "No superior a 12 V en corriente alterna y 36 V en corriente continua.",
+      "No superior a 06 V en corriente alterna y 33 V en corriente continua.",
+      "No superior a 220 V en corriente alterna y 380 V en corriente continua."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 196,
+    "q": "¿Dónde debe de estar situado el cuadro de alarma (repetidor) del dispositivo de vigilancia del nivel de aislamiento?",
+    "o": [
+      "En el cuadro de mando y protección.",
+      "En el interior del quirófano o sala de intervención y ser fácilmente visible y accesible.",
+      "En el pasillo, lo más cerca al quirofano.",
+      "En el despacho del supervisor."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 197,
+    "q": "En las instalaciones de quirófano el embarrado de equipontecialidad y el embarrado de protección estarán unidos mediante un cable aislado de:",
+    "o": [
+      "De cobre o aluminio de al menos 16mm.",
+      "De cobre de al menos 6mm.",
+      "De cobre de al menos 16mm.",
+      "De cobre o aluminio de 25mm."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 198,
+    "q": "En los quirófanos se emplearán dispositivos de protección diferencial de alta sensibilidad para la protección individual de aquellos equipos que no estén alimentados a través de un transformador de aislamiento, aunque el empleo de los mismos no exime de la necesidad de puesta a tierra y equipotencialidad.",
+    "o": [
+      "Menor o igual a 30mA clase AC",
+      "Mayor o igual a 30 mA clase A.",
+      "Menor o igual a 300 mA clase A.",
+      "Menor o igual a 30 mA clase A."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 199,
+    "q": "Los quirófanos o salas de intervención en los que se empleen mezclas anestésicas gaseosas o agentes desinfectantes inflamables, deberán ser consideradas como:",
+    "o": [
+      "Clase I; Zona 1.",
+      "Clase II; Zona 1.",
+      "Clase II; Zona 2.",
+      "Clase I; Zona 3."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 200,
+    "q": "Se realizará un control, del correcto funcionamiento del dispositivo de vigilancia de aislamiento y de los dispositivos de protección.",
+    "o": [
+      "Al menos uno diario.",
+      "Al menos uno a la semana.",
+      "Al menos uno al mes.",
+      "Al menos uno al trimestre."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 201,
+    "q": "En los quirófanos y salas de intervención , se realizarán medidas de continuidad y de resistencia de aislamiento, de los diversos circuitos y serán recogidos en el libro de mantenimiento del quirófano.",
+    "o": [
+      "Al menos uno diario.",
+      "Al menos uno a la semana.",
+      "Al menos uno al mes.",
+      "Al menos uno al trimestre."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 202,
+    "q": "Todas las partes metálicas accesibles en quirófanos y salas de intervención han de estar unidas al embarrado de equipotencialidad, mediante conductores de cobre aislados e independientes. La impedancia entre estas partes y el embarrado (EE) no debera¿ exceder:",
+    "o": [
+      "0,25 ohmios.",
+      "0,5 ohmios",
+      "0,15 ohmios.",
+      "0,10 ohmios."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 203,
+    "q": "En quirófano y sala de intervención la impedancia entre el embarrado común de puesta a tierra de cada quirófano o sala de intervención y las conexiones a masa, o los contactos de tierra de las bases de toma de corriente, no deberá exceder:",
+    "o": [
+      "0,5 ohmios.",
+      "0,2 ohmios.",
+      "0,7 ohmios.",
+      "0,9 ohmios."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 204,
+    "q": "Es obligatorio el empleo de transformadores de aislamiento o de separación de circuitos, por cada quirófano o sala de intervención, para aumentar la fiabilidad de la alimentación eléctrica:",
+    "o": [
+      "3 transformadores como mínimo uno por fase.",
+      "Depende de la empresa suministradora.",
+      "Según la distancia ente cuadro eléctrico y el quirofano.",
+      "Como mínimo uno por quirófano."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 205,
+    "q": "Todas las masas metálicas de los receptores invasivos eléctricamente, deben conectarse a través de un conductor de protección a:",
+    "o": [
+      "Embarrado de equipotencialidad.",
+      "Un embarrado común de puesta a tierra de protección.",
+      "Un transformador de aislamiento.",
+      "Una fase de la línea general de alimentación."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 206,
+    "q": "¿Cuándo se debe de desconectar la toma de tierra de una mesa quirúrgica de un quirófano?",
+    "o": [
+      "Cuando de vaya a realizar una intervención quirúrgica.",
+      "Cuando la mesa trabaje con batería.",
+      "Nunca.",
+      "Siempre."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 207,
+    "q": "Cuando la instalación de alumbrado general en quirófano se sitúe a una altura del suelo inferior a 2,5 metros o cuando sus interruptores presenten partes metálicas accesibles, deberá ser protegida contra contactos indirectos:",
+    "o": [
+      "Mediante un dispositivo magnetotérmico.",
+      "Mediante un dispositivo magnético.",
+      "Mediante un dispositivo diferencial.",
+      "Mediante un dispositivo de vigilancia de nivel de aislamiento."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 208,
+    "q": "¿Qué color deberá emplearse para identificar los conductores de equipotencialidad y de protección en los quirófanos?",
+    "o": [
+      "Negro.",
+      "Azul.",
+      "Ninguno son conductores desnudos.",
+      "Verde-amarillo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 209,
+    "q": "La diferencia de potencial entre las partes metálicas accesible y el embarrado de equipotencialidad no deberá exceder en condiciones normales de:",
+    "o": [
+      "24 V eficaces.",
+      "125 V eficaces.",
+      "10 mV eficaces.",
+      "100 mV eficaces."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 210,
+    "q": "¿Qué dispositivo tiene como misión aumentar la fiabilidad de la alimentación eléctrica a aquellos equipos en los que una interrupción del suministro puede poner en peligro, directa o indirectamente, al paciente o al personal implicado y para limitar las corrientes de fuga que pudieran producirse en los quirófano ?",
+    "o": [
+      "Autoclave.",
+      "Grupo electrógeno.",
+      "Vigilante de tensión.",
+      "Transformador de aislamiento."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 211,
+    "q": "¿Cuál el la objetivo principal de conectar un pararrayos a tierra ?",
+    "o": [
+      "Evitar la acumulación de corriente estática.",
+      "Proporcionar energía adicional al pararrayos.",
+      "Reducir el riesgo de descargas eléctricas.",
+      "Redirigir las descargas eléctricas atmosféricas cercanas a tierra."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 212,
+    "q": "¿Cuál de las siguientes afirmaciones es cierta sobre la protección ofrecida por un pararrayos?",
+    "o": [
+      "Los pararrayos garantizan una protección completa ante los rayos.",
+      "Los pararrayos solo protegen a los edificios y no a las personas.",
+      "Los pararrayos limitan los riesgos de daños pero no los eliminan por completo.",
+      "Los pararrayos solo protegen contra descargas eléctricas internas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 213,
+    "q": "¿Cuáles son los tipos principales de pararrayos?",
+    "o": [
+      "Pararrayos de Franklin, pararrayos de PDC y pararrayos de jaula de Faraday.",
+      "Pararrayos de cobre, pararrayos de aluminio y pararrayos de acero.",
+      "Pararrayos de tierra, pararrayos de aire y pararrayos de agua.",
+      "Pararrayos de interior, pararrayos de exterior y pararrayos móviles."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 214,
+    "q": "¿Cuáles son las partes principales que componen un pararrayos convencional?",
+    "o": [
+      "Conductor de descarga, puntas captoras y sistema de puesta a tierra.",
+      "Receptor de energía, antena y sistema de anclaje.",
+      "Aislante de corriente, transformador y sistema de protección contra sobrecargas.",
+      "Caja de conexiones, interruptor automático y sistema de protección térmica."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 215,
+    "q": "¿Cuál es el valor máximo que tiene que tener la tierra de un pararrayos?",
+    "o": [
+      "15 ohmios.",
+      "17 ohmios.",
+      "30 ohmios.",
+      "10 ohmios."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 216,
+    "q": "Cuando vemos la siguiente nomenclatura en un pararrayos, qué nos indica PDC:",
+    "o": [
+      "Que es un pararrayos Franklin.",
+      "Que es un pararrayos mixto.",
+      "Que es un pararrayos con sistema de cebado o ionizante.",
+      "Que es un pararrayos de puntas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 217,
+    "q": "Qué tipo de pararrayos emite un trazador ascendente continuo con un tiempo de avance, de modo que se anticipa al descenso del rayo y puede captarlo antes de que impacte contra cualquier otro objeto dentro de su radio de protección:",
+    "o": [
+      "Pararrayos Franklin.",
+      "Pararrayos ionizante o con sistema de cebado.",
+      "Pararrayos jaula de Faraday.",
+      "Pararrayos mixto."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 218,
+    "q": "Qué norma Españolas (UNE) nos habla de la protección contra el rayo, pararrayos con sistema de cebado:",
+    "o": [
+      "UNE 23423.",
+      "UNE 21186.",
+      "UNE 22186.",
+      "UNE 21286."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 219,
+    "q": "¿Un sistema de protección contra el rayo puede compartir la tierra de otras instalaciones o edificaciones cercanas?",
+    "o": [
+      "Según la norma, se debe realizar una toma de tierra para cada dos bajante del pararrayos.",
+      "Según la norma, se puede compartir la toma de tierra con el edificio siempre que no supere los 10 ohmios.",
+      "Según la norma se debe realizar una toma de tierra para cada bajante del pararrayos.",
+      "Según la norma es necesario instalar tres tomas de tierra para cada bajante."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 220,
+    "q": "¿Qué función tiene el contador de rayos en un sistema de protección del rayo?",
+    "o": [
+      "Contar las veces que mantenimiento verifica la instalación.",
+      "Permiten determinar fácilmente si la instalación ha sufrido el impacto de un rayo.",
+      "Determinar la potencia del rayo.",
+      "Comunicar automáticamente a mantenimiento para su revisión."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 221,
+    "q": "¿A qué altura estará el pararrayos por encima de cualquier otro elemento dentro de su radio de protección?",
+    "o": [
+      "A 5 metros.",
+      "A 3 metros.",
+      "A 1 metro.",
+      "A 2 metros."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 222,
+    "q": "El conductor de bajada de un pararrayos con tierra debe tener una sección mínima de:",
+    "o": [
+      "16mm en cobre.",
+      "32mm cobre o aluminio.",
+      "50mm cobre o aluminio",
+      "50 mm en cobre."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 223,
+    "q": "En alumbrado publico exterior intensidad de defecto, umbral de desconexión de los interruptores diferenciales, será como máximo de 300 mA siempre que:",
+    "o": [
+      "La resistencia de puesta a tierra, será como máximo de 30 ohmios.",
+      "La resistencia de puesta a tierra, será como máximo de 50 ohmios.",
+      "La resistencia de puesta a tierra, será como máximo de 80 ohmios.",
+      "La resistencia de puesta a tierra, será como máximo de 100 ohmios."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 224,
+    "q": "¿Qué instrucción técnico complementaria del reglamento de baja tensión ( ITC-BT) nos habla de las instalaciones de alumbrado exterior?",
+    "o": [
+      "ITC-BT 38.",
+      "ITC-BT 28.",
+      "ITC-BT 09.",
+      "ITC-BT 23."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 225,
+    "q": "En alumbrado exterior, los cables serán multipolares o unipolares",
+    "o": [
+      "Cobre y tensión asignada de 0,6/1 kV.",
+      "Cobre o aluminio y tensión asignada de 0,6/1 kV",
+      "Cobre o aluminio y tensión asignada de 0,6/0,750 kV.",
+      "Cobre y tensión asignada de 0,6/0,750 kv."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 226,
+    "q": "¿Cuál es la sección mínima a emplear en los conductores de los cables, incluido el neutro, en alumbrado público cuando la distribución es subterránea?",
+    "o": [
+      "16 mm².",
+      "4 mm².",
+      "10 mm².",
+      "6 mm²."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 227,
+    "q": "En alumbrado exterior, cada cuántos soportes de luminaria se instalará un electrodo de puesta a tierra:",
+    "o": [
+      "Solo al final y al principio de la línea.",
+      "Cada soporte de luminaria se instalara un electrodo.",
+      "Cada 5 soportes de luminaria se instara un electrodo.",
+      "No es necesario instalar un electrodo exclusivo para alumbrado público."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 228,
+    "q": "En alumbrado exterior, los conductores de la red de tierra que unen los electrodos siempre que sean desnudos, deberán ser de:",
+    "o": [
+      "25 mm².",
+      "50 mm².",
+      "16 mm².",
+      "35 mm²."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 229,
+    "q": "En alumbrado público exterior el conductor de protección que une cada soporte con el electrodo o con la red de tierra, será de:",
+    "o": [
+      "16 mm² en cobre.",
+      "6 mm² en cobre.",
+      "16 mm² en cobre o aluminio.",
+      "10 mm² en cobre o aluminio"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 230,
+    "q": "En alumbrado público exterior, la instalación eléctrica en el interior de los soportes, se deberán respetar los siguientes aspectos:",
+    "o": [
+      "Sección mínima 1,5 mm².",
+      "Sección mínima 2,5 mm².",
+      "Sección mínima 4 mm².",
+      "Sección mínima 6 mm²."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 231,
+    "q": "En alumbrado público exterior en una distribución subterránea los tubos irán enterrados a una profundidad mínima de ____ m del nivel del suelo medidos desde la cota inferior del tubo y su diámetro interior no será inferior a 60 mm.",
+    "o": [
+      "0,60 m.",
+      "0,50 m.",
+      "0,40 m.",
+      "0,30 m."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 232,
+    "q": "En alumbrado público, el conductor neutro de cada circuito que parte del cuadro, podrá ser utilizado por otro circuito del mismo cuadro:",
+    "o": [
+      "Siempre y cuando el neutro sea de 16 mm² como mínimo.",
+      "Nunca podrá compartir neutro los diferentes circuitos.",
+      "Siempre que la tierra sea inferior de 30 ohmios.",
+      "Siempre y cuando el neutro sea de 10 mm² como mínimo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 233,
+    "q": "¿Cual es la sección mínima a emplear en los conductores de los cables, incluido el neutro, en alumbrado público cuando la distribución es aérea?",
+    "o": [
+      "16 mm².",
+      "4 mm².",
+      "10 mm².",
+      "6 mm²."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 234,
+    "q": "En alumbrado público se admitirán interruptores diferenciales de intensidad máxima de 500 mA o 1 A, siempre que la resistencia de puesta a tierra medida en la puesta en servicio de la instalación sea:",
+    "o": [
+      "Inferior o igual a 5 ohmios y 1 ohmio, respectivamente.",
+      "Inferior o igual a 50 ohmios y 10 ohmios, respectivamente.",
+      "Inferior o igual a 10 ohmios y 15 ohmios, respectivamente.",
+      "Inferior o igual a 25 ohmios y 30 ohmios, respectivamente."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 235,
+    "q": "Al realizar las verificaciones previas al arranque del grupo electrógeno, debemos verificar que el nivel de aceite esté en:",
+    "o": [
+      "Entre las dos marcas de la varilla.",
+      "Un centímetro por arriba de la marca superior.",
+      "Fuera de las marcas de la varilla.",
+      "Por debajo de la marca inferior de la varilla."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 236,
+    "q": "Elemento del sistema de enfriamiento que impulsa el agua para el enfriamiento de todos los sistemas del motor:",
+    "o": [
+      "Bomba de agua.",
+      "Trampa de agua.",
+      "Bomba de alimentación.",
+      "Bobinas de campo."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 237,
+    "q": "Permite el calentamiento del motor al cerrar el paso del refrigerante hacia el radiador hasta que el motor alcance aproximadamente una temperatura de 80°C.",
+    "o": [
+      "Termostato.",
+      "Amortiguador.",
+      "Regulador de voltaje.",
+      "Bomba de inyección."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 238,
+    "q": "Cuando se va a poner en marcha un grupo electrógeno para prueba, se debe verificar antes varios parámetros:",
+    "o": [
+      "La ventilación de la sala.",
+      "El nivel del líquido refrigerante.",
+      "El nivel del aceite.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 239,
+    "q": "¿Cuál de estas pruebas realizadas a un grupo electrógeno se consideraría mantenimiento predictivo?",
+    "o": [
+      "Cambio de aceite.",
+      "Cambio de líquido refrigerante.",
+      "Limpieza general.",
+      "Análisis del aceite."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 240,
+    "q": "En el cuadro de conmutación Red-grupo ¿qué función tiene el enclavamiento mecánico entre el contactor de red y el contactor de grupo?",
+    "o": [
+      "Que la tensión de línea no supere los 400 V.",
+      "Que la frecuencia sea siempre inferior a 60 Hz.",
+      "Que no puedan conectarse los dos contactores de forma simultánea pues provocaría un accidente grave.",
+      "Que no suba mucho la temperatura de funcionamiento del grupo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 241,
+    "q": "Si un grupo electrógeno se para por alarma de temperatura del motor ¿cuál de las siguientes comprobaciones no habría que hacer?",
+    "o": [
+      "Comprobar la correa del ventilador.",
+      "Verificar que la ventilación del cuarto del grupo sea correcta.",
+      "Comprobar el nivel de carga de la batería.",
+      "Comprobar el sensor de temperatura y sustituirlo si fuera preciso."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 242,
+    "q": "¿Qué función tiene que el selector del cuadro de control se encuentre en la posición \"automático\"?",
+    "o": [
+      "Se fuerza la entrada del disyuntor de RED.",
+      "Se fuerza la entrada del disyuntor de GRUPO.",
+      "El grupo no arrancará en ningún caso mientras el selector esté en esta posición",
+      "Se conecta el disyuntor de red o de grupo según la señal que le llegue del equipo de control de conmutación. Es la posición de funcionamiento normal"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 243,
+    "q": "¿En qué casos arrancará de forma automática un grupo electrógeno en un Centro de Salud?",
+    "o": [
+      "Cuando se produzca un corte en el suministro eléctrico al edificio.",
+      "Cuando la tensión caiga por debajo de la establecida en el control del grupo.",
+      "Todas son correctas.",
+      "Cuando el vigilante de red detecte un fallo en alguna de las fases."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 244,
+    "q": "Una vez que se le da la orden de parada a un grupo electrógeno que está en funcionamiento, el grupo tarda un tiempo en parar, esto es debido a:",
+    "o": [
+      "Que ha de vaciar el depósito de combustible.",
+      "Que necesita enfriar la temperatura del motor.",
+      "Que tiene que esperar a que baje la frecuencia por debajo de 40 Hz.",
+      "Que ha de vaciar el agua del filtro de combustible."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 245,
+    "q": "De los siguientes elementos, ¿Cuál de ellos no es parte habitual de un grupo electrógeno?",
+    "o": [
+      "Motor.",
+      "Panel de control.",
+      "Alternador.",
+      "Caja de cambios."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 246,
+    "q": "El mantenimiento que se realiza cuando deja de funcionar un equipo o máquina de forma inesperada se llama:",
+    "o": [
+      "Preventivo.",
+      "Predictivo.",
+      "Entretenido.",
+      "Correctivo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 247,
+    "q": "El mantenimiento que se realiza a un equipo o máquina siguiendo una una planificación previa se denomina:",
+    "o": [
+      "Mantenimiento correctivo.",
+      "Mantenimiento diferido.",
+      "Mantenimiento preventivo.",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 248,
+    "q": "¿Cuál de los siguientes mantenimientos se podría considerar como mantenimiento predictivo en un grupo electrógeno?",
+    "o": [
+      "Limpieza de elementos del grupo.",
+      "Análisis químico del aceite del grupo.",
+      "Cambio del radiador de agua",
+      "Comprobación del nivel de combustible."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 249,
+    "q": "Las empresas de mantenimiento de ascensores realizarán revisiones periódicas a los mismos con la siguiente frecuencia:",
+    "o": [
+      "Cada dos meses.",
+      "Como mínimo cada mes.",
+      "Como mínimo cada quince días.",
+      "Cada 10 días."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 250,
+    "q": "¿Qué conseguimos con una buena planificación de mantenimiento en una instalación eléctrica?",
+    "o": [
+      "Disminuir las averías graves.",
+      "Aumentar la vida útil de los equipos",
+      "Aumentar la seguridad en la instalación.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 251,
+    "q": "De los siguientes puntos ¿Cuáles se considera parte de un plan de mantenimiento?",
+    "o": [
+      "La orden de trabajo.",
+      "La hoja de ruta.",
+      "Relación de equipos de trabajo a utilizar.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 252,
+    "q": "Según el REBT ¿quién es el responsable de mantener una instalación de baja tensión en buen estado de funcionamiento durante toda su vida útil?",
+    "o": [
+      "La empresa contratada.",
+      "El titular de la instalación.",
+      "Los trabajadores de administración.",
+      "Los organismos de control autorizados"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 253,
+    "q": "De las siguientes actuaciones sobre un cuadro eléctrico ¿cuál podríamos considerar como una actuación de mantenimiento predictivo?",
+    "o": [
+      "Reapriete de aparamenta.",
+      "Limpieza de armarios.",
+      "Revisión con cámara de infrarrojos de temperatura en aparamenta y conexiones.",
+      "Verificación de alumbrado de seguridad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 254,
+    "q": "¿Cuál de los siguientes puntos se consideran parte de un plan de mantenimiento para un transformador de potencia?",
+    "o": [
+      "Desconectar el equipo de la red tomando las medidas necesarias.",
+      "Limpieza general del transformador.",
+      "Comprobación de posibles fugas de aceite.",
+      "Todas las afirmaciones anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 255,
+    "q": "En una buena planificación de mantenimiento el objetivo a conseguir será",
+    "o": [
+      "Minimizar el número de órdenes de mantenimiento correctivas.",
+      "Aumentar el número de órdenes de mantenimiento correctivas.",
+      "Todas las anteriores son correctas.",
+      "Disminuir el precio del equipamiento de seguridad."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 256,
+    "q": "¿Cuál de las siguientes actuaciones no forman parte de un mantenimiento preventivo en un motor eléctrico trifásico?",
+    "o": [
+      "Limpieza del exterior.",
+      "Comprobación de calentamientos anormales.",
+      "Dibujar el esquema de funcionamiento del motor.",
+      "Comprobación del estado de los rodamientos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 257,
+    "q": "¿Cómo se denominan a los dispositivos con hélices utilizados en las centrales eólicas para convertir la energía del viento en electricidad?",
+    "o": [
+      "Aerogeneradores.",
+      "Molinos de viento.",
+      "Multipalas.",
+      "Turbinas radiales."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 258,
+    "q": "¿Cómo se denomina a la energía solar que utiliza su calor para calentar el agua y aprovecharla de forma directa?",
+    "o": [
+      "Pasiva.",
+      "Solar fotovoltaica.",
+      "Solar térmica.",
+      "Eólico solar."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 259,
+    "q": "¿Cuáles de las que se relacionan se consideran ventajas que aporta una correcta gestión medioambiental a una empresa?",
+    "o": [
+      "Mejor utilización de los recursos.",
+      "Mejora la imagen ante la sociedad.",
+      "Organización y satisfacción personal.",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 260,
+    "q": "¿Qué tipo de acciones contaminantes generan el cambio climático?",
+    "o": [
+      "Incineración de residuos.",
+      "Tala de árboles.",
+      "Monóxido de carbono.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 261,
+    "q": "La Constitución española atribuye las competencias en materia de Medio Ambiente:",
+    "o": [
+      "Al Estado en exclusiva.",
+      "A las CCAA en exclusiva.",
+      "Al Estado y a las CCAA.",
+      "La Constitución Española no recoge ningún título competencial al respecto."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 262,
+    "q": "De los tipos de impactos medioambientales que se relacionan a continuación ¿ cuáles estarían directamente relacionados con la producción de energía eléctrica?",
+    "o": [
+      "Consumo de recursos naturales.",
+      "Emisiones y vertidos.",
+      "Todas son correctas.",
+      "Impacto visual."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 263,
+    "q": "La contaminación acústica es originado por:",
+    "o": [
+      "Emisiones gaseosas.",
+      "Ruido.",
+      "Partículas en suspensión.",
+      "Fuga de hidrocarburos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 264,
+    "q": "La cantidad de radiación UV que llega a la superficie de la tierra en un punto específico dependerá de factores como:",
+    "o": [
+      "Posición del sol, cantidad de ozono, presencia de nubes y polución del lugar.",
+      "Velocidad del viento.",
+      "Temperatura del agua del mar",
+      "Humedad relativa."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 265,
+    "q": "Los residuos sólidos urbanos son:",
+    "o": [
+      "Residuos sólidos producidos en los domicilios de particulares.",
+      "Residuos industriales.",
+      "Residuos generados en laboratorios.",
+      "Residuos generados en procesos de producción masivos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 266,
+    "q": "¿Cuál es uno de los efectos directos del calentamiento global?",
+    "o": [
+      "Aumento de las fuentes de agua potable.",
+      "Mejoramiento de la calidad de las fuentes de abastecimiento de agua.",
+      "Disminución de las fuentes de agua potable.",
+      "Aumento de la cantidad de hielo en los polos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 267,
+    "q": "Las pilas y baterías, una vez cumplida su vida útil deben ser:",
+    "o": [
+      "Desechadas junto a los residuos sólidos urbanos.",
+      "Tratadas en plantas de tratamiento específicas.",
+      "Incineradas.",
+      "Enterradas bajo una capa de hormigón armado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 268,
+    "q": "En relación con la formación en prevención de riesgos laborales...:",
+    "o": [
+      "Los trabajadores no necesitan recibir formación en prevención de riesgos laborales, se supone que ya es suficiente con los carteles informativos.",
+      "La formación en materia de prevención de riesgos laborales se recibirá fuera del horario laboral y a coste del trabajador.",
+      "El empresario deberá garantizar que cada trabajador reciba una formación teórica y práctica en materia de prevención de riesgos laborales, dentro de la jornada laboral y de forma gratuita para el trabajador.",
+      "Se realizará siempre al aire libre."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 269,
+    "q": "¿Qué pretende la Ley de Prevención de Riesgos Laborales?:",
+    "o": [
+      "Pretenden evitar tener que realizar los reconocimientos médicos a los trabajadores.",
+      "Facilitar el despido de los trabajadores.",
+      "Crear una cultura preventiva y establecer las obligaciones y responsabilidades de todas las partes implicadas.",
+      "Aumentar el coste de los procesos productivos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 270,
+    "q": "Los accidentes en itinere son:",
+    "o": [
+      "No es accidente desde el punto de vista legal.",
+      "Los que sufre un trabajador al ir al trabajo o al volver de este.",
+      "Es una dolencia profesional.",
+      "Son los producidos al utilizar el GPS."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 271,
+    "q": "Según la Ley de prevención de riesgos laborales, los datos relativos a la vigilancia de la salud de los trabajadores podrán ser usados con fines discriminatorios o en perjuicio del trabajador:",
+    "o": [
+      "No, en ningún caso.",
+      "Solo en caso de enfermedades contagiosas.",
+      "Si, siempre que se notifique al trabajador afectado.",
+      "Si."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 272,
+    "q": "El incumplimiento de los trabajadores de las obligaciones en materia de prevención de riesgos laborales:",
+    "o": [
+      "Dará lugar a su despido inmediato de la empresa o perdida de la condición de funcionario público.",
+      "No lleva aparejada ninguna consecuencia si no se producen resultados perjudiciales.",
+      "Tendrá la consideración de incumplimiento laboral, a los efectos previstos en el Estatuto de los Trabajadores o de falta, en su caso, según la normativa de Régimen Disciplinario de los Funcionarios Públicos o del Personal Estatutario al ervicio de las Administraciones Publicas.",
+      "Ninguna de las contestaciones anteriores en correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 273,
+    "q": "Los delegados de prevención serán:",
+    "o": [
+      "Nombrados entre los trabajadores con titulación de técnico básico en prevención de riesgos laborales.",
+      "Designados por y entre los representantes de los trabajadores.",
+      "Los designa la empresa para dicho cargo.",
+      "Trabajadores fijos de la empresa."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 274,
+    "q": "No será una obligación de los trabajadores en materia de Prevención de Riesgos Laborales:",
+    "o": [
+      "Usar adecuadamente, de acuerdo con su naturaleza y los riesgos previsibles, las máquinas, aparatos, herramientas, sustancias peligrosas, equipos de transporte y, en general, cualesquiera otros medios con los que desarrollen su actividad.",
+      "Utilizar correctamente los medios y equipos de protección facilitados por el empresario, de acuerdo con las instrucciones recibidas de éste.",
+      "Poner fuera de funcionamiento y utilizar correctamente los dispositivos de seguridad existentes o que se instalen en los medios relacionados con su actividad o en los lugares de trabajo en los que ésta tenga lugar.",
+      "Cooperar con el empresario para que éste pueda garantizar unas condiciones de trabajo que sean seguras y no entrañen riesgos para la seguridad y la salud de los trabajadores"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 275,
+    "q": "El incumplimiento por los trabajadores de las obligaciones en materia de prevención de riesgos tendrá la consideración de:",
+    "o": [
+      "Incumpliendo contractual o de falta conforme a la normativa de funcionarios.",
+      "Incumplimiento laboral o de falta.",
+      "No se contempla en la Ley.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 276,
+    "q": "¿Cuál de las siguientes afirmaciones es falsa?",
+    "o": [
+      "Los trabajadores tendrán derecho a ser informados y formados en materia preventiva.",
+      "El empresario deberá garantizar la seguridad y la salud de los trabajadores a su servicio en todos los aspectos relacionados con el trabajo.",
+      "No es obligación de los trabajadores cooperar con el empresario para garantizar unas condiciones de trabajo seguras.",
+      "El empresario garantizará a los trabajadores a su servicio la vigilancia periódica de su estado de la salud en función de los riesgos inherentes al trabajo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 277,
+    "q": "Según la Ley de Prevención de Riesgos los trabajadores deberán:",
+    "o": [
+      "Utilizar correctamente los medios y equipos de protección que se les entregue.",
+      "Coordinar las actividades de prevención de riesgos.",
+      "Elaborar estudios básicos de seguridad y salud.",
+      "Realizar los reconocimientos médicos pertinentes."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 278,
+    "q": "La norma legal más importante que regula los derechos y obligaciones de los empresarios y de los trabajadores, para preservar la seguridad y salud de los trabajadores en el trabajo, es:",
+    "o": [
+      "La Ordenanza General de Seguridad e Higiene en el trabajo.",
+      "La Ley de Prevención de Riesgos Laborales.",
+      "La Ley General de la Seguridad Social.",
+      "El Reglamento de los Servicios de Prevención."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 279,
+    "q": "Un sistema de Interruptor Diferencial interrumpe el paso de la corriente cuando aparece en el circuito una intensidad de defecto a tierra, ¿cuál de las siguientes opciones es correcta?.",
+    "o": [
+      "El circuito se cierra directamente por tierra.",
+      "Para comprobar su funcionamiento dispone de un pulsador de prueba.",
+      "Todas son correctas.",
+      "La intensidad de defecto de disparo recibe el nombre de sensibilidad del dispositivo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 280,
+    "q": "En los accidentes eléctricos influyen entre otros factores:",
+    "o": [
+      "Factores técnicos.",
+      "Factores humanos.",
+      "Naturaleza de la corriente, continua o alterna.",
+      "Todas son ciertas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 281,
+    "q": "Dentro de las técnicas de prevención del riesgo eléctrico se incluyen:",
+    "o": [
+      "Medidas informativas.",
+      "Medidas formativas.",
+      "Técnicas de protección de la instalación o individuales.",
+      "Todas son ciertas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 282,
+    "q": "¿Con qué dispositivo se encuentra más protegida una persona ante un contacto eléctrico accidental en una instalación tipo TT?",
+    "o": [
+      "Interruptor diferencial de 10 A.",
+      "Interruptor diferencial de 1 A.",
+      "Interruptor diferencial de 0.03 A.",
+      "Interruptor diferencial de 5 A."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 283,
+    "q": "La Puesta a tierra actúa como:",
+    "o": [
+      "Fijación del elemento eléctrico al terreno.",
+      "Fuente de alimentación del equipo de trabajo.",
+      "En caso de contacto eléctrico indirecto desvía gran parte de la corriente eléctrica que pasaría por el cuerpo del trabajador al terreno.",
+      "Limitador de intensidad eléctrica para consumo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 284,
+    "q": "En caso de accidente eléctrico nunca debemos:",
+    "o": [
+      "Mover a una persona sin conocimiento que está en el suelo.",
+      "Envolver a la víctima con una manta o abrigo para mantenerla caliente.",
+      "Reanimar a una persona que ha sufrido paro respiratorio.",
+      "Pedir ayuda sanitaria inmediatamente."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 285,
+    "q": "Si una persona recibiera una descarga eléctrica quedando en el suelo sin sentido:",
+    "o": [
+      "Deberíamos levantarla inmediatamente para que recobrara el sentido.",
+      "Deberíamos reanimarla dándole algo caliente para beber",
+      "Deberíamos pedir ayuda sanitaria inmediatamente.",
+      "Deberíamos subirle las piernas y los brazos en alto."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 286,
+    "q": "La puesta en contacto de una parte del cuerpo del trabajador y un elemento conductor habitualmente puesto en tensión es el concepto de:",
+    "o": [
+      "Contacto eléctrico directo.",
+      "Arco eléctrico.",
+      "Contacto eléctrico indirecto.",
+      "Contaminación eléctrica."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 287,
+    "q": "¿Qué se entiende por equipo de trabajo, según la Ley de Prevención de Riesgos Laborales?:",
+    "o": [
+      "Cualquier característica del trabajo que pueda tener una influencia significativa en la generación de riesgos para la seguridad y salud del trabajador.",
+      "El equipo destinado a ser llevado por el trabajador para que le proteja de uno o varios riesgos que puedan amenazar su seguridad o su salud en el trabajo, y cualquier complemento o accesorio destinado a tal fin.",
+      "Cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo.",
+      "Ninguna de las respuesta es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 288,
+    "q": "Si a la hora de realizar un trabajo, no tiene el EPI necesario, ¿qué debe de hacer?",
+    "o": [
+      "Hacer el trabajo con sumo cuidado.",
+      "Saltarse las normas de prevención de riesgos laborales y realizar la tarea.",
+      "No realizarlo hasta que no vaya provisto de ellos.",
+      "Todas las respuestas anteriores son verdaderas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 289,
+    "q": "En Prevención de Riesgos Laborales, se denominan EPI´S:",
+    "o": [
+      "A los equipos personales individuales.",
+      "A los guantes, a las gafas, mascarillas, cascos y ropa de trabajo en general.",
+      "A los equipos de protección Individual.",
+      "A los equipos de prevención Individual."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 290,
+    "q": "¿Qué norma UNE cumplirá el transformador de aislamiento y el dispositivo de vigilancia del nivel de aislamiento?",
+    "o": [
+      "UNE 40.150",
+      "UNE 20.765",
+      "UNE 20.615",
+      "UNE 22.520"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 291,
+    "q": "¿Qué distancia mínima de debe mantener entre el bajante del pararrayos y una canalización de gas?",
+    "o": [
+      "No es necesario distancia alguna alguna",
+      "Se deben unir para que no exista diferencia de potencial",
+      "Cinco metros como distancia de seguridad",
+      "Quince metros como distancia de seguridad"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 292,
+    "q": "Los conductores de bajada de los pararrayos deben estar protegidos mediante un tubo de protección hasta una altura de suelo no inferior a:",
+    "o": [
+      "Un metro",
+      "Dos metros",
+      "Tres metros",
+      "Cuatro metros"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 293,
+    "q": "Según la ITC-BT-25, en la instalación interior de una vivienda , la instalación que comprende el circuito de iluminación estará formada como mínimo .",
+    "o": [
+      "Conductores de sección mínima de 1´5 mm² e interruptor automático de corte omnipolar de 20 A.",
+      "Conductores de sección mínima de 2´5 mm² e interruptor automático de corte omnipolar de 20 A.",
+      "Conductores de sección mínima de 1´5 mm² e interruptor automático de corte omnipolar de 10 A.",
+      "Conductores de sección mínima de 2´5 mm² e interruptor automático de corte omnipolar de 10 A."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 294,
+    "q": "¿Qué elemento importante utilizan los sistemas hidráulicos automatizados ?",
+    "o": [
+      "Vaciaderos.",
+      "Inversores.",
+      "Cargadores.",
+      "Rociadores."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 295,
+    "q": "¿Cuál es el máximo de potencia recomendado por cada nivel de la edificación de los difusores de sonido en una alarma de detención e incendios ?",
+    "o": [
+      "100 vatios.",
+      "10 vatios.",
+      "5 vatios.",
+      "1000 vatios."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 296,
+    "q": "¿En cuánto tiempo se descarga un extintor de 10kg de polvo químico seco ?",
+    "o": [
+      "1 hora.",
+      "½ hora.",
+      "10 minutos.",
+      "1 minuto."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 297,
+    "q": "¿Cuál es la normativa española que regula la instalación de pararrayos?",
+    "o": [
+      "Código Técnico de la Edificación (CTE).",
+      "Ley de Protección contra Incendios en Edificios (LPCIE).",
+      "Norma ISO 9001.",
+      "Real Decreto 337/2014."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 298,
+    "q": "¿Cuál es la distancia mínima recomendada entre pararrayos y objetos inflamables según la normativa española?",
+    "o": [
+      "5 metros.",
+      "10 metros.",
+      "20 metros.",
+      "50 metros."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 299,
+    "q": "¿Qué es el nivel ceráunico?",
+    "o": [
+      "El nivel de protección de una instalación frente a los rayos.",
+      "Número de días al año que hay tormentas.",
+      "Grado de protección de una instalación frente a las sobretensiones.",
+      "Intensidad máxima de descarga de un rayo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 300,
+    "q": "Se puede decir que habrá una descarga eléctrica inminente hacia el suelo debida a un rayo en un fenómeno tormentoso, cuando el campo eléctrico está dirigido hacia abajo (suelo) y alcanza un valor por encima de:",
+    "o": [
+      "20 V/m.",
+      "100 V/m.",
+      "-100 V/m.",
+      "-20 kV/m."
+    ],
+    "a": 3
+  }
+]

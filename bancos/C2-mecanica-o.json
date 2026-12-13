@@ -1,0 +1,3302 @@
+[
+  {
+    "numero": 1,
+    "q": "¿Qué diámetro de electrodo es adecuado para soldar una pletina de 3 mm de acero suave F-112?",
+    "o": [
+      "2 mm.",
+      "1,5 mm.",
+      "3,75 mm.",
+      "3 mm."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 2,
+    "q": "Aproximadamente, ¿a qué intensidad deberemos regular en un equipo de soldadura eléctrica por arco y electrodo revestido si vamos a soldar con un electrodo de 1,5 mm de diámetro?",
+    "o": [
+      "125 amperios.",
+      "150 amperios.",
+      "75 amperios.",
+      "25 amperios"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 3,
+    "q": "¿Cuál de los siguientes equipos de soldadura utiliza un electrodo de tungsteno no consumible?",
+    "o": [
+      "MMA.",
+      "TIG.",
+      "MIG/MAG.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 4,
+    "q": "Con la soldadura MIG/MAG, en condiciones normales de funcionamiento, ¿cuál será el caudal de gas adecuado para un alambre de 1 mm?",
+    "o": [
+      "100 L/min.",
+      "20 L/min.",
+      "2 L/min.",
+      "10 L/min."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 5,
+    "q": "¿En qué tipo de soldadura se produce escoria en el cordón de soldadura?",
+    "o": [
+      "MMA.",
+      "MIG/MAG.",
+      "TIG.",
+      "Todas las soldaduras producen escoria en el cordón de soldadura."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 6,
+    "q": "¿Cuándo se recomienda utilizar corriente continua para soldar con electrodo revestido?",
+    "o": [
+      "Cuando soldemos a gran distancia de la máquina.",
+      "Cuando soldemos en todas las posiciones.",
+      "Cuando soldemos con electrodos de pequeño diámetro.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 7,
+    "q": "La soldadura eléctrica con electrodo revestido es también conocida como ...",
+    "o": [
+      "SMAW o MMA.",
+      "MIG.",
+      "MAG.",
+      "SOLDADURA TIG."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 8,
+    "q": "¿Cuándo es recomendable utilizar la corriente alterna para soldar con electrodo revestido?",
+    "o": [
+      "Para un mejor cebado del electrodo con electrodos de pequeño diámetro.",
+      "Para un mejor mantenimiento del arco y estabilidad con electros de diámetro pequeño.",
+      "En vertical con intensidades bajas.",
+      "Soldar con electrodos de diámetro grande."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 9,
+    "q": "¿A que llamamos factor marcha en una máquina?",
+    "o": [
+      "Al tiempo en que la máquina está en marcha.",
+      "Al factor de intensidad y tensión de la máquina.",
+      "A la velocidad con que realizamos el cordón de soldadura.",
+      "Al tiempo en porcentaje que la máquina puede estar trabajando a máximas prestaciones sin calentarse."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 10,
+    "q": "¿Cuál de los siguientes componentes no corresponde a un equipo de soldadura por electrodo revestido?",
+    "o": [
+      "Electrodo revestido.",
+      "Regulador de intensidad.",
+      "Pinza porta electrodo.",
+      "Regulador de caudal de gas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 11,
+    "q": "¿Cuál de los siguientes tipos de transferencias en los equipos de soldadura MIG-MAG es la más apropiada para soldar chapas finas ya que el calentamiento que produce en ellas es menor?",
+    "o": [
+      "Transferencia por cortocircuito.",
+      "Transferencia por arco spray.",
+      "Transferencia globular.",
+      "Transferencia por arco pulsado."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 12,
+    "q": "¿Cuál es el límite térmico máximo de las soldaduras llamadas 'blandas'?",
+    "o": [
+      "190ºc .",
+      "50ºc.",
+      "950ºc.",
+      "100ºc."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 13,
+    "q": "El electrodo revestido se puede clasificar en cuatro grupos:",
+    "o": [
+      "Ácidos, simples, butílicos y celulósicos.",
+      "Ácidos, básicos, rutílicos y celulósicos .",
+      "Grasos, cirílicos, rutílicos y celulósicos.",
+      "Ferrosos, inoxidables, de tungsteno y celulósicos ."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 14,
+    "q": "¿Cuál es el gas comburente en la combustión de la soldadura con llama?",
+    "o": [
+      "Butano.",
+      "Acetileno.",
+      "OxÍgeno.",
+      "Propano."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 15,
+    "q": "¿De los gases combustibles utilizados en la soldadura con llama, el que dispone de mayor poder calorífico es el?",
+    "o": [
+      "Butano.",
+      "Acetileno.",
+      "Hidrógeno.",
+      "Propano."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 16,
+    "q": "¿A qué presión de salida para soldar, regularemos con los manorreductores el oxígeno y el acetileno?",
+    "o": [
+      "0,5 bares para el oxígeno y 5 bares para el acetileno.",
+      "0,25 bares el oxígeno y 0,5 bares el acetileno.",
+      "5 bares el oxígeno y 0,5 el acetileno.",
+      "5 bares el oxígeno y 5 bares el acetileno."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 17,
+    "q": "En el procedimiento de la soldadura oxiacetilénica denominado Soldadura fuerte y Soldadura blanda, esto se refiere a ...",
+    "o": [
+      "Soldaduras muy resistentes y soldaduras más débiles.",
+      "Soldaduras que fluyen entre los 500ºC y 900ºC.",
+      "Soldaduras que fluyen a una temperatura por encima y por debajo de 427ºC.",
+      "Soldaduras del maestro y del aprendiz respectivamente."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 18,
+    "q": "Un equipo de soldadura oxiacetilénico consta de ...",
+    "o": [
+      "Botellas de gases, caudalímetros, mangueras y soplete.",
+      "Botellas de Oxígeno y Acetileno, manorreductor, mangueras, soplete y mechero.",
+      "Botellas de Oxígeno y Acetileno, manorreductor, válvulas de seguridad y antirretroceso y soplete.",
+      "Botellas de Oxígeno y Butano, manorreductor, válvulas de seguridad, mangueras y soplete."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 19,
+    "q": "Las válvulas antirretroceso en un equipo de soldadura se colocan ...",
+    "o": [
+      "Con la dirección de la flecha hacia las botellas.",
+      "En el manorreductor.",
+      "Hacia la mitad de las mangueras.",
+      "Entre las mangueras y el soplete."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 20,
+    "q": "El manorreductor tiene la misión de ...",
+    "o": [
+      "Disminuir la presión que los gases tienen en el interior de las botellas y mantenerla estable en su salida a través de las mangueras.",
+      "Mostrar la cantidad de gas que hay en las botellas.",
+      "Mostrar la presión que tienen las botellas.",
+      "Regular la presión dentro de la botella."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 21,
+    "q": "En la soldadura oxiacetilénica en función de la regulación de gases se distinguen tres tipos de llama, denominadas llamas ...",
+    "o": [
+      "Carburante, neutra y oxidante.",
+      "Amarilla, azul y blanca.",
+      "Soldadora, cortadora y calentadora.",
+      "Acetilénica, oxiacetilénica y oxigenada."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 22,
+    "q": "En las distintas llamas oxiacetilénicas se pueden distinguir tres partes fundamentales que son ...",
+    "o": [
+      "Azul, blanca y amarilla.",
+      "Punta, media y cola.",
+      "Dardo, reductora y penacho.",
+      "Primaria, secundaria y terciaria."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 23,
+    "q": "Ante el retroceso de una llama por un soplete en mal estado se recomienda ...",
+    "o": [
+      "Cerrar la válvula de gas combustible para apagar la llama.",
+      "Cerrar la válvula de oxÍgeno para que cese la combustión.",
+      "Cerrar inmediatamente los manorreductores para que no llegue a las botellas.",
+      "Buscar un extintor inmediatamente."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 24,
+    "q": "Si se produjera una explosión y/o incendio en las mangueras de un equipo de soldadura con llama se debe cerrar inmediatamente ...",
+    "o": [
+      "Las válvulas del soplete.",
+      "Los manorreductores de las botellas.",
+      "Las botellas empezando por la que tengamos más a mano.",
+      "Las botellas empezando por la de oxígeno."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 25,
+    "q": "En la soldadura con llama el material de aporte es ...",
+    "o": [
+      "Electrodo recubierto.",
+      "Varilla de tungsteno.",
+      "Varilla de metal.",
+      "El mismo que el material a soldar."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 26,
+    "q": "El fundente en la soldadura con llama sirve para ...",
+    "o": [
+      "Soldar acero suave.",
+      "Evitar la formación de óxidos.",
+      "Quedar ocluido en el interior de la soldadura.",
+      "Fundir el material de la varilla."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 27,
+    "q": "En la soldadura con llama para soldar acero inoxidable podremos utilizar ...",
+    "o": [
+      "Varilla de plata, fundente y llama neutra.",
+      "Varilla de tungsteno, fundente y llama reductora.",
+      "Varilla de cobre, sin fundente y llama fría.",
+      "Varilla de acero inoxidable, fundente y llama fuerte."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 28,
+    "q": "La definición de una máquina herramienta es la de un conjunto de piezas fijas y móviles la cual realiza un trabajo aprovechando ...",
+    "o": [
+      "La fuerza directa del hombre.",
+      "La energía que se le suministra.",
+      "El material que transforma.",
+      "Las horas de trabajo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 29,
+    "q": "Se clasifican los distintos tipos de máquinas herramientas:",
+    "o": [
+      "Atendiendo al modo que tienen de dar forma a las piezas.",
+      "Por los materiales que trabajan.",
+      "Por la zona geográfica de su fabricación.",
+      "Si son o no son eléctricos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 30,
+    "q": "Una máquina de control numérico ...",
+    "o": [
+      "No es una máquina herramienta.",
+      "Puede repetir secuencias una y otra vez.",
+      "Se usa para el control horario.",
+      "Trabaja con Inteligencia artificial."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 31,
+    "q": "Las máquinas herramientas sólo trabajan ...",
+    "o": [
+      "Sin arranque de material.",
+      "Con arranque de material.",
+      "Con aporte de material.",
+      "Puede ser con aporte, con y sin arranque de material."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 32,
+    "q": "En su clasificación una máquina de soldar con electrodo revestido ...",
+    "o": [
+      "No pertenece al grupo de máquinas herramientas.",
+      "Trabaja con separación de masa.",
+      "Con arranque de material.",
+      "Con aporte de material."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 33,
+    "q": "Una prensa hidráulica es una máquina herramienta que trabaja ...",
+    "o": [
+      "Mediante una matriz y punzón específicos.",
+      "Con arranque de viruta grande.",
+      "Con arranque de viruta pequeña.",
+      "Con aporte de material."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 34,
+    "q": "En las operaciones de mecanizado de superficies se usan máquinas herramientas ...",
+    "o": [
+      "De aporte de material.",
+      "Que trabajan con separación de masa.",
+      "Con arranque de virutas.",
+      "Sin arranque de material."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 35,
+    "q": "¿Una mortajadora es?",
+    "o": [
+      "Una máquina herramienta de movimiento rectilíneo.",
+      "Una máquina herramienta de movimiento circular.",
+      "Una máquina herramienta de forja.",
+      "Es el nombre que recibe un tipo especial de torno."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 36,
+    "q": "Una fresadora es una máquina herramienta:",
+    "o": [
+      "De movimiento circular que corresponde a la herramienta.",
+      "De movimiento circular que corresponde a la pieza.",
+      "De avance circular y corte profundo.",
+      "De corte rectilíneo y longitudinal."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 37,
+    "q": "¿De las siguientes máquinas-herramientas señala cuál es la que tiene un movimiento circular de la pieza y la herramienta de corte arranca material en forma de viruta y periféricamente?.",
+    "o": [
+      "La Taladradora de columna.",
+      "El torno paralelo.",
+      "La fresadora.",
+      "La limadora."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 38,
+    "q": "En mecánica, ¿qué es el mandril?",
+    "o": [
+      "Un delantal de cuero utilizado en soldadura.",
+      "La parte de una máquina herramienta que contiene los engranajes.",
+      "La parte de sujeción del torno o taladradora.",
+      "La parte de una máquina herramienta más sucia."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 39,
+    "q": "Señale cuál de estas afirmaciones es falsa:",
+    "o": [
+      "Las operaciones de reparación se realizarán siempre con los motores parados.",
+      "Antes de poner una máquina en marcha se comprobará que las protecciones de las partes móviles se encuentran correctamente colocadas.",
+      "Cuando una máquina se encuentra fuera de servicio, se deberá colocar un cartel especificando las precauciones que se deben tener cuando se utilice.",
+      "Una vez finalizado el trabajo las máquinas deben quedar desconectadas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 40,
+    "q": "¿Cuál de las siguientes operaciones no se puede realizar con torno?",
+    "o": [
+      "Moleteado.",
+      "Plegado.",
+      "Roscado.",
+      "Taladrado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 41,
+    "q": "Si vamos a realizar un agujero de 14 mm de diámetro en una pletina de acero, entonces de las siguientes opciones la mejor es:",
+    "o": [
+      "Al iniciar el taladro conectar el percutor.",
+      "Hacer un taladro previo de 5 mm.",
+      "Hacer un taladro previo de 13,25 mm.",
+      "Avellanar la pletina de acero."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 42,
+    "q": "Las taladradoras pueden generar dos movimientos en la broca:",
+    "o": [
+      "Rectilíneo y rotativo.",
+      "Rotativo y giratorio.",
+      "Rectilíneo y pendular.",
+      "Rectilíneo y calibrado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 43,
+    "q": "La máquina que permite realizar un proceso de conformado sin arranque de material y con deformación plástica de chapa hasta alcanzar un cierto ángulo es:",
+    "o": [
+      "Limadora.",
+      "Fresadora.",
+      "Plegadora.",
+      "Brochadora."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 44,
+    "q": "¿Qué tipo de movimiento realiza una Limadora en su proceso de funcionamiento?",
+    "o": [
+      "Alternativo vertical.",
+      "Alternativo horizontal.",
+      "Alternativo vertical y horizontal.",
+      "Rotativo vertical."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 45,
+    "q": "Una máquina herramienta para cortar es la:",
+    "o": [
+      "Esmeriladora.",
+      "Sierra alternativa.",
+      "Taladradora.",
+      "Cimbradora."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 46,
+    "q": "Máquina herramienta para realizar extracciones o reposiciones a gran presión es la:",
+    "o": [
+      "Apisonadora.",
+      "Tronzadora eléctrica.",
+      "Prensa Hidráulica.",
+      "Extractora de columna."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 47,
+    "q": "La cizalla es una máquina capaz de:",
+    "o": [
+      "Calentar y desprender viruta.",
+      "Repasar y agujerear.",
+      "Cortar sin desprender viruta.",
+      "Plegar sin desprender viruta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 48,
+    "q": "El torno paralelo es una máquina herramienta que se usa exclusivamente para:",
+    "o": [
+      "El mecanizado de piezas.",
+      "Trabajar el cilindrado de piezas.",
+      "Refrendar los materiales aleados.",
+      "Copiar elementos metálicos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 49,
+    "q": "Con el uso de la fresadora se realizan operaciones de mecanizado en las que:",
+    "o": [
+      "Se desprende viruta.",
+      "No se desprende viruta.",
+      "Se desprende o no viruta, dependiendo del material.",
+      "Se utilizan brocas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 50,
+    "q": "Esta máquina se compone de un bastidor, generalmente en forma de cuello de cisne, soportando dos volantes equilibrados superpuestos en un mismo plano y sobre los cuales se enrolla una hoja de sierra sin fin, que conocemos como:",
+    "o": [
+      "Sierra alternativa.",
+      "Sierra de cinta.",
+      "Sierra circular.",
+      "Sierra de brazo radial."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 51,
+    "q": "La amoladora es una máquina que realiza las operaciones de:",
+    "o": [
+      "Limar o repasar.",
+      "Cortar o cizallar.",
+      "Cortar o repasar.",
+      "molar y pegar."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 52,
+    "q": "¿Qué es una rotaflex?",
+    "o": [
+      "Una amoladora angular.",
+      "Una taladradora manual.",
+      "Una caladora para metal.",
+      "Una amoladora de banco."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 53,
+    "q": "Los principales riesgos al utilizar una radial son:",
+    "o": [
+      "Golpes y/o cortes tanto con la propia máquina (principalmente con el disco) como con el material a trabajar.",
+      "Atrapamientos con partes móviles de la máquina.",
+      "Proyección de fragmentos o partículas (virutas, esquirlas, etc.).",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 54,
+    "q": "La esmeriladora de banco es una máquina herramienta:",
+    "o": [
+      "De mecanizado por abrasión.",
+      "De corte y confección.",
+      "De movimiento rectilíneo.",
+      "Para afilar brocas exclusivamente."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 55,
+    "q": "Los discos de piedra o muelas de una esmeriladora:",
+    "o": [
+      "Deben estar debidamente rodeadas por protectores de material tenaz.",
+      "Deben ajustarse debidamente sobre el eje, pero en ningún caso deben quedar demasiado apretadas.",
+      "Se recalientan al afilar.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 56,
+    "q": "Las herramientas manuales son unos utensilios de trabajo que requieren para su accionamiento:",
+    "o": [
+      "La fuerza motriz humana.",
+      "De energía eléctrica o neumática.",
+      "De cualquier tipo de energía.",
+      "De energía eléctrica."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 57,
+    "q": "Desde un punto de vista ergonómico las herramientas manuales deben:",
+    "o": [
+      "Desempeñar con eficacia la función que se pretende de ellas.",
+      "Ser proporcionada a las dimensiones del usuario.",
+      "Apropiada a la fuerza y resistencia del usuario.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 58,
+    "q": "El operario que vaya a manipular una herramienta manual deberá conocer alguno de los siguientes aspectos:",
+    "o": [
+      "No trabajar con herramientas estropeadas.",
+      "El precio de la herramienta.",
+      "El lugar de fabricación de la herramienta.",
+      "No utilizarlas por la noche."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 59,
+    "q": "Una taladradora eléctrica de mano:",
+    "o": [
+      "Es una herramienta manual.",
+      "No es una herramienta manual.",
+      "Es una herramienta de bricolaje.",
+      "Es una herramienta de mecanizado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 60,
+    "q": "A la hora del diseño de la herramienta manual ¿se debe considerar el sexo del operario?",
+    "o": [
+      "Verdadero.",
+      "Falso.",
+      "Sólo con los martillos.",
+      "Sólo con la herramienta eléctrica."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 61,
+    "q": "Las partes principales de una lima son:",
+    "o": [
+      "Los cantos, cola, virola y mango.",
+      "Cabeza, tronco, espiga, cola y mango.",
+      "La caña, cuello y mango.",
+      "Punta, dientes y mango."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 62,
+    "q": "Las herramientas más comunes para realizar tareas de desbaste y ajuste son:",
+    "o": [
+      "Limas, sierras y martillo.",
+      "Limas, lijas y calibrador.",
+      "Tornillo de banco y limas.",
+      "Limas, cinceles y brocas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 63,
+    "q": "Una forma de identificar el tipo de sierra es por la cantidad de dientes por pulgada que ésta contenga, de esta manera es posible conocer cuál es su mejor aplicación, ¿cuál de las siguientes es una afirmación verdadera?",
+    "o": [
+      "Sierras de 32 dientes por pulgada para cortar tubos de alta dureza.",
+      "Sierras de 24 dientes por pulgada para cortar tubos de mediano espesor.",
+      "Sierras de 18 dientes por pulgada permite crear cortes más exactos.",
+      "Sierras de 14 dientes por pulgada son siempre bimetálicas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 64,
+    "q": "¿Cuál es el tipo de rosca más utilizado en el sector industrial europeo?",
+    "o": [
+      "Métrica ISO.",
+      "UNF.",
+      "NPT.",
+      "BSP."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 65,
+    "q": "La rosca de tuberías estándar para todo el mundo, menos en Estados Unidos y Canadá, y también conocida como rosca gas es:",
+    "o": [
+      "Métrica ISO.",
+      "UNF.",
+      "NPT.",
+      "BSP."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 66,
+    "q": "El paso en una rosca métrica es:",
+    "o": [
+      "Las crestas que entran en 10 mm.",
+      "La distancia entre dos crestas consecutivas.",
+      "Igual al diámetro dividido por diez.",
+      "La distancia que recorre la tuerca en dos vueltas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 67,
+    "q": "Para identificar correctamente una rosca y su paso utilizaremos:",
+    "o": [
+      "Un micrómetro.",
+      "Peine para roscas.",
+      "Gagas de espesores.",
+      "Tuercas y/o tornillos parecidos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 68,
+    "q": "Las brocas que comúnmente se usan para taladrar paredes son:",
+    "o": [
+      "HSS de Titanio.",
+      "HSS de Cobalto.",
+      "De tres puntas.",
+      "Widea."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 69,
+    "q": "¿Cómo se denomina la parte de la broca que se desgasta gradualmente debido a la abrasión y otras condiciones severas?",
+    "o": [
+      "Destalonado.",
+      "Núcleo.",
+      "Plano.",
+      "Ángulo de la hélice."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 70,
+    "q": "El procedimiento de comparación entre lo que indica un instrumento y lo que 'debiera indicar' de acuerdo a un patrón de referencia con valor conocido se conoce ¿cómo?",
+    "o": [
+      "Calibración.",
+      "Alineación.",
+      "Medición dimensional.",
+      "Medición geométrica."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 71,
+    "q": "En términos de medición la tolerancia de fabricación la definimos como el margen de error admisible, por ello entendemos que:",
+    "o": [
+      "A mayor tolerancia menor margen de error.",
+      "A mayor tolerancia mayor margen de error.",
+      "A menor tolerancia margen de error admisible.",
+      "A menor tolerancia menor margen de error."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 72,
+    "q": "La nivelación es el procedimiento mediante el cual:",
+    "o": [
+      "Se determina el desnivel existente entre varios puntos (o planos) entre sí.",
+      "Comparamos la distancia entre dos (o más), hechos físicos existentes entre sÍ.",
+      "Se hace comparación entre lo que indica un instrumento y lo que 'debiera indicar'.",
+      "Se puede medir la forma de las piezas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 73,
+    "q": "El goniómetro es un instrumento para:",
+    "o": [
+      "Medición de ángulos.",
+      "Medir longitudes.",
+      "Medir profundidades.",
+      "La concentricidad y diámetro de las piezas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 74,
+    "q": "En un pie de rey o calibre la finalidad del nonio es:",
+    "o": [
+      "Dividir en fracciones.",
+      "Multiplicar en fracciones.",
+      "Sumar en fracciones.",
+      "Restar en fracciones."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 75,
+    "q": "Un reloj comparador es un instrumento de medida que:",
+    "o": [
+      "Compara y transforma el tiempo entre las distancias a milímetros.",
+      "Indica con sus agujas la velocidad y dirección de giro de un eje.",
+      "Transforma el movimiento rectilíneo de los palpadores de contacto en movimiento circular de las agujas.",
+      "Compara los grados de un eje y los transforma en milímetros."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 76,
+    "q": "En mecanizado el gramil se usa para:",
+    "o": [
+      "Medir alturas de herramientas y de piezas.",
+      "Marcar y medir círculos en las piezas.",
+      "Medir grados entre las distancias de una pieza.",
+      "Medir los exteriores y profundidades de las piezas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 77,
+    "q": "Las medidas que puede tomar un calibrador universal o pie de rey son:",
+    "o": [
+      "Internas, externas y profundidades.",
+      "Internas y externas.",
+      "Diámetros, espesores y tornillos.",
+      "Internas, externas y grados."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 78,
+    "q": "La pulgada es la unidad empleada en el sistema de medición inglés cuya equivalencia en milímetros es:",
+    "o": [
+      "16 mm.",
+      "25'4 mm.",
+      "24'5 mm.",
+      "25 mm."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 79,
+    "q": "Si en un calibrador tenemos la escala en pulgadas dividida en 16 partes iguales, ¿en qué posición debe estar el cero del nonio para que nos marque ¾¨?",
+    "o": [
+      "12/16''.",
+      "3/16''.",
+      "4/8''.",
+      "15/16''."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 80,
+    "q": "La medida mas pequeña que se puede obtener de un calibrador es de :",
+    "o": [
+      "0'5 mm.",
+      "0'1 mm.",
+      "Depende de la escala del nonio.",
+      "0/16''."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 81,
+    "q": "¿Qué instrumento de medición es el micrómetro o Palmer?",
+    "o": [
+      "De dimensiones con baja precisión.",
+      "De dimensiones con alta precisión.",
+      "De golpes y ruidos.",
+      "De gases y humos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 82,
+    "q": "En el Sistema Internacional de Unidades (SI) hay 7 magnitudes fundamentales, que son:",
+    "o": [
+      "Metro, Kilogramo, Segundo, Kelvin, Amperio, Mol y Candela.",
+      "Centímetro, Gramo, Hora, Centígrado, Voltio, Dina y Lumen.",
+      "Milímetro, Miligramo, Milisegundo, Centígrado, Milivoltio, Ohmio y Gal.",
+      "Pulgada, Libra, Yarda, Fahrenheit, Amperio, Milla y Light."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 83,
+    "q": "La medida más pequeña que se puede obtener de un flexómetro es:",
+    "o": [
+      "1 m.",
+      "1 mm.",
+      "1 cm.",
+      "0,5 cm."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 84,
+    "q": "La primera ley de Newton es:",
+    "o": [
+      "Ley fundamental de la Dinámica.",
+      "Principio de Acción-Reacción.",
+      "Ley del Trabajo.",
+      "Ley de Inercia."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 85,
+    "q": "La aceleración es:",
+    "o": [
+      "La fuerza de la velocidad por hora.",
+      "La distancia recorrida en un tiempo determinado.",
+      "El cambio en la velocidad en un período de tiempo.",
+      "La fuerza neta aplicada sobre un cuerpo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 86,
+    "q": "¿Qué afirma lo siguiente? 'Un cuerpo total o parcialmente sumergido en un fluido en reposo experimenta un empuje vertical hacia arriba igual al peso del fluido desalojado'.",
+    "o": [
+      "Principio de Arquímedes.",
+      "Ley de Newton.",
+      "Principio de Copérnico.",
+      "Principio de Pascal."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 87,
+    "q": "En el Sistema Internacional de Unidades la unidad de energía es:",
+    "o": [
+      "Kilopondio.",
+      "Ergio.",
+      "Julio.",
+      "Caballo de Vapor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 88,
+    "q": "Si Las temperaturas de fusión y ebullición del agua destilada a una atmósfera de presión son de 0º y 100º respectivamente, ¿en qué escala estamos midiendo?",
+    "o": [
+      "Kelvin.",
+      "Celsius.",
+      "Fahrenheit.",
+      "Rankine."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 89,
+    "q": "Considerando los tres estados básicos de la materia (sólido, líquido y gaseoso). El paso de estado gaseoso a estado líquido recibe el nombre de:",
+    "o": [
+      "Condensación.",
+      "Sublimación.",
+      "Fusión.",
+      "Humidificación."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 90,
+    "q": "¿Cómo se le denomina a la transición de una sustancia que pasa directamente del estado sólido al estado gaseoso sin pasar por el estado líquido?",
+    "o": [
+      "Fusión.",
+      "Condensación.",
+      "Sublimación.",
+      "Plasmación."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 91,
+    "q": "El cuarto estado de la materia es el plasma, que sintetizando lo podemos caracterizar como:",
+    "o": [
+      "Un líquido muy ligero.",
+      "Un gas muy frío y húmedo .",
+      "Un líquido electrificado.",
+      "Un gas ionizado."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 92,
+    "q": "Existen dos tipos básicos de Energía, que son:",
+    "o": [
+      "Térmica y magnética.",
+      "Cinética y potencial.",
+      "Radiante y oscura .",
+      "Mecánica y eléctrica."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 93,
+    "q": "Si dos superficies están en contacto y además en movimiento se generará calor debido a:",
+    "o": [
+      "Un aumento de presión.",
+      "La soldadura producida.",
+      "La combustión generada.",
+      "La fricción o rozamiento."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 94,
+    "q": "La parte de la física que estudia los sistemas estáticos o en movimiento mediante el empleo de los conceptos de longitud, tiempo y masa se denomina:",
+    "o": [
+      "Termodinámica.",
+      "Cinética.",
+      "Mecánica cuántica.",
+      "Relatividad."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 95,
+    "q": "¿Qué pesa más un litro de agua o un litro de aceite?",
+    "o": [
+      "Pesan lo mismo.",
+      "El litro de agua.",
+      "El litro de aceite.",
+      "No se pueden pesar porque son líquidos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 96,
+    "q": "A la cantidad de masa que hay en un determinado volumen de una sustancia se la denomina:",
+    "o": [
+      "Volumen Parcial.",
+      "Volumen Total.",
+      "Densidad.",
+      "Masa Total."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 97,
+    "q": "El calor es el flujo de energía térmica entre los cuerpos. Este proceso se puede dar por tres fenómenos:",
+    "o": [
+      "Radiación, conducción y convección.",
+      "Ósmosis, refracción y transpiración.",
+      "Laminación, convección y traslación.",
+      "Rotación, traslación y calorificación."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 98,
+    "q": "¿Qué son los metales nobles?",
+    "o": [
+      "Todos los que se encuentran sin combinar en la naturaleza.",
+      "Un grupo de metales caracterizados por ser muy inertes químicamente.",
+      "Los que se usan en joyería.",
+      "Los metales maleables caracterizados por su brillo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 99,
+    "q": "En los metales podemos diferenciar las siguientes propiedades:",
+    "o": [
+      "Fisicoquímicas, mecánicas y tecnológicas.",
+      "Metálicas, semimetálicas y anexionados.",
+      "Duros, blandos y electromagnéticos .",
+      "Sólidas, líquidas, gaseosas y plasmáticas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 100,
+    "q": "¿Qué es la dilatación de los metales?",
+    "o": [
+      "La extensión de un metal en el espacio.",
+      "Es una disminución de volumen que experimentan los cuerpos al elevar su temperatura.",
+      "Es un aumento de volumen que experimentan los cuerpos al elevar su temperatura.",
+      "Es el aumento de temperatura que producen los cuerpos por la fricción de las superficies."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 101,
+    "q": "El estudio y aprovechamiento de los metales por el ser humano, mediante procesos físicos de mezcla, fundición y moldeado, se conoce como:",
+    "o": [
+      "Metalurgia.",
+      "Siderurgia.",
+      "Geología.",
+      "Mineralogía."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 102,
+    "q": "Definición. Los metales férreos son aquellos que:",
+    "o": [
+      "Contienen carbono.",
+      "Se oxidan.",
+      "Pueden ser atraídos por un imán.",
+      "Que contienen hierro."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 103,
+    "q": "Definición. Los metales no férreos son:",
+    "o": [
+      "Los también denominados halógenos.",
+      "Los que no contienen carbono.",
+      "Los que no contienen hierro.",
+      "Los que brillan, como el oro y la plata."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 104,
+    "q": "De entre las propiedades físicas de los metales. ¿Cuál no se encuentra?",
+    "o": [
+      "Ductilidad.",
+      "Tenacidad.",
+      "Maleabilidad.",
+      "Oxidación."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 105,
+    "q": "Muchos metales son capaces de resistirse a la fractura, cuando se los somete a fuerzas bruscas como golpes o caídas. A esto se le conoce como:",
+    "o": [
+      "Resistencia mecánica.",
+      "Maleabilidad.",
+      "Tenacidad.",
+      "Conductibilidad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 106,
+    "q": "¿Cómo se produce el acero inoxidable?",
+    "o": [
+      "Al hierro se lo combina con carbono y antimonio.",
+      "Al acero se lo combina con cobre y estaño.",
+      "Al acero se lo combina con aluminio y zinc.",
+      "Al acero se lo combina con níquel y cromo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 107,
+    "q": "A los métodos físicos de combinación de metales o de metales y no metales, llevados a cabo a altas temperaturas se los conoce como:",
+    "o": [
+      "Aleaciones.",
+      "Metaloides.",
+      "Bimetales.",
+      "Alcalinotérreos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 108,
+    "q": "La mezcla de cobre y estaño forma:",
+    "o": [
+      "El latón.",
+      "El bronce.",
+      "El duraluminio.",
+      "El acero inoxidable."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 109,
+    "q": "La mezcla de zinc y cobre produce:",
+    "o": [
+      "el Latón.",
+      "el Bronce.",
+      "el Duraluminio.",
+      "el acero inoxidable."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 110,
+    "q": "¿Es el acero una aleación?",
+    "o": [
+      "Verdadero.",
+      "Falso.",
+      "Depende del tipo de acero.",
+      "Todos excepto el acero inoxidable."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 111,
+    "q": "El material metálico más utilizado en la industria es el:",
+    "o": [
+      "Acero.",
+      "Hierro.",
+      "Cobre.",
+      "Aluminio."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 112,
+    "q": "La aleación metálica que más se utiliza en la industria es:",
+    "o": [
+      "El acero.",
+      "El latón.",
+      "El acero inoxidable.",
+      "El duraluminio."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 113,
+    "q": "Una chapa de acero galvanizado es una lámina:",
+    "o": [
+      "De acero recubierta con un baño de cromo.",
+      "De hierro recubierta con un baño de azufre.",
+      "De acero recubierta con un baño de Zinc.",
+      "De acero recubierta con un baño de estaño."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 114,
+    "q": "Este material muy utilizado y de bajo recubrimiento que conocemos como hojalata, está principalmente constituido de una lámina muy fina de:",
+    "o": [
+      "Acero recubierto de estaño.",
+      "Estaño recubierto de níquel.",
+      "Latón recubierto de estaño.",
+      "Acero recubierto de latón."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 115,
+    "q": "De las siguientes herramientas. ¿Cuál no es de trazado?",
+    "o": [
+      "Gramil.",
+      "Compás.",
+      "Granete.",
+      "Calibrador."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 116,
+    "q": "De los siguientes tipos de chapas metálicas. ¿Cuál es la más adecuada para fabricar una estructura que quedará al aire libre, que dure más y que precise de menor mantenimiento?",
+    "o": [
+      "Chapa negra.",
+      "Chapa blanca.",
+      "Chapa galvanizada.",
+      "Chapa de acero corten."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 117,
+    "q": "De los siguientes métodos. ¿Cuál es el adecuado para cortar una plancha de acero inoxidable de 2 mm de espesor?",
+    "o": [
+      "Oxicorte.",
+      "Plegado.",
+      "Punzonado.",
+      "Cizallado."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 118,
+    "q": "Si tenemos que cortar una chapa de acero negro con una amoladora angular de 115 mm de diámetro. ¿Qué disco de corte sería el adecuado?.",
+    "o": [
+      "115x1",
+      "125x1",
+      "115x4",
+      "125x0,8"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 119,
+    "q": "¿Se puede usar en una radial un disco de corte para desbastar?",
+    "o": [
+      "Sí, en desbastes pequeños.",
+      "No, está estrictamente prohibido.",
+      "Sí, teniendo cuidado.",
+      "Sólo en el caso del aluminio."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 120,
+    "q": "¿Qué ha sucedido si nos encontramos con un disco de corte deshilachado en su periferia?",
+    "o": [
+      "Que el espesor del disco ha sido bajo en relación al trabajo de corte desarrollado.",
+      "Que la velocidad del disco ha sido demasiado elevada.",
+      "Que el disco ha sido utilizado en operaciones de desbaste.",
+      "Que el disco utilizado es muy blando."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 121,
+    "q": "En el RD 513/2017 de 22 de mayo, reglamento e instalaciones de protección contra incendios. La determinación de las condiciones y los requisitos exigibles al diseño, instalación/aplicación, mantenimiento e inspección de los equipos, sistemas y componentes que conforman las instalaciones de protección activa contra incendios.",
+    "o": [
+      "Constituye y forma parte del objeto del reglamento e instalaciones de protección contra incendios.",
+      "La determinación de las condiciones y los requisitos exigibles al diseño, no están contempladas en el reglamento e instalaciones de protección contra incendios.",
+      "El mantenimiento e inspección de los equipos, no están contemplados en el reglamento e instalaciones de protección contra incendios.",
+      "El mantenimiento no está contemplado en el reglamento e instalaciones de protección contra incendios."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 122,
+    "q": "Protección activa contra incendios se define como:",
+    "o": [
+      "El conjunto de medios, equipos y sistemas, manuales, cuyas funciones específicas son la detección, control y/o extinción de un incendio, facilitando la evacuación de los ocupantes e impidiendo que el incendio se propague, minimizando así las pérdidas personales y materiales.",
+      "El conjunto de medios, equipos y sistemas, automáticos, cuyas funciones específicas son la detección, control y/o extinción de un incendio, facilitando la evacuación de los ocupantes e impidiendo que el incendio se propague, minimizando así las pérdidas personales y materiales.",
+      "El conjunto de medios, equipos y sistemas, ya sean manuales o automáticos, cuyas funciones específicas son la detección, control y/o extinción de un incendio, facilitando la evacuación de los ocupantes e impidiendo que el incendio se propague, minimizando así las pérdidas personales y materiales.",
+      "El conjunto de medios, equipos y sistemas, virtuales, cuyas funciones específicas son la detección, control y/o extinción de un incendio, facilitando la evacuación de los ocupantes e impidiendo que el incendio se propague, minimizando así las pérdidas personales y materiales."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 123,
+    "q": "El ámbito de las instalaciones de protección contra incendios:",
+    "o": [
+      "La instalación requerirá la presentación de un proyecto o documentación técnica, ante los servicios competentes en materia de industria de la Comunidad Autónoma.",
+      "La instalación podrá llevar la presentación de un proyecto o documentación técnica, ante los servicios competentes en materia de industria de la Comunidad Autónoma.",
+      "La instalación no obliga la presentación de un proyecto o documentación técnica, ante los servicios competentes en materia de industria de la Comunidad Autónoma.",
+      "La instalación requerirá la presentación de un proyecto o documentación técnica, ante los servicios competentes en Economía y Hacienda de la Comunidad Autónoma."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 124,
+    "q": "Los equipos y sistemas de protección activa contra incendios, sujetos a este Reglamento, se someterán a las revisiones de mantenimiento y las actas de mantenimiento, firmadas por el personal cualificado que los ha llevado a cabo, estarán a disposición de los servicios competentes en materia de industria de la Comunidad Autónoma, al menos:",
+    "o": [
+      "1 año.",
+      "2 años.",
+      "4 años.",
+      "5 años."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 125,
+    "q": "El sistema de abastecimiento de agua contra incendios estará formado por:",
+    "o": [
+      "Un conjunto de fuentes de agua destinada a asegurar, para uno o varios sistemas específicos de protección, el caudal y presión de agua necesarios durante el tiempo de autonomía requerido.",
+      "Un conjunto de fuentes de agua y equipos de impulsión destinados a asegurar, para uno o varios sistemas específicos de protección, el caudal y presión de agua necesarios durante el tiempo de autonomía requerido.",
+      "Un conjunto de fuentes de agua, equipos de impulsión y una red general de incendios destinada a asegurar, para uno o varios sistemas específicos de protección, el caudal y presión de agua necesarios durante el tiempo de autonomía requerido.",
+      "Una red general de incendios destinada a asegurar, para uno o varios sistemas específicos de protección, el caudal y presión de agua necesarios durante el tiempo de autonomía requerido."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 126,
+    "q": "Los sistemas de hidrantes contra incendios, estarán compuestos por:",
+    "o": [
+      "Por una red de tuberías para agua climatizada.",
+      "Por una red de tuberías para agua de alimentación.",
+      "Por los hidrantes necesarios.",
+      "Por una red de tuberías para agua de alimentación y los hidrantes necesarios."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 127,
+    "q": "Los hidrantes contra incendios, serán del tipo de columna o bajo tierra y estos deberán llevar:",
+    "o": [
+      "Los hidrantes de columna deberán llevar el marcado CE y los hidrantes bajo tierra podrán no llevar el marcado CE.",
+      "Los hidrantes de columna podrán no llevar el marcado CE y los hidrantes bajo tierra deberán llevar el marcado CE.",
+      "Los hidrantes de columna deberán llevar el marcado CE y los hidrantes bajo tierra deberán llevar el marcado CE.",
+      "Ninguno de los dos hidrantes columna o bajo tierra tienen que llevar marcado CE."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 128,
+    "q": "Para considerar una zona protegida por hidrantes contra incendios deberá cumplir, al menos, con:",
+    "o": [
+      "Estar situados en lugares fácilmente accesibles, fuera de espacios destinados a la circulación y estacionamiento de vehículos y debidamente señalizados.",
+      "El caudal ininterrumpido mínimo a suministrar por cada boca de hidrante contra incendios será de 500 l/min.",
+      "En lugares donde el nivel de las aguas subterráneas quede por encima de la válvula de drenaje, ésta debe taponarse antes de la instalación.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 129,
+    "q": "El extintor de incendio es:",
+    "o": [
+      "Un equipo que contiene un agente extintor, que puede proyectarse y dirigirse sobre un fuego, por la acción de una presión interna.",
+      "Un equipo que contiene un agente extintor, que puede proyectarse y dirigirse sobre un fuego, por la acción de una presión externa.",
+      "Un equipo que contiene agua, que puede proyectarse y dirigirse sobre un fuego, por la acción de la gasificación interna.",
+      "Un equipo que contiene un agente extintor, sin capacidad de proyectarse y dirigirse sobre un fuego, por la acción de una presión externa."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 130,
+    "q": "Los agentes extintores deben ser adecuados para cada una de las clases de fuego normalizadas, según la norma UNE-EN 2. Los Clase 'C' son adecuados para:",
+    "o": [
+      "Fuegos de líquidos o de sólidos licuables.",
+      "Fuegos de gases.",
+      "Fuegos de metales.",
+      "Fuegos de materiales sólidos, generalmente de naturaleza orgánica, cuya combinación se realiza normalmente con la formación de brasas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 131,
+    "q": "¿Qué son las BIE?.",
+    "o": [
+      "Sistemas de bocas de incendio equipadas, con manguera plana o con manguera semirrígida.",
+      "Sistemas de bocas de incendio equipadas, con extintor tipo Case A.",
+      "Sistemas de bocas de incendio equipadas, con extintor tipo Case B.",
+      "Sistemas de bocas de incendio equipadas, con extintor tipo Case D."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 132,
+    "q": "Las BIE deberán montarse sobre un soporte rígido, de forma que la boquilla y la válvula de apertura manual y el sistema de apertura del armario, si existen, estén situadas, como máximo, a:",
+    "o": [
+      "2 metros sobre el nivel del suelo.",
+      "1,80 metros sobre el nivel del suelo.",
+      "1,65 metros sobre el nivel del suelo.",
+      "1,50 metros sobre el nivel del suelo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 133,
+    "q": "El número y distribución de las BIE tanto en un espacio diáfano como compartimentado, será tal que la totalidad de la superficie del sector de incendio en que estén instaladas quede cubierta por, al menos, una BIE, considerando como radio de acción de ésta la longitud de su manguera incrementada en:",
+    "o": [
+      "5 metros.",
+      "4 metros.",
+      "2,5 metros.",
+      "2 metros."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 134,
+    "q": "Los sistemas de extinción por espuma física, estarán compuestos por los siguientes componentes principales:",
+    "o": [
+      "Red de tuberías.",
+      "Red de tuberías y tanque de alimentación de espumógeno.",
+      "Red de tuberías, tanque de alimentación de espumógeno y dosificador o proporcionador.",
+      "Red de tuberías, tanque de alimentación de espumógeno, dosificador o proporcionador y boquillas de descarga."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 135,
+    "q": "Según la Ley de evaluación ambiental. Indique cuál de los siguientes principios de evaluación ambiental no es correcto.",
+    "o": [
+      "Acción preventiva, corrección y compensación de los impactos sobre el medio ambiente.",
+      "Precaución y acción cautelar.",
+      "Quien contamina paga.",
+      "Desarrollo insostenible."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 136,
+    "q": "¿Cuáles son los contaminantes de origen antropogénico?.",
+    "o": [
+      "Plagas y Tóxicos.",
+      "Vertimientos de aguas residuales a mares y ríos.",
+      "Industrias comerciales, agrícolas, domiciliarias y fuentes móviles.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 137,
+    "q": "¿Cuáles son los tres componentes principales del ambiente?",
+    "o": [
+      "Agua, aire y suelo.",
+      "Agua, árboles y animales.",
+      "Aire, suelo y nubes",
+      "Suelo."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 138,
+    "q": "¿Cómo se denomina la contaminación ambiental, cuando es causada por acción de la naturaleza?",
+    "o": [
+      "Entorno natural.",
+      "Perturbación de la naturaleza.",
+      "Desastre natural.",
+      "Problema ambiental."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 139,
+    "q": "¿Cuáles son los principales problemas ambientales actuales?",
+    "o": [
+      "Cambio climático.",
+      "Acidificación del océano.",
+      "Deforestación.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 140,
+    "q": "Se denomina contaminación ambiental, a la presencia en el ambiente de agentes tales como:",
+    "o": [
+      "Físico, Químico y Biológico.",
+      "Físico y Químico.",
+      "Físico, Químico y Orgánico.",
+      "La combinación de varios agentes."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 141,
+    "q": "¿Cuál de los tipos de contaminación ambiental, afectan más la salud del ser humano?.",
+    "o": [
+      "Contaminación del agua y del aire.",
+      "Contaminación del suelo.",
+      "Contaminación auditiva y radioactiva.",
+      "Contaminación lumínica y térmica."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 142,
+    "q": "¿Qué tipos de acciones contaminantes generan el cambio climático?",
+    "o": [
+      "Incineración de residuos.",
+      "Tala de árboles.",
+      "Monóxido de carbono.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 143,
+    "q": "¿Qué es la economía circular?",
+    "o": [
+      "Aquella en la que el valor de los productos, los materiales y los recursos se mantienen en la economía durante el mayor tiempo posible, y en la que se reduce al mínimo la generación de residuos.",
+      "Aquella en la que los productos circulan en la industria generando residuos constantes.",
+      "Aquella en la que se define el circulo de oro de la gestión ambiental.",
+      "Aquella en la que el residuo va creciendo de forma exponencial."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 144,
+    "q": "La economía circular aspira a:",
+    "o": [
+      "Reducir todo lo posible la generación de residuos y a aprovechar al máximo aquellos cuya generación no se haya podido evitar.",
+      "Aumentar todo lo posible la generación de residuos y a aprovechar al máximo aquellos cuya generación no se haya podido evitar.",
+      "A estandarizar con empresas autorizadas y registradas la recogida de residuos.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 145,
+    "q": "Los requisitos de diseño ecológico para la introducción en el mercado o la puesta en servicio de equipos de soldadura eléctricos conectados a la red eléctrica, contemplan:",
+    "o": [
+      "Requisitos de eficiencia energética.",
+      "Requisitos de utilización eficiente de los recursos (disponibilidad de piezas de recambio, acceso a la información sobre reparación y mantenimiento), información en los dispositivos visualizadores de los equipos de soldadura y requisitos aplicables al desarmado con fines de valorización y reciclado de materiales, al mismo tiempo que se evite la contaminación.",
+      "Requisitos de información, entre otros, de tipo de producto, fabricante, modelo, eficiencia fuente de potencia, consumo de potencia en estado de reposo, información pertinente para el reciclado o la eliminación al final de la vida útil.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 146,
+    "q": "Unas buenas prácticas medio-ambientales para residuos peligrosos, conlleva:",
+    "o": [
+      "Separar correctamente los residuos.",
+      "Identificar los contenedores mediante etiquetas.",
+      "Almacenar los residuos en contenedores adecuados y que no se vean afectados por los materiales que contienen, además de ser resistentes a la manipulación.",
+      "Todas las opciones son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 147,
+    "q": "A efectos del reglamento, Reglamento (UE) 2019/1784 de la Comisión de 1 de octubre de 2019 por el que se establecen requisitos de diseño ecológico para los equipos de soldadura, se entenderá por estado de reposo:",
+    "o": [
+      "El estado operativo en el que la potencia está encendida y el circuito de soldadura no recibe energía.",
+      "El estado operativo en el que la potencia está apagada y el circuito de soldadura no recibe energía.",
+      "El estado operativo en el que la potencia está encendida y el circuito de soldadura recibe energía.",
+      "El estado operativo en el que la potencia está apagada y el circuito de soldadura recibe energía."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 148,
+    "q": "La Ley de Prevención de Riesgos Laborales, tiene por objeto:",
+    "o": [
+      "Desarrollar la seguridad de los trabajadores mediante prohibiciones.",
+      "Promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas.",
+      "Potenciar la estadística de los accidentes de trabajo.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 149,
+    "q": "Ley de Prevención de Riesgos Laborales, tiene por objeto:",
+    "o": [
+      "Promover la seguridad y la salud de los trabajadores mediante el desarrollo de las actividades necesarias para la prevención de riesgos derivados del trabajo .",
+      "Potenciar el trabajo y los trabajadores .",
+      "Desarrollar las prohibiciones de prevención de riesgos.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 150,
+    "q": "Las disposiciones de carácter laboral contenidas en la Ley de Prevención de Riesgos Laborales, tienen carácter de:",
+    "o": [
+      "Derecho necesario mínimo.",
+      "Normas prohibitivas.",
+      "Normas de actuación.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 151,
+    "q": "Según la Ley de Prevención de Riesgos Laborales, el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo, se entenderán:",
+    "o": [
+      "Protección a los trabajadores .",
+      "Previsión de los trabajadores.",
+      "Prevención.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 152,
+    "q": "Según la Ley de Prevención de Riesgos Laborales, la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo, se entenderá por ...",
+    "o": [
+      "Protección de los trabajadores.",
+      "Prevención.",
+      "Riesgo laboral.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 153,
+    "q": "Según la Ley de Prevención de Riesgos Laborales, aquello que resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud de los trabajadores, se entenderá como ...",
+    "o": [
+      "Protección de los trabajadores.",
+      "Daños derivados del trabajo.",
+      "Riesgo Laboral grave e inminente.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 154,
+    "q": "Según la Ley de Prevención de Riesgos Laborales, las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo, se considerarán como:",
+    "o": [
+      "Protección de los trabajadores.",
+      "Daños derivados del trabajo.",
+      "Riesgo Laboral grave e inminente.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 155,
+    "q": "Según la Ley de Prevención de Riesgos Laborales, aquellos procesos, actividades, operaciones, equipos o productos que, en ausencia de medidas preventivas específicas, originen riesgos para la seguridad y la salud de los trabajadores se considerarán:",
+    "o": [
+      "Protección específica preventiva.",
+      "Potencialmente peligrosos.",
+      "Prevención laboral.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 156,
+    "q": "Según la Ley de Prevención de Riesgos Laborales, cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo, se entenderá como:",
+    "o": [
+      "Prevención de riesgos del trabajador.",
+      "Equipo de trabajo.",
+      "Peligro a estudiar.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 157,
+    "q": "Según la Ley de Prevención de Riesgos Laborales, cualquier característica del puesto de trabajo que pueda tener una influencia significativa en la generación de riesgos para la seguridad y la salud del trabajador, se entenderá como:",
+    "o": [
+      "Condición de trabajo.",
+      "Estudio de Riesgos de Protección.",
+      "Peligro a estudiar.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 158,
+    "q": "Según la Ley de Prevención de Riesgos Laborales, cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos, se entenderá por:",
+    "o": [
+      "Ropa de trabajo.",
+      "Estudio de Riesgos de Protección.",
+      "Equipo de Protección Individual.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 159,
+    "q": "Según la Ley de Prevención de Riesgos Laborales, los trabajadores tienen derecho a:",
+    "o": [
+      "Una protección eficaz en materia de seguridad.",
+      "Una prevención laboral.",
+      "Una prevención total en su trabajo y fuera de él.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 160,
+    "q": "Según la Ley de Prevención de Riesgos Laborales, las Administraciones Públicas tienen el:",
+    "o": [
+      "Derecho de proteger a sus trabajadores, frente a los riesgos laborales.",
+      "Deber de protección del personal a su servicio, frente a los riesgos laborales.",
+      "Derecho de prevención a sus trabajadores, frente a los riesgos laborales.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 161,
+    "q": "Según la Ley de Prevención de Riesgos Laborales, es principio de la acción preventiva:",
+    "o": [
+      "Evaluar los riesgos que no se puedan evitar.",
+      "Evaluar los edificios en acústica.",
+      "Evaluar la protección de actividades externas .",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 162,
+    "q": "Cada color rojo de seguridad tiene un significado determinado en relación con la seguridad y salud en el trabajo, según RD 485 /1997, de 17 abril por el que se establecen las disposiciones mínimas en materia de señalización de seguridad y salud en el trabajo.",
+    "o": [
+      "Advierte de peligro-alarma-parada.",
+      "Señal de advertencia (atención, precaución y zona de riesgo).",
+      "Señal de obligación.",
+      "Situación de seguridad (vuelta a la normalidad)."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 163,
+    "q": "Las características geométricas que han de tener las señales en forma de panel en función de su significado, en relación con la seguridad y salud en el trabajo. La geometría redonda de tipo de señal de OBLIGACIÓN, tiene los colores siguientes:",
+    "o": [
+      "Pictograma negro sobre fondo amarillo y bordes negros.",
+      "Pictograma negro sobre fondo blanco y bordes y banda transversal rojas.",
+      "Pictograma blanco sobre fondo azul.",
+      "Pictograma blanco sobre fondo verde."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 164,
+    "q": "En los medios o equipos de protección individual, la ropa de trabajo para evitar la exposición del cuerpo a radiaciones no ionizantes que generan y deben limitar y/o minimizar el riesgo de quemaduras. Deben ser:",
+    "o": [
+      "De pura lana o algodón ignífugo.",
+      "De fibras sintéticas.",
+      "De mangas cortas.",
+      "De pantalones con dobladillo y siempre se llevarán por dentro del calzado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 165,
+    "q": "En los medios o equipos de protección individual el calzado de seguridad deberá ser:",
+    "o": [
+      "Lo más ágil y deportivo que permita una pisada veloz en caso de incidente adverso.",
+      "Con puntera reforzada para minimizar los riesgos derivados de caídas de objetos pesados y suela aislante si se va a trabajar sobre superficies o estructuras metálicas.",
+      "Con puntera reforzada para minimizar los riesgos derivados de caídas de objetos pesados y suela aislante si se va a trabajar sobre superficies o estructuras metálicas.",
+      "Con plantilla no reforzada si son previsibles las pisadas sobre objetos punzantes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 166,
+    "q": "¿Los trabajos de soldadura implican la exposición a humos metálicos y a ciertos gases (procedentes de los metales a soldar, electrodos, etc.) que pueden ser muy perjudiciales para la salud?.",
+    "o": [
+      "Nunca.",
+      "Sólo a veces.",
+      "Sí.",
+      "Sólo por distracción."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 167,
+    "q": "En exposición a contaminantes químicos, como norma general es necesario utilizar un sistema de extracción localizada por aspiración. Este debe:",
+    "o": [
+      "Ser instalado lo más distante entre el punto de generación de los contaminantes y el de captación.",
+      "Ser instalado lo más próximo entre el punto de generación de los contaminantes y el de captación.",
+      "No es necesario un sistema de extracción localizada, ya que se usa medios de protección individual.",
+      "Ninguna es cierta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 168,
+    "q": "Cuando la soldadura se efectúe en recintos cerrados de pequeñas dimensiones sin ventilación, el soldador deberá:",
+    "o": [
+      "Estar equipado con un equipo de respiración autónomo o deberá haber suministro continuo de aire desde el exterior.",
+      "No es necesario tomar medidas ya que la empresa debe disponer de las mismas.",
+      "El trabajo es prioritario y se valorará a posteriori potenciales acciones a acometer.",
+      "Disponer de la ropa de trabajo adecuada no precisa de medidas adicionales."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 169,
+    "q": "En soldadura blanda aquella cuyo material de aportación funde a una temperatura inferior a 425°C, es conveniente tener en cuenta:",
+    "o": [
+      "Antes de comenzar el trabajo, es necesario comprobar que los soldadores y sus conexiones se encuentran en perfectas condiciones de uso (en especial debe comprobarse que el aislamiento de zonas en tensión es adecuado).",
+      "La temperatura que alcanza el soldador es suficientemente alta como para producir lesiones o deteriorar materiales presentes en el entorno de soldadura.",
+      "Debe disponer de un soporte adecuado y orientar el electrodo en sentido contrario a donde se encuentra el operador.",
+      "Todas las opciones son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 170,
+    "q": "En soldadura con arco y como norma de seguridad, se ha de considerar:",
+    "o": [
+      "Se pueden dar contactos eléctricos directos con el circuito de alimentación por deficiencias de aislamiento en los cables flexibles o las conexiones y en el circuito de soldadura cuando está en vacío (especialmente en locales húmedos y mojados).",
+      "Pueden producirse contactos eléctricos indirectos con la carcasa de la maquina por algún defecto de aislamiento.",
+      "La carcasa debe estar conectada a tierra a través de una toma de corriente asociada a un interruptor diferencial.",
+      "Todas las opciones son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 171,
+    "q": "En soldadura oxiacetilénica y oxicorte, el principal riesgo es:",
+    "o": [
+      "Quedarse sin hidrógeno y oxígeno en las botellas utilizadas en este tipo de soldadura.",
+      "La temperatura que alcanza el soldador no es suficientemente alta como para producir lesiones o deteriorar materiales presentes en el entorno de soldadura.",
+      "Es el riesgo de incendio y/o explosión durante los procesos de encendido y apagado, por utilización incorrecta del soplete, montaje inadecuado, mal estado del mismo o retorno de la llama.",
+      "No hay riesgo en este tipo de soldadura."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 172,
+    "q": "En soldadura oxiacetilénica y oxicorte, indique cuál NO es correcta:",
+    "o": [
+      "Las botellas de oxígeno y de acetileno deben almacenarse por separado dejando una distancia mínima de 6 m siempre que no haya un muro de separación.",
+      "Proteger las botellas contra las temperaturas extremas, el hielo, la nieve y los rayos solares (puede aumentar peligrosamente la presión en el interior de las mismas ya que no están diseñadas para soportar temperaturas superiores a los 54º C).",
+      "Los grifos de las botellas de oxígeno y acetileno deben situarse de forma que sus bocas de salida apunten en direcciones opuestas.",
+      "Las botellas deben estar a una distancia entre 0.5 y 1 m de la zona de trabajo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 173,
+    "q": "En soldadura oxiacetilénica y oxicorte, en caso de incendio del grifo de una botella, se tratará de:",
+    "o": [
+      "Cerrarlo, y si no es posible, se apagará con un extintor de nieve carbónica o de polvo.",
+      "Cerrarlo, y si no es posible, se apagará con agua.",
+      "Abrirlo y si no es posible, se apagará con un extintor de nieve carbónica o de polvo.",
+      "Abrirlo, y si no es posible, se apagará con agua."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 174,
+    "q": "¿Qué medidas preventivas han de adoptarse ante un riesgo de elevado nivel de ruido producido por los propios trabajos de soldadura?. Indicar cuál no es correcta:",
+    "o": [
+      "Reducir el tiempo de exposición.",
+      "Utilización de protección del oído: orejeras, cascos, etc. (según manuales de los diferentes equipos).",
+      "Señalización de zonas de elevado nivel de riesgo.",
+      "Realizar cambios frecuentes de postura."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 175,
+    "q": "¿Qué medidas preventivas ha de adoptarse ante un riesgo de manipulación manual de cargas, producido por manipulación de objetos pesados (equipos, piezas a soldar, etc.)?. Indicar cuál no es correcta:",
+    "o": [
+      "Reducir el tiempo de exposición.",
+      "Fraccionamiento o rediseño de las cargas excesivamente pesadas.",
+      "Formación e información (ficha de prevención al respecto elaborada al respecto).",
+      "Establecer procedimientos de trabajo e implantar un sistema de fortalecimiento muscular con pesas de diferentes prototipos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 176,
+    "q": "Se incluyen dentro de la climatización los conceptos de:",
+    "o": [
+      "Frío y temperatura.",
+      "Movimiento molecular.",
+      "Calor específico y caloría.",
+      "Todos estos conceptos están incluidos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 177,
+    "q": "¿Qué significa movimiento molecular?",
+    "o": [
+      "Cuando una materia cualquiera se calienta la movilidad de sus moléculas aumenta y cuando se enfría ésta disminuye.",
+      "Cuando una materia cualquiera se calienta la movilidad de sus moléculas disminuye y cuando se enfría ésta aumenta.",
+      "Ninguna de las anteriores es correcta.",
+      "Que la movilidad de las moléculas de una materia sólida es permanente y continua."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 178,
+    "q": "¿Qué es el calor específico?",
+    "o": [
+      "La cantidad de energía que necesitan 10 gr de sustancia para modificar 10ºC su temperatura.",
+      "La cantidad de energía que necesita 1 gr de sustancia para modificar su temperatura un grado en la escala Celsius o centígrada.",
+      "La cantidad de energía que necesita cualquier sustancia para elevar su temperatura un grado en la escala Fahrenheit.",
+      "La cantidad de energía que necesita cualquier sustancia para elevar su temperatura un grado en la escala Kelvin."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 179,
+    "q": "¿La temperatura seca es?:",
+    "o": [
+      "La temperatura existente después de aplicar una fuente de calor.",
+      "La temperatura indicada por un termómetro cuyo bulbo está envuelto con una gasa o algodón empapados en agua y expuesto a los efectos de una corriente de aire intensa.",
+      "La temperatura que nos indica un termómetro ordinario. En este tipo de termómetros no se tiene en cuenta la mayor o menor presencia de humedad del mismo.",
+      "La temperatura seca no existe."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 180,
+    "q": "¿Qué se entiende por frío?",
+    "o": [
+      "El frío se define como la cantidad de calorías que perdemos por transpiración.",
+      "El frío se define como la cantidad de calorías que perdemos por el ejercicio físico.",
+      "El frío por definición no existe. Es simplemente una sensación de falta de calor.",
+      "El frío se define como la sensación que tenemos cuando la temperatura baja a 0ºC."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 181,
+    "q": "¿Cuáles son las escalas termométricas más usuales?:",
+    "o": [
+      "La Centígrada es la más usual junto a la Frigia.",
+      "La escala Fahrenheit.",
+      "La escala en modo eólico que es la escala menor natural.",
+      "Escala Centígrada, escala Fahrenheit y escala Kelvin."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 182,
+    "q": "En la escala centígrada:",
+    "o": [
+      "El valor de fusión del hielo corresponde con 1ºC y el de ebullición con 99ºC.",
+      "El valor de fusión del hielo corresponde con el valor de 0ºC y el punto de ebullición del agua corresponde con 100ºC, puesto que son 100 divisiones las que hay entre estos dos puntos.",
+      "c) El valor de fusión del hielo corresponde con 10ºC y el de ebullición con 66ºC.",
+      "El valor de fusión del hielo corresponde con -1ºC y el de ebullición con 37ºC."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 183,
+    "q": "¿Cuáles son los símbolos de las tres escalas termométricas más usuales?:",
+    "o": [
+      "ºC , ºF y ºK.",
+      "ºC, ºT, y ºK.",
+      "ºC, ºP y ºK.",
+      "ºT, ºF y ºK."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 184,
+    "q": "¿Qué es la caloría?:",
+    "o": [
+      "La cantidad de energía necesaria para aumentar un grado la temperatura de un gramo de grasa.",
+      "La cantidad de energía necesaria para aumentar un grado la temperatura de un gramo de líquidos distintos al agua.",
+      "La cantidad de energía necesaria para aumentar un grado la temperatura de un gramo de gas.",
+      "La cantidad de energía necesaria para aumentar un grado la temperatura de un gramo de agua."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 185,
+    "q": "¿Cuáles son las formas de transmisión del calor?:",
+    "o": [
+      "Por conducción, por convección y por radiación.",
+      "Al lado de una chimenea.",
+      "Exponiéndose a las radiaciones solares.",
+      "Por conducción en las sustancias en estado líquido y por convección en las sustancias en estado sólido."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 186,
+    "q": "¿El rango de temperaturas entre las que se encuentra la zona de confort es de?:",
+    "o": [
+      "Entre los 17ºC y los 30ºC de Tª.",
+      "Entre los 22ºC y los 27ºC de Tª.",
+      "Entre los 20ºC y los 35ºC de Tª.",
+      "Entre los 19ºC y los 30ºC de Tª."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 187,
+    "q": "¿Qué es una frigoría?:",
+    "o": [
+      "Es la unidad de medida del frío, de símbolo fg, que equivale a la cantidad de energía necesaria para hacer disminuir 1ºC la temperatura de 1 gr de agua.",
+      "Es la unidad de medida del frío, de símbolo fg, que equivale a la cantidad de energía necesaria para hacer disminuir 1ºC la temperatura de 1 gr de agua.",
+      "Es una unidad de medida de frío, de símbolo ºF, que equivale a la cantidad de energía necesaria para hacer disminuir 1ºC la temperatura de 1 gr de agua.",
+      "Es la unidad de medida del calor, de símbolo fg, que equivale a la cantidad de energía necesaria para hacer disminuir 1ºC la temperatura de 1 Kg de agua."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 188,
+    "q": "¿A qué se denomina 'salto térmico' en climatización?:",
+    "o": [
+      "La diferencia de temperatura entre el día y la noche.",
+      "Es toda diferencia de temperatura en las que se compare una temperatura de entrada y una de salida.",
+      "La temperatura que se elige en el termostato manualmente.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 189,
+    "q": "¿El termómetro húmedo, qué es?:",
+    "o": [
+      "Un termómetro de mercurio que tiene el bulbo envuelto en fibra sintética empapada en alcohol.",
+      "Un termómetro de mercurio normal.",
+      "Un termómetro de mercurio que tiene el bulbo envuelto en un paño de algodón empapado en agua.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 190,
+    "q": "¿El termómetro seco, qué es?:",
+    "o": [
+      "Es un termómetro convencional de mercurio o similar cuyo bulbo se encuentra seco.",
+      "Es un termómetro convencional que se expone a temperaturas altas.",
+      "Es lo mismo que un pirómetro.",
+      "Se utiliza en la medición en las fundiciones de metales."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 191,
+    "q": "¿A qué se llama humedad absoluta?:",
+    "o": [
+      "Es la relación entre la presión parcial del vapor de agua y la presión de vapor de equilibrio del agua a una temperatura dada.",
+      "Todas son correctas.",
+      "A la cantidad de vapor de agua (generalmente medida en gramos) por unidad de volumen de aire ambiente (medido en metros cúbicos).",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 192,
+    "q": "El calor sensible es la cantidad de calor que puede recibir un cuerpo sin que se afecte su estructura molecular. ¿Es correcta esta afirmación?:",
+    "o": [
+      "Sí, quiere decir que no cambia el estado de agregación (sólido, líquido o gaseoso).",
+      "No, quiere decir que cambia el estado de agregación (sólido, líquido o gaseoso).",
+      "Ninguna es correcta.",
+      "No cambiaría de sólido a líquido pero sí de gaseoso a líquido."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 193,
+    "q": "Un termómetro seco es el instrumento que se usa para medir:",
+    "o": [
+      "La temperatura máxima del día.",
+      "La temperatura ambiente del aire.",
+      "La temperatura mínima del día.",
+      "La temperatura media del día."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 194,
+    "q": "¿La cantidad de vapor de agua que contiene el aire en comparación con la cantidad máxima que puede contener sin variar su temperatura es?:",
+    "o": [
+      "Ninguna es correcta.",
+      "La humedad absoluta.",
+      "La humedad específica.",
+      "La humedad relativa."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 195,
+    "q": "¿La cantidad de vapor de agua por unidad de volumen de aire ambiente es?:",
+    "o": [
+      "Humedad absoluta.",
+      "Humedad relativa.",
+      "Humedad específica.",
+      "Humedad ambiente."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 196,
+    "q": "Un termómetro húmedo es el instrumento que se usa para conocer la:",
+    "o": [
+      "La temperatura de un líquido.",
+      "La humedad relativa.",
+      "La temperatura ambiente del aire.",
+      "La temperatura de las cámaras frigoríficas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 197,
+    "q": "La cantidad de humedad (vapor de agua) en el aire, indicada en g/m³ de aire húmedo. Hace referencia a:",
+    "o": [
+      "Humedad relativa.",
+      "Humedad higrométrica.",
+      "Humedad absoluta.",
+      "Humedad específica."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 198,
+    "q": "¿Qué diagrama representa las propiedades de aire para una presión determinada?:",
+    "o": [
+      "Diagrama adiabático.",
+      "Diagrama hidroscópico.",
+      "Diagrama isobárico.",
+      "Diagrama psicrométrico."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 199,
+    "q": "¿Qué dispositivo permite y regula el paso del refrigerante líquido desde un estado de presión más alto a uno más bajo en una instalación frigorífica?:",
+    "o": [
+      "Válvula sumergible.",
+      "Válvula sangradora.",
+      "Válvula reversible.",
+      "Válvula de expansión."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 200,
+    "q": "¿Cómo se clasifican los equipos de climatización en función del fluido utilizado en los locales a acondicionar?:",
+    "o": [
+      "Sistemas todo aire, todo agua y de refrigerante.",
+      "Sistemas todo aire, aire-agua y de refrigerante.",
+      "Sistemas todo aire y de refrigerante.",
+      "Sistemas todo aire, todo agua, aire-agua y de refrigerante."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 201,
+    "q": "¿En qué equipos de climatización se emplea un caudal de agua fría o caliente para conseguir las condiciones deseadas?",
+    "o": [
+      "En los tierra-agua.",
+      "En los todo agua.",
+      "En los aire-agua.",
+      "En los todo aire."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 202,
+    "q": "Los acondicionadores de aire tipo autónomo formado por dos unidades, una constituida por el evaporador y ventilador y la otra por el condensador y ventilador, pudiendo estar el compresor en cualquiera de las dos partes, se conoce con el nombre de:",
+    "o": [
+      "Fan-coil.",
+      "Roof-top.",
+      "Rolitop.",
+      "Split."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 203,
+    "q": "Los filtros secadores que se montan en los equipos frigoríficos de aire acondicionado. ¿Qué finalidad tienen?.",
+    "o": [
+      "Eliminar la humedad del refrigerante solamente.",
+      "Eliminar la humedad del refrigerante y la suciedad que pudiera arrastrar éste.",
+      "Eliminar el aceite que se mezcla con el refrigerante.",
+      "Eliminar la suciedad que arrastra el refrigerante solamente."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 204,
+    "q": "¿Cuál es la finalidad de las torres de refrigeración en los equipos frigoríficos de aire acondicionado?:",
+    "o": [
+      "Refrigerar el agua que se utiliza en los condensadores enfriados por agua.",
+      "Refrigerar el aire de los espacios climatizados.",
+      "Refrigerar el aire que previamente ingresa a los espacios climatizados.",
+      "Refrigerar los espacios de los equipos centralizados."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 205,
+    "q": "El rendimiento o eficiencia energética de un dispositivo, se obtiene mediante:",
+    "o": [
+      "Una medida de la cantidad de calor que produce.",
+      "Cociente entre energía obtenida y energía suministrada.",
+      "Multiplicación de la fuerza por el espacio recorrido.",
+      "Valor medio de la fuerza aplicada durante un tiempo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 206,
+    "q": "¿Cómo se denominan a las máquinas térmicas que toman calor de un espacio frío y lo transfieren a otro más caliente y cuyo objetivo es diferente a la máquina frigorífica?:",
+    "o": [
+      "Bombas de calor.",
+      "Generadores de calor.",
+      "Splitters.",
+      "Fan coils."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 207,
+    "q": "¿Qué componentes de los gases refrigerantes afecta a la capa de ozono?:",
+    "o": [
+      "Flúor.",
+      "Bromo.",
+      "Cloro.",
+      "Iodo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 208,
+    "q": "¿Cuál es la finalidad del presostato de baja presión en una instalación frigorífica?",
+    "o": [
+      "Controlar la presión en la aspiración del compresor y hacerle parar cuando ésta descienda por debajo de un valor determinado.",
+      "Controlar la presión en la descarga del compresor y hacerle parar cuando alcanza un valor determinado.",
+      "Controlar la presión en cualquier punto de la instalación y hacer parar el compresor cuando alcanza un valor determinado.",
+      "Controlar la presión en cualquier punto de la instalación sin intervenir en el compresor."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 209,
+    "q": "¿Qué tipo de gases se consideran medicinales?",
+    "o": [
+      "Oxígeno, Nitrógeno, Helio, Dióxido de carbono y el vacío.",
+      "Los que por sus características específicas son utilizados para consumo humano y aplicaciones medicinales en instituciones de salud y en forma particular.",
+      "Los que por sus características específicas son utilizados para consumo humano y en industrias.",
+      "Hidrógeno, Metano, Helio y aire."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 210,
+    "q": "¿El oxígeno medicinal en qué concentración se suministra?",
+    "o": [
+      "Concentración superior al 98% v/v.",
+      "Concentración superior al 99,5% v/v y sin excipientes.",
+      "Concentración superior al 99,5% v/v, el resto 0,5% son excipientes.",
+      "Concentración superior al 98,5% v/v."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 211,
+    "q": "¿Cuál es la forma más segura de conservación/almacenamiento de las balas de oxígeno?",
+    "o": [
+      "No es necesario una especial conservación al tratarse de oxígeno.",
+      "Deben almacenarse en un local aireado o ventilado, protegido de las inclemencias del tiempo.",
+      "Pueden almacenarse en el mismo lugar que el resto de gases.",
+      "No será necesario almacenar por separado las balas vacías y las balas llenas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 212,
+    "q": "De las siguientes afirmaciones respecto al oxígeno medicinal. ¿Cuál no es correcta?:",
+    "o": [
+      "Como precaución especial el fabricante recomienda limpiar los dispositivos de salida (válvulas o grifos) con productos de naturaleza grasa.",
+      "No limpiar nunca con productos combustibles, en especial si son de naturaleza grasa, ni los aparatos que contienen este gas ni las válvulas, ni las juntas, ni las guarniciones ni los dispositivos de cierre.",
+      "No fumar y no acercar a una llama.",
+      "En caso de fuga, hay que cerrar inmediatamente la válvula de la bala, siempre que sea seguro hacerlo. Si la válvula no se puede cerrar, la bala de gas debe trasladarse a un lugar seguro al aire libre para que se descargue el oxígeno."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 213,
+    "q": "Teniendo en cuenta que los centros sanitarios consumen elevadas cantidades de gases medicinales, el fabricante suministra los gases en forma de líquidos criogénicos. ¿Qué significa esta afirmación?:",
+    "o": [
+      "Que el fabricante realiza el suministro mediante gases licuados a baja temperatura.",
+      "Que el fabricante realiza el suministro en estado comprimido a temperatura ambiente.",
+      "Que el fabricante realiza el suministro en estado licuado a temperatura ambiente.",
+      "Que el fabricante realiza el suministro en estado comprimido o licuado a temperatura ambiente."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 214,
+    "q": "De entre los componentes mínimos de las estaciones de gases licuados tenemos:",
+    "o": [
+      "Cuadro eléctrico para la descarga de cisternas.",
+      "Cuadro de regulación para la central de gases del centro hospitalario.",
+      "Todas son correctas.",
+      "Tanque criogénico."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 215,
+    "q": "Dependiendo del consumo de gases del centro hospitalario, el recipiente criogénico será de mayor o menor tamaño. ¿Los tamaños normalizados se encuentran entre?:",
+    "o": [
+      "Van desde los 2000 litros hasta los 25000 litros.",
+      "Van desde los 1500 litros hasta los 40000 litros.",
+      "Van desde los 10 litros hasta los 20000 litros.",
+      "van desde 1 litro hasta 20000 litros."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 216,
+    "q": "Los gases, por sus características físicas se clasifican de la siguiente forma:",
+    "o": [
+      "Comprimidos, licuados a presión, licuados enfriados (criogénicos) y disueltos.",
+      "Comprimidos y licuados.",
+      "Comprimidos, criogénicos y disueltos.",
+      "Comprimidos, licuados a presión y criogénicos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 217,
+    "q": "La temperatura crítica de los gases como Oxígeno, Nitrógeno, Aire y Argón cuando se presentan de forma comprimida es de:",
+    "o": [
+      "Inferior a -10ºC.",
+      "Inferior a -20ºC.",
+      "Superior a 1ºC.",
+      "Superior a -10ºC."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 218,
+    "q": "Atendiendo a las características químicas, ¿los gases se pueden clasificar en?:",
+    "o": [
+      "Combustibles, tóxicos y corrosivos.",
+      "Inflamables o combustibles, comburentes, tóxicos y corrosivos.",
+      "Inflamables, tóxicos y comburentes.",
+      "Inflamables o combustibles, comburentes, inertes, tóxicos y corrosivos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 219,
+    "q": "¿Qué tipo de riesgo químico está asociado a los gases comburentes?",
+    "o": [
+      "De incendio.",
+      "De intoxicación.",
+      "De explosión.",
+      "De implosión."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 220,
+    "q": "¿Dónde debe estar presente la ficha de seguridad de los gases almacenados?",
+    "o": [
+      "En el despacho de Mantenimiento.",
+      "En el Servicio de Farmacia Hospitalaria.",
+      "En las zonas de almacenamiento, tanto en el tanque criogénico como en el almacén de botellas.",
+      "En el Servicio de Manteminiento y electromedicina."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 221,
+    "q": "Los depósitos criogénicos específicos para gases medicinales, deben estar situados en:",
+    "o": [
+      "Preferentemente al aire libre y sobre el nivel del suelo.",
+      "El emplazamiento de los recipientes será tal que permita el fácil acceso a los vehículos de abastecimiento y al personal autorizado.",
+      "En las instalaciones que contengan recipientes para oxígeno y/o protóxido de nitrógeno, la solera y los pavimentos de la zona circundante estarán exentos de asfalto o productos bituminosos.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 222,
+    "q": "¿Cómo funciona un tanque o depósito criogénico?",
+    "o": [
+      "Tienen un sistema que vaporiza líquido para aumentar la presión cuando está baja, a medida que se descarga el tanque criogénico. En caso de presión excesiva, entrega gas a la línea de consumo, con lo que la presión baja rápidamente.",
+      "Ninguna es correcta.",
+      "Los tanques criogénicos tienen un sistema que entrega gas a la línea de consumo, con lo que la presión sube rápidamente si la tuviera baja y vaporiza líquido para bajar la presión cuando está alta.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 223,
+    "q": "Respecto a los gases industriales podemos decir que:",
+    "o": [
+      "Se manufacturan y se comercializan con usos en diversas aplicaciones.",
+      "Se usan principalmente en procesos industriales.",
+      "Pueden ser orgánicos e inorgánicos y se obtienen del aire mediante un proceso de separación o producidos por síntesis química.",
+      "Todas son correctas, pero hay que añadir que pueden estar en estado líquido o sólido."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 224,
+    "q": "¿El acetileno es?:",
+    "o": [
+      "Altamente inflamable.",
+      "Un gas noble.",
+      "La temperatura de la llama adiabática no supera los 500ºC.",
+      "No está dentro del grupo de los alquinos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 225,
+    "q": "¿Qué puede convertir al acetileno en un gas explosivo?:",
+    "o": [
+      "Si se comprime solo.",
+      "Si su contenido en aire está comprendido entre el 2 y el 82%.",
+      "Si no se disuelve para almacenarlo en acetona o en un disolvente líquido que lo estabilice.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 226,
+    "q": "Si hablamos de Argón decimos que:",
+    "o": [
+      "No es un gas noble.",
+      "Es incoloro y activo.",
+      "Su número atómico es 18 y el símbolo Ar ('a' MAYÚSCULA, 'R' MINÚSCULA).",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 227,
+    "q": "¿Cuál de los siguientes gases se pueden almacenar en depósitos criogénicos?",
+    "o": [
+      "Acetileno.",
+      "Protóxido de Nitrógeno.",
+      "Propano.",
+      "Óxido de Nitrógeno."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 228,
+    "q": "¿El protóxido de nitrógeno es un gas?:",
+    "o": [
+      "Inflamable.",
+      "Comburente.",
+      "Inerte.",
+      "Combustible."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 229,
+    "q": "La temperatura de ebullición del nitrógeno líquido a presión atmosférica (1 Bar), es aproximadamente de ...",
+    "o": [
+      "-41ºC.",
+      "180ºC.",
+      "- 196ºC.",
+      "15ºC."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 230,
+    "q": "¿Se puede utilizar el oxígeno industrial para uso medicinal?:",
+    "o": [
+      "No porque el oxígeno medicinal se produce específicamente para ser aplicado en procesos relativos a la salud y al sustento de la vida humana en situaciones hospitalarias.",
+      "No se puede usar porque en su producción el grado de pureza, esterilidad y condiciones de almacenamiento no son los mismos que para uso medicinal.",
+      "El oxígeno medicinal debe cumplir con los estándares de seguridad y calidad sanitarios.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 231,
+    "q": "Las botellas de Acetileno llenas, antes de su utilización, se deben mantener en posición vertical al menos:",
+    "o": [
+      "Durante 4 horas.",
+      "Durante 3 horas.",
+      "Durante 12 horas.",
+      "Durante 5 horas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 232,
+    "q": "Para identificar los gases industriales se utiliza un código de colores. ¿Qué respuesta es incorrecta?:",
+    "o": [
+      "En las mezclas tóxicas la ojiva será de color amarillo y el cuerpo de color negro.",
+      "En las mezclas oxidantes la ojiva será de color azul claro y el cuerpo de color negro.",
+      "En las mezclas inertes estará coloreado de color verde intenso la ojiva y de color negro el cuerpo.",
+      "En las mezclas inflamables serán de color rojo el cuerpo y de color negro la ojiva."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 233,
+    "q": "La/s parte/s de una botella o botellón que identifican el gas contenido son:",
+    "o": [
+      "Cuerpo de la botella.",
+      "Sólo el cilindro de gases.",
+      "Ojiva.",
+      "Ojiva, franja y cuerpo de la botella."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 234,
+    "q": "Las mercancías peligrosas utilizan diferentes tipos de pictogramas para identificarlos y así llamar la atención del usuario/manipulador, si hablamos de gases nos podemos encontrar con:",
+    "o": [
+      "En los gases inflamables no tóxicos una etiqueta de color marrón.",
+      "En los gases tóxicos (la etiqueta contiene una calavera negra sobre fondo blanco).",
+      "En los gases inflamables al contacto con el calor la etiqueta es de color amarillo.",
+      "En los gases tóxicos la etiqueta es roja y los no tóxicos amarilla."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 235,
+    "q": "¿De qué color es el cuerpo de las botellas de gas que contienen una mezcla de calibración?:",
+    "o": [
+      "Rojo.",
+      "Blanco.",
+      "Negro.",
+      "Gris plateado."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 236,
+    "q": "¿De qué color es la ojiva de una botella de gas medicinal con protóxido de nitrógeno?",
+    "o": [
+      "Blanca.",
+      "Blanca con franjas negras.",
+      "Azul oscuro.",
+      "Marrón."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 237,
+    "q": "Los manómetros que hay en los manorreductores de las botellas. ¿Qué nos indican?:",
+    "o": [
+      "La presión atmosférica y la presión de salida.",
+      "Baja presión de la botella y la alta presión de utilización.",
+      "Baja presión de la botella y la baja presión de utilización.",
+      "Presión de la botella y presión de salida."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 238,
+    "q": "Se define un bloque de botellas o botellones como:",
+    "o": [
+      "Conjunto de botellas o botellones sin tubería colectora ni armadura metálica.",
+      "Conjunto de botellas o botellones con capacidad total superior a los 100 litros.",
+      "Conjunto de botellas o botellones con el mismo o parecido etiquetado.",
+      "Conjunto de botellas o botellones unidos por una tubería colectora y sólidamente fijados por una armadura metálica."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 239,
+    "q": "Para la identificación de los gases contenidos en botellas se establece un código de colores. En función de ese código de colores y para el caso concreto del oxígeno medicinal. ¿El color de la botella será?:",
+    "o": [
+      "Blanco.",
+      "Plateado.",
+      "Negro.",
+      "Gris."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 240,
+    "q": "En cuanto al transporte de botellas de gases, en el momento de carga o descarga en vehículos de transporte:",
+    "o": [
+      "No requiere de ningún cuidado especial.",
+      "Las colocaremos preferiblemente tumbadas.",
+      "Se cargarán en los vehículos de transporte manejándolas con cuidado, sin someterlas a golpes y evitando arrojarlas desde la plataforma de los vehículos al suelo.",
+      "Se seguirán las normas específicas por el conductor del vehículo, sin atender a ninguna otra."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 241,
+    "q": "En referencia al local destinado para el almacenamiento de las botellas de gases. ¿Cuál de las siguientes consideraciones deberá reunir el citado recinto?",
+    "o": [
+      "Ser de difícil acceso.",
+      "Si el local es cerrado dispondrá de una única puerta de acceso.",
+      "Disponer de un techo que permita la luz solar directa a las botellas de gases.",
+      "Ser amplio, seco y bien ventilado."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 242,
+    "q": "En cuanto al uso de botellas de gases:",
+    "o": [
+      "Se utilizarán indistintamente en las posiciones horizontal y vertical.",
+      "Se utilizarán preferiblemente en posición horizontal.",
+      "Se utilizarán siempre en posición vertical, pudiendo inclinarlas ligeramente cuando las hacemos rodar sobre su base para el transporte",
+      "Como norma general deben permanecer siempre en horizontal."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 243,
+    "q": "Si la ojiva es de color marrón rojizo ¿Qué gas contiene?",
+    "o": [
+      "Oxígeno.",
+      "Acetileno.",
+      "Aire.",
+      "Cloro."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 244,
+    "q": "Los grifos y los manorreductores de las botellas de oxígeno deben estar:",
+    "o": [
+      "Siempre engrasadas, si no es así les pondremos grasa.",
+      "Siempre cubiertos de aceite, si no es así se cubrirán.",
+      "Limpios de grasa, aceites o combustibles de cualquier tipo.",
+      "Empapados en gasolina."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 245,
+    "q": "La sonda de una botella de dióxido de carbono (CO2) tiene la función de:",
+    "o": [
+      "Medir el volumen de gas en la botella.",
+      "Medir la presión del gas en la botella.",
+      "Suministrar directamente de la botella el CO2 en fase líquida.",
+      "Suministrar a través de la sonda el CO2 en estado gaseoso."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 246,
+    "q": "Las botellas que no están perfectamente identificadas en todo momento ...",
+    "o": [
+      "Se pueden usar si no pierden gas.",
+      "Se pueden usar sin problemas ya que las ha suministrado el proveedor habitual.",
+      "Se deben inutilizar y devolver al proveedor.",
+      "Ninguna de las respuestas es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 247,
+    "q": "Los equipos de aire acondicionado según el fluido que entra al recinto a climatizar se clasifican en:",
+    "o": [
+      "Todo aire, todo agua, todo refrigerante, aire-agua y aire-refrigerante.",
+      "Sólo existen los equipos que funcionan con refrigerante.",
+      "Sólo aire o agua.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 248,
+    "q": "¿Qué es una bomba de calor?",
+    "o": [
+      "Es un equipo que toma la energía de fuentes no renovables y la convierte en frío.",
+      "Es un equipo que toma la energía del entorno natural (el aire, el agua o la tierra) y la transporta al interior de los edificios para aclimatar y/o calentar sus espacios.",
+      "Es un equipo que no respeta el medio ambiente.",
+      "Este tipo de equipo está en desuso."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 249,
+    "q": "¿Qué tipo de filtro de aire presenta la ventaja de su autolimpieza y menor mantenimiento?",
+    "o": [
+      "El filtro seco.",
+      "El filtro húmedo.",
+      "El filtro en baño de aceite.",
+      "El filtro seco de partículas semipresurizadas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 250,
+    "q": "El aire que circula a través del evaporador de una instalación frigorífica:",
+    "o": [
+      "Después de abandonar el evaporador debe tener una temperatura más baja y una humedad más alta.",
+      "Después de abandonar el evaporador debe tener una temperatura más baja y una humedad más baja.",
+      "Después de abandonar el evaporador debe tener una temperatura más baja y la humedad permanece constante.",
+      "Después de abandonar el evaporador tanto la presión del líquido refrigerante como la humedad del aire permanecen invariables."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 251,
+    "q": "¿Cuál es la magnitud termodinámica simbolizada generalmente con la letra H mayúscula y es calcula en julios en el sistema internacional de unidades?",
+    "o": [
+      "Entropía.",
+      "Entalpía.",
+      "Caloría.",
+      "Kilocaloría."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 252,
+    "q": "¿En qué unidades se expresa la entalpía en el sistema internacional de unidades?",
+    "o": [
+      "Kilocalorías por kilogramo (Kcal/Kg).",
+      "Julios (J).",
+      "Kilocaloría (Kcal).",
+      "Kilojulios por kilogramo (KJ/Kg)."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 253,
+    "q": "La cantidad de energía calorífica requerida para efectuar un cambio de estado (fusión, evaporación, solidificación) de una sustancia, sin cambio en la temperatura o presión, se conoce con el nombre de:",
+    "o": [
+      "Calor sensible.",
+      "Calor latente.",
+      "Calor específico.",
+      "Calor total."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 254,
+    "q": "El calor que causa un cambio de temperatura en una sustancia, sin que cambie de estado, se conoce con el nombre de:",
+    "o": [
+      "Calor sensible.",
+      "Calor latente.",
+      "Calor específico.",
+      "Calor total."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 255,
+    "q": "¿Qué uso se le puede dar al nitrógeno industrial?",
+    "o": [
+      "En la industria alimentaria en aplicaciones de criogenia para realizar una refrigeración o congelación criogénica de productos.",
+      "En la construcción mecánica/metálica en el tratamiento térmico de diferentes metales, corte por láser (puro o en mezcla con otros gases).",
+      "Se utiliza de forma gaseosa mezclado con hidrógeno (mezcla N2 H2) como gas de detección de fugas.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 256,
+    "q": "¿Qué ventajas tiene el nitrógeno en el uso industrial respecto a otros gases?",
+    "o": [
+      "Es un gas inerte hasta una temperatura de 300ºC, el nitrógeno no reacciona químicamente con ningún cuerpo, salvo el litio.",
+      "Es un gas muy poco soluble en líquidos a diferencia de otros muchos gases.",
+      "El nitrógeno en fase líquida se puede comprimir a alta presión usando equipos que requieren poca energía.",
+      "Todas son ventajas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 257,
+    "q": "Se define un gas oxidante como:",
+    "o": [
+      "Es aquel que produce una corrosión de más de 6mm/año a temperatura de 55ºC.",
+      "Es aquel cuya temperatura de ebullición a la presión atmosférica es inferior a -40ºC.",
+      "Es aquel capaz de soportar la combustión con un oxipotencial superior al aire.",
+      "Ninguna de las respuestas es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 258,
+    "q": "Indique la respuesta correcta ¿La unidad de presión en el Sistema Internacional es?",
+    "o": [
+      "Pascal.",
+      "Bar.",
+      "Atmósfera.",
+      "Torr."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 259,
+    "q": "Las escalas en los planos permiten ...",
+    "o": [
+      "Representar gráficamente un objeto real en un papel, más grande o más pequeño que dicho objeto.",
+      "Permiten saber qué escalera es mejor para trabajar.",
+      "Permiten ver mejor los mapas.",
+      "Sólo sirven para dibujo artístico."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 260,
+    "q": "Las escalas permiten representar:",
+    "o": [
+      "Un objeto imaginario en un papel más grande o más pequeño que dicho objeto.",
+      "Un objeto real en un papel más fino o más grueso que dicho objeto.",
+      "En papeles apropiados los diseños que mejor se pueden adaptar a dicha dimensión.",
+      "Un objeto real en un papel, más grande o más pequeño que dicho objeto."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 261,
+    "q": "Son escalas de reducción:",
+    "o": [
+      "Todas aquellas en las que el número a la izquierda de los dos puntos sea menor que el número a la derecha.",
+      "Todas aquellas en las que el número a la derecha de los dos puntos sea menor que el número a la izquierda.",
+      "Todas aquellas en las que el número a la izquierda de los dos puntos sea mayor que el número a la derecha.",
+      "Todas aquellas en las que el número a la izquierda de los dos puntos sea igual que el número a la derecha."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 262,
+    "q": "La única escala que permite que el dibujo sea del mismo tamaño que el objeto real:",
+    "o": [
+      "Es la escala 1:10, es decir, la misma escala por 10.",
+      "La escalera de tijera, en que ambos lados son igual de altos.",
+      "Es la escala 1:1, es decir, la escala natural.",
+      "No importa nada de eso."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 263,
+    "q": "Atendiendo a la simbología de los componentes a representar gráficamente:",
+    "o": [
+      "Permite entender mejor a descifrar los jeroglíficos egipcios.",
+      "El reglamento remite a la norma UNE-EN 1861 que establece la simbología para esquemas frigoríficos y bombas de calor.",
+      "Entender mejor a los guardias cuando nos hacen señales de tráfico.",
+      "El reglamento remite a la norma DIN-EN 2023 que establece la simbología para esquemas frigoríficos y bombas de calor."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 264,
+    "q": "Una de las ventajas del sistema de refrigeración forzada es:",
+    "o": [
+      "Retrasar el punto de ebullición.",
+      "Adelantar el punto de ebullición.",
+      "Aumentar el punto de rocío.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 265,
+    "q": "En refrigeración, es importante:",
+    "o": [
+      "La distinción entre presión absoluta y relativa, ya que entre ellas existe una diferencia de 1 atm, o lo que es prácticamente lo mismo 10 bar o 10 g/cm.",
+      "La distinción entre presión absoluta e imperativa, ya que entre ellas existe una diferencia mínima, o lo que es prácticamente lo mismo un bar o una cafetería.",
+      "La distinción entre presión absoluta y relativa, ya que entre ellas existe una diferencia de 1 atm, o lo que es prácticamente lo mismo 1 bar o 1 Kg/cm2.",
+      "Distinguir entre un líquido refrigerante y un anticongelante."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 266,
+    "q": "Un termostato de seguridad realiza la siguiente función:",
+    "o": [
+      "Realizan control de temperatura.",
+      "En el caso de falta de fluido cortan el circuito eléctrico.",
+      "Cortan un circuito en caso de altas temperaturas y no necesitan intervención humana para regresar a su estado inicial.",
+      "Cortan un circuito en caso de altas temperaturas y necesitan intervención humana para regresar a su estado inicial."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 267,
+    "q": "¿Qué es un refrigerante?",
+    "o": [
+      "Es un producto líquido, químico o gaseoso, fácilmente licuable, que es utilizado como medio transmisor de calor en una máquina térmica.",
+      "Es un producto químico, gasóleo, fácilmente licuable, que es utilizado como medio transmisor de calor en una máquina térmica.",
+      "Es un producto químico utilizado para controlar el calor producido por una máquina frigorífica.",
+      "Es un producto sólido, liquido o gaseoso, fácilmente licuable, que es utilizado como medio transmisor de calor en una máquina de frío."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 268,
+    "q": "En labores de refrigeración, se miden los valores de presión por mediación de:",
+    "o": [
+      "Presostatos.",
+      "Termómetros.",
+      "Con el reloj de pulsera.",
+      "Manómetros."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 269,
+    "q": "La temperatura de fusión:",
+    "o": [
+      "Es aquella experimentada en el enamoramiento.",
+      "Es la temperatura a la cual una sustancia líquida se convierte en sólida.",
+      "Es la temperatura a la cual una sustancia sólida se convierte en líquida.",
+      "Es la temperatura a la cual una sustancia sólida se convierte en gaseosa."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 270,
+    "q": "En un circuito frigorífico de expansión directa básico. ¿Cuál es la respuesta correcta?:",
+    "o": [
+      "Un circuito simple de refrigeración consta de unos componentes básicos como son el evaporador, el compresor y el sistema de expansión.",
+      "Un circuito simple de refrigeración consta de unos componentes básicos como son el evaporador, el compresor y el sistema de compactación.",
+      "Un circuito simple de refrigeración consta de unos componentes básicos como son el compresor y el sistema de expansión.",
+      "Un circuito simple de refrigeración consta de unos componentes básicos como son el evaporador, el compresor, el condensador y el sistema de expansión."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 271,
+    "q": "Tenemos una avería en la válvula de aspiración de un compresor rotativo. ¿Qué ocurre?:",
+    "o": [
+      "El compresor se calienta.",
+      "El compresor se para.",
+      "Los compresores rotativos no tienen válvula de aspiración.",
+      "Baja el rendimiento del compresor."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 272,
+    "q": "Son cambiadores de calor aquellos que:",
+    "o": [
+      "Tienen como misión calentar el líquido a la salida del condensador con los vapores tibios que entran al evaporador, y de esta forma poder mejorar su calidad a la entrada de la expansión.",
+      "Necesitan un sistema de aireación adicional que proporcione aire hacia los refrigeradores que están expuestos a mucho calor.",
+      "A alguien que vigile constantemente al lado de ellos para abanicarlos en caso de sofoco.",
+      "Tienen como misión subenfriar el líquido a la salida del condensador con los vapores frescos que abandonan el evaporador, y de esta forma poder mejorar su calidad a la entrada de la expansión."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 273,
+    "q": "¿Qué NO sucede si sobrecargo un grupo electrógeno?:",
+    "o": [
+      "Recalentamiento del sistema de refrigeración.",
+      "Recalentamiento de las bobinas del alternador.",
+      "Aumento de la viscosidad y de la presión del aceite.",
+      "Reducción de la vida útil del grupo electrógeno."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 274,
+    "q": "La potencia mecánica disponible sobre el eje de un motor eléctrico, expresada en kilovatios es:",
+    "o": [
+      "Par motor.",
+      "Potencia de arranque.",
+      "Potencia equivalente.",
+      "Potencia nominal."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 275,
+    "q": "¿Cómo se denomina la tensión que aparece en una máquina eléctrica entre partes accesibles simultáneamente, al ocurrir un fallo de aislamiento?:",
+    "o": [
+      "De contacto.",
+      "De defecto.",
+      "Nominal.",
+      "Respecto a tierra."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 276,
+    "q": "Respecto a la pinza amperimétrica. ¿Cuál de las siguientes afirmaciones es correcta?:",
+    "o": [
+      "No se diferencia en nada la forma de su utilización con la del amperímetro.",
+      "Se utiliza para separar conductores.",
+      "Permite medir la corriente de un conductor sin necesidad de seccionarlo.",
+      "No permite medir la corriente sin seccionar el conductor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 277,
+    "q": "Los amperímetros para medir la intensidad de la corriente y los voltímetros para medir la tensión, se conexionarán con la corriente eléctrica:",
+    "o": [
+      "En serie ambos.",
+      "En derivación ambos.",
+      "Los voltímetros en derivación y los amperímetros en serie.",
+      "Los amperímetros en derivación y los voltímetros en serie."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 278,
+    "q": "El alternador de un grupo electrógeno:",
+    "o": [
+      "Mide la corriente alterna producida.",
+      "Secuencia y alterna la energía eléctrica de la compañía y la autogenerada.",
+      "Transforma energía mecánica en energía eléctrica.",
+      "Optimiza la energía eléctrica consumida."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 279,
+    "q": "Cuando en un grupo electrógeno se cambia el aceite, filtro de aceite, filtro de aire y filtro de combustible. Estamos actuando sobre:",
+    "o": [
+      "La dinamo.",
+      "El motor.",
+      "Depósito de filtros.",
+      "La trocola."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 280,
+    "q": "Si al realizar el cambio de aceite del Grupo Electrógeno se produjera un derrame en el suelo de la sala. ¿Qué se debería hacer? :",
+    "o": [
+      "Echar agua y cepillar.",
+      "Echar agua con detergente para que se disuelva el aceite y cepillar.",
+      "Echar material absorbente, cuando se haya empapado todo el aceite, recogerlo y depositarlo en un contenedor específico de residuos peligrosos debidamente etiquetado.",
+      "Echar serrín o cualquier otro material absorbente, cuando se haya empapado todo el aceite, recogerlo y verterlo en el contenedor de residuos urbanos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 281,
+    "q": "En la central de vacío de un hospital, ¿en qué momentos arrancaran y pararan las bombas?",
+    "o": [
+      "Arrancaran cuando el nivel de vacío del sistema caiga aproximadamente por debajo de 483mmHg y pararan cuando alcance aproximadamente 635mmHg.",
+      "Arrancaran cuando el nivel de vacío del sistema caiga aproximadamente por debajo de 40 bares y pararan cuando alcance aproximadamente 80 bares.",
+      "Arrancaran cuando en un quirófano conecten el vacuómetro y pararan al desconectarlo.",
+      "Las bombas de vacío en hospitales nunca deben parar."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 282,
+    "q": "Indicar el orden correcto en que se debe instalar un tanque criogénico y los elementos principales que se conectan al mismo:",
+    "o": [
+      "Tanque criogénico, válvula de seccionamiento, evaporador, filtro y válvula de seccionamiento.",
+      "Tanque criogénico, válvula de seccionamiento, evaporador, válvula de seccionamiento y filtro.",
+      "Tanque criogénico, válvula de seccionamiento, filtro, evaporador y válvula de seccionamiento.",
+      "Tanque criogénico, filtro, válvula de seccionamiento, evaporador y válvula de seccionamiento."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 283,
+    "q": "¿Qué dispositivo controla el arranque y parada neumáticos en un compresor neumático?:",
+    "o": [
+      "La válvula de seguridad.",
+      "El botón arranque-parada.",
+      "La electroválvula de descarga temporizada.",
+      "El presostato."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 284,
+    "q": "En una instalación neumática la unidad de mantenimiento está compuesta por:",
+    "o": [
+      "Válvula de cierre, purga de condensados y aceitador.",
+      "El filtro, el regulador de presión y el engrasador.",
+      "Membrana filtrante, muelle y regulador.",
+      "Filtro y regulador."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 285,
+    "q": "Indique la respuesta INCORRECTA:",
+    "o": [
+      "El 'mantenimiento totalmente concertado' es un sistema de gestión del mantenimiento en los servicios sanitarios.",
+      "La instalación de climatización está incluida dentro de las 'instalaciones vitales' de un hospital.",
+      "La memoria descriptiva de las diversas instalaciones que forman el conjunto, detallándose las condiciones de proyecto para las que fueron diseñadas, deben de estar incluidas en el libro de características técnicas.",
+      "Las modificaciones que se hayan introducido en las instalaciones y que de alguna puedan afectar a sus condiciones de servicio deben estar incluidas en los libros de mantenimiento."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 286,
+    "q": "En un compresor neumático de pistón de simple efecto la cantidad de aire desplazado es igual a:",
+    "o": [
+      "La carrera por la sección del pistón.",
+      "Número 'PI' por la sección del pistón por la carrera.",
+      "La carrera por el doble de la sección del pistón.",
+      "La carrera por la mitad de la sección del pistón."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 287,
+    "q": "En las calderas de calefacción de agua caliente para controlar la temperatura y presión del agua. ¿Qué elemento NO existe de los siguientes?:",
+    "o": [
+      "Manómetro.",
+      "Termostato.",
+      "Bomba de calor.",
+      "Válvula de seguridad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 288,
+    "q": "¿Cuál de las siguientes NO es una forma de transferencia de calor?:",
+    "o": [
+      "Conducción.",
+      "Convección.",
+      "Regulación.",
+      "Radiación."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 289,
+    "q": "Según el Reglamento de Instalaciones Térmicas en Edificios (RITE, RD 1027/2007), en un edificio público la sustitución de una caldera de 24 kW de distintas características técnicas que la anterior es:",
+    "o": [
+      "Una operación de mantenimiento que no requiere de proyecto técnico o memoria.",
+      "Una reforma que requiere de memoria técnica.",
+      "No está reglado en el RITE.",
+      "No está dentro del ámbito de aplicación del RITE al ser un edificio público."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 290,
+    "q": "¿Cuál de las siguientes operaciones de mantenimiento del sistema de ACS se realiza con periodicidad mensual?:",
+    "o": [
+      "Comprobación de la estanqueidad de los circuitos de tuberías.",
+      "Revisión del estado del aislamiento térmico.",
+      "Revisión de baterías de intercambio térmico.",
+      "Comprobación de niveles de agua en circuitos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 291,
+    "q": "Las salas de calderas o salas de máquinas, son locales técnicos destinados a albergar equipos de producción de calor, en los cuales la suma de la potencia de sus generadores supera los:",
+    "o": [
+      "70 kW.",
+      "40 kW.",
+      "50 kW.",
+      "60 kW."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 292,
+    "q": "¿Cómo está considerada una sala de máquinas en un edificio de pública concurrencia?:",
+    "o": [
+      "De bajo riesgo.",
+      "De riesgo moderado.",
+      "De alto riesgo.",
+      "Sin riesgo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 293,
+    "q": "El hecho de que el aceite flote sobre el agua se debe a que:",
+    "o": [
+      "El aceite es de origen mineral.",
+      "El agua es más fluida que el aceite.",
+      "El aceite es menos denso que el agua.",
+      "El agua es menos denso que el aceite."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 294,
+    "q": "La función de un lubricante es:",
+    "o": [
+      "Formar una película entre los componentes en movimiento, para evitar el contacto metálico.",
+      "Conseguir que la combustión del motor sea más limpia.",
+      "Evitar la formación de carbonilla en la cámara de combustión.",
+      "Reducir la temperatura de congelación en el radiador."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 295,
+    "q": "Las calandras son máquinas en la cuales se procede:",
+    "o": [
+      "Al rizado de los tejidos.",
+      "A dar apresto a las prendas de forma.",
+      "A secar tejidos delicados.",
+      "Al planchado del tejido plano."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 296,
+    "q": "¿Qué temperatura se mide con el termopar en las marmitas?",
+    "o": [
+      "La temperatura para el corte de energía por exceso de consumo de agua.",
+      "La temperatura de irradiación.",
+      "La temperatura ambiente mínima y máxima.",
+      "La temperatura de cocción de los alimentos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 297,
+    "q": "¿Se debe contemplar en el mantenimiento preventivo el funcionamiento y la limpieza de los ventiladores en los hornos de cocina?",
+    "o": [
+      "No necesitan mantenimiento.",
+      "Sí, es necesario.",
+      "En los hornos nunca se instalan ventiladores.",
+      "No, ya que no son imprescindibles para su funcionamiento."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 298,
+    "q": "Una marmita es:",
+    "o": [
+      "Un recipiente para freír los alimentos.",
+      "Un recipiente donde se mantiene la comida preparada caliente.",
+      "Un recipiente donde se calientan las comidas.",
+      "Un recipiente para cocer los alimentos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 299,
+    "q": "En un compresor de aire comprimido de una instalación de lavandería. ¿Qué dispositivo controla la parada y el arranque del motor? :",
+    "o": [
+      "Termostato.",
+      "Presostato.",
+      "Termopar.",
+      "Vacuostato."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 300,
+    "q": "¿Están las lavadoras hospitalarias preparadas para efectuar un lavado de desinfección?:",
+    "o": [
+      "Sí.",
+      "No.",
+      "Sólo en tren de lavado.",
+      "Sólo en lavacentrífugas."
+    ],
+    "a": 0
+  }
+]

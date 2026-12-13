@@ -1,0 +1,3302 @@
+[
+  {
+    "numero": 1,
+    "q": "Se define la \"presión de prueba PT\" como:",
+    "o": [
+      "La presión máxima para la que está diseñado el equipo, especificada por la o el fabricante.",
+      "La presión más alta, en las condiciones de funcionamiento, que puede alcanzar un equipo a presión o instalación.",
+      "La presión máxima a la que está tarado el elemento de seguridad que protege al equipo a presión.",
+      "La presión a la que se somete el equipo a presión para comprobar su resistencia. Corresponde a la mayor presión efectiva que se ejerce en el punto más alto del aparato durante la prueba de presión."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 2,
+    "q": "Se define la \"temperatura máxima/mínima de servicio Tms\" como:",
+    "o": [
+      "La temperatura máxima/mínima para la que está diseñado el equipo, especificada por el fabricante.",
+      "La temperatura más alta o más baja que se estima puede producirse en el interior del equipo en condiciones extremas de funcionamiento.",
+      "La temperatura máxima/mínima, a la que puede funcionar el equipo.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 3,
+    "q": "Se define la \"presión máxima admisible Ps\" como:",
+    "o": [
+      "La presión máxima para la que está diseñado el equipo, especificada por la o el fabricante.",
+      "La presión máxima a la que puede realizarse la prueba hidráulica.",
+      "La presión máxima a la que está tarado el elemento de seguridad que protege el equipo a presión.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 4,
+    "q": "Se define la \"presión máxima de servicio Pms\" como:",
+    "o": [
+      "La presión más alta, en las condiciones de funcionamiento, que puede alcanzar un equipo a presión o instalación.",
+      "La presión máxima a la que puede realizarse la prueba hidráulica.",
+      "La presión máxima a la que está tarado el elemento de seguridad que protege el equipo a presión.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 5,
+    "q": "Se define la temperatura máxima admisible TS, como:",
+    "o": [
+      "La temperatura más alta que se estima puede producirse en el interior del equipo en condiciones extremas de funcionamiento.",
+      "La temperatura máxima, a la que puede funcionar el equipo.",
+      "La temperatura máxima para la que esté diseñado el equipo, especificada por la o el fabricante.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 6,
+    "q": "¿Cuál es la correspondencia en grados Kelvin de 0º C?",
+    "o": [
+      "212.",
+      "80.",
+      "32.",
+      "273."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 7,
+    "q": "La unidad para medir el pH es:",
+    "o": [
+      "El Pascal.",
+      "El Ohmio.",
+      "El Bar.",
+      "No tiene unidad."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 8,
+    "q": "¿Qué indica la dureza del agua?",
+    "o": [
+      "La acidez.",
+      "La alcalinidad total.",
+      "La concentración de sales cálcicas y magnésicas que contiene.",
+      "Ninguno de los anteriores es correcto."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 9,
+    "q": "¿Qué pH debe tener el agua a la entrada de la caldera?",
+    "o": [
+      "Inferior a 8,5.",
+      "Superior a 9,5.",
+      "Entre 8,5 y 9,5.",
+      "Ninguno de los anteriores es correcto."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 10,
+    "q": "El pH:",
+    "o": [
+      "El pH del agua indica el nivel de acidez o alcalinidad del agua.",
+      "El pH del agua de consumo humano debe estar entre los valores 2.5 y 4.",
+      "El valor 0 en su escala es el menos ácido.",
+      "El valor 14 en su escala es el más ácido."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 11,
+    "q": "El agua al calentarse, comenzará a hervir (convertirse en vapor) a la temperatura de:",
+    "o": [
+      "Depende de la presión a la que se encuentre.",
+      "A 100º C.",
+      "A 100º F.",
+      "Depende de la cantidad de calor que se aporte a la misma."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 12,
+    "q": "La transmisión de calor por convección se produce:",
+    "o": [
+      "A través del contacto directo entre dos cuerpos, sólidos, líquidos o gaseosos, que están a diferente temperatura y en virtud del movimiento de sus partículas del cuerpo caliente al más frio.",
+      "Básicamente en líquidos y gases, como consecuencia del movimiento real de las partículas calentadas en su seno.",
+      "De manera óptima en el vacío.",
+      "Gracias al contacto directo de las partículas sin flujo neto de materia y que tiende a igualar la temperatura dentro de un cuerpo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 13,
+    "q": "La transmisión de calor por conducción se produce:",
+    "o": [
+      "A través del contacto directo entre dos cuerpos, sólidos, líquidos o gaseosos, que están a diferente temperatura y en virtud del movimiento de sus partículas del cuerpo caliente al más frío.",
+      "Básicamente en líquidos y gases, como consecuencia del movimiento real de las partículas calentadas en su seno.",
+      "De manera óptima en el vacío.",
+      "Gracias al movimiento de partículas característico por ejemplo en la ebullición."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 14,
+    "q": "La transmisión de calor por radiación se produce:",
+    "o": [
+      "A través del contacto directo entre dos cuerpos, sólidos, líquidos o gaseosos, que están a diferente temperatura y en virtud del movimiento de sus partículas del cuerpo caliente al más frío.",
+      "Básicamente en líquidos y gases, como consecuencia del movimiento real de las partículas calentadas en su seno.",
+      "De manera óptima en el vacío.",
+      "Cuando se emiten o absorben microondas, radiación infrarroja, luz visible u otra forma de radiación electromagnética."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 15,
+    "q": "Un Pascal es equivalente a:",
+    "o": [
+      "Un Newton por metro cuadrado.",
+      "Un Newton por centímetro cuadrado.",
+      "Un Kilogramo por centímetro cuadrado.",
+      "10.000 milibares."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 16,
+    "q": "Las tuberías y accesorios para vapor estarán de acuerdo con los reglamentos técnicos en vigor y las normas:",
+    "o": [
+      "ISO.",
+      "ITV.",
+      "UNE.",
+      "RITE."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 17,
+    "q": "Se considera sala de máquinas al local técnico donde se alojan los equipos de producción de frío o calor y otros equipos auxiliares y accesorios de la instalación térmica, con potencia:",
+    "o": [
+      "Superior a 70 KW.",
+      "Superior a 100 KW.",
+      "Inferior a 100 KW.",
+      "Superior a 50 KW."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 18,
+    "q": "En el interior de la sala de máquinas figurarán, visibles y debidamente protegidas, las indicaciones siguientes:",
+    "o": [
+      "Indicación de los puestos de extinción y extintores cercanos.",
+      "Plano con esquema de principio de la instalación.",
+      "Instrucciones para efectuar la parada de la instalación en caso necesario, con señal de alarma de urgencia y dispositivo de corte rápido.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 19,
+    "q": "En toda instalación de generadores de vapor, es altamente recomendable el aprovechamiento del vapor, que ha cambiado de estado a fase líquido. Para este aprovechamiento la instalación debe disponer de:",
+    "o": [
+      "Un recipiente en la parte baja de la caldera.",
+      "Un colector de alta temperatura.",
+      "Un depósito de condensados.",
+      "Un intercambiador de calor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 20,
+    "q": "Una sala de calderas que se comunica con un patio exterior debe disponer de una abertura de ventilación en su parte inferior distante del suelo como máximo a:",
+    "o": [
+      "20 cm.",
+      "25 cm.",
+      "30 cm.",
+      "35 cm."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 21,
+    "q": "¿Qué elemento se encarga de atomizar el combustible e inyectarlo en la caldera, para su combustión con el oxígeno del aire?",
+    "o": [
+      "La bomba de aire.",
+      "La bomba de gasóleo.",
+      "El quemador.",
+      "El ventilador de aire."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 22,
+    "q": "Las válvulas de retención:",
+    "o": [
+      "Se abren en el sentido opuesto al flujo.",
+      "No pueden ser de disco partido.",
+      "Son unidireccionales.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 23,
+    "q": "Según el Real Decreto 809/2021, de 21 de septiembre, las calderas deberán situarse en una sala o recinto que ha de cumplir los siguientes requisitos:",
+    "o": [
+      "Deberán estar permanentemente ventiladas y se deberá disponer del manual de funcionamiento de las calderas.",
+      "Pueden estar sin ventilación.",
+      "El manual de funcionamiento de las calderas estará en la sala de control anexa a la sala de calderas.",
+      "Pueden existir en su interior gases o vapores inflamables."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 24,
+    "q": "El agua de alimentación de una caldera de vapor o de agua sobrecalentada, deberá ser objeto de un tratamiento adecuado:",
+    "o": [
+      "Siempre.",
+      "Cuando esta no provenga de redes de distribución pública.",
+      "Sólo si es una caldera de primera categoría.",
+      "Sólo si es una caldera de segunda categoría."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 25,
+    "q": "¿Cuál es el objetivo de la purga de condensados en una instalación de vapor?",
+    "o": [
+      "Reducir la temperatura del vapor.",
+      "Cerrar las válvulas de paso del vapor.",
+      "Eliminar el agua condensada que se acumula en las tuberías.",
+      "Proteger la caldera de posibles daños."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 26,
+    "q": "Las puertas de las salas de calderas de clase segunda:",
+    "o": [
+      "Deberán abrirse en el sentido de la entrada de la sala y estarán provistas de dispositivo de fácil apertura desde el exterior.",
+      "Deberán abrirse en el sentido de la entrada de la sala y estarán provistas de dispositivo de fácil apertura desde el interior.",
+      "Deberán abrirse en el sentido de la salida de la sala y estarán provistas de dispositivo de fácil apertura desde el interior.",
+      "Deberán abrirse en el sentido de la salida de la sala y estarán provistas de dispositivo de fácil apertura desde el exterior."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 27,
+    "q": "¿Cuál es la función principal de las válvulas de seguridad en las instalaciones de vapor?",
+    "o": [
+      "Controlar la temperatura del vapor.",
+      "Medir la presión del vapor.",
+      "Regular el flujo de vapor.",
+      "Proteger la instalación de posibles sobrepresiones."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 28,
+    "q": "¿Cuál es la función de los aislantes térmicos en las tuberías de vapor?",
+    "o": [
+      "Medir la presión del vapor.",
+      "Regular el flujo de vapor.",
+      "Evitar la formación de corrosión en las tuberías.",
+      "Reducir las pérdidas de calor en la conducción del vapor."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 29,
+    "q": "¿En qué año entró en vigor el actual reglamento de equipos a presión?",
+    "o": [
+      "En el 2008.",
+      "En el año 2005.",
+      "En el año 2009.",
+      "En el año 2021."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 30,
+    "q": "El reglamento de equipos a presión se aplica a la instalación, inspecciones periódicas, reparación y modificación, de los equipos a presión sometidos a una presión máxima admisible:",
+    "o": [
+      "Menor a 0,5 bar.",
+      "Igual a 0,5 bar.",
+      "Superior a 0,5 bar.",
+      "Superior a 1 bar."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 31,
+    "q": "¿Qué quiere decir RITE?",
+    "o": [
+      "Retención interna de temperatura elevada.",
+      "Reglamento de instalaciones térmicas en los edificios.",
+      "Registro de instalaciones técnicas de edificios.",
+      "Revisión interestelar de trastos espaciales."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 32,
+    "q": "Para obtener el carné profesional de instalaciones térmicas en edificios, las personas físicas deben acreditar, ante la comunidad autónoma donde radique el interesado:",
+    "o": [
+      "Que tienen menos de 60 años.",
+      "Que son mayores de edad.",
+      "Que son jóvenes.",
+      "Que no tienen antecedentes penales."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 33,
+    "q": "La temperatura de ACS en los puntos de consumo debe estar comprendida entre:",
+    "o": [
+      "30ºC y 55ºC.",
+      "45ºC y 65ºC.",
+      "50ºC y 70ºC.",
+      "50ºC y 65ºC."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 34,
+    "q": "En instalaciones de ACS, las válvulas y llaves serán resistentes a una presión de servicio de:",
+    "o": [
+      "10 bar.",
+      "16 bar.",
+      "6 bar.",
+      "3 bar."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 35,
+    "q": "Para los tubos de cobre se considerarán agresivas las aguas con pH:",
+    "o": [
+      "Menor a 6,5 y con contenidos altos de CO2.",
+      "Mayor a 6,5.",
+      "Mayor a 10.",
+      "Igual a 7."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 36,
+    "q": "Toda caldera en la que el medio de transporte es agua a temperatura superior a 110 °C, se le denomina:",
+    "o": [
+      "De fluido térmico.",
+      "De vapor.",
+      "De agua caliente.",
+      "De agua sobrecalentada."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 37,
+    "q": "El elemento que recupera calor sensible de los gases de salida de una caldera para aumentar la temperatura del fluido de alimentación de la misma, se conoce como:",
+    "o": [
+      "Economizador precalentador.",
+      "Chimenea.",
+      "Economizador.",
+      "Precalentador."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 38,
+    "q": "Toda válvula instalada en las calderas, deberá llevar troquelada:",
+    "o": [
+      "La presión de timbre.",
+      "La temperatura nominal de fabricación.",
+      "Sistema de cierre.",
+      "La presión nominal para la que haya sido construida."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 39,
+    "q": "¿En qué tubería de una caldera deberá instalarse una válvula de interrupción, pudiéndose instalar a continuación una válvula de apertura rápida por palanca?",
+    "o": [
+      "En las de acero estirado.",
+      "En las de hierro galvanizado.",
+      "En las de impulsión.",
+      "En las de purga intermitente o de extracción de lodos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 40,
+    "q": "La válvula de drenaje y las válvulas de purga, en una caldera:",
+    "o": [
+      "No serán inferiores a los DN 20 (diámetro interior en mm).",
+      "No serán superiores a los DN 10 (diámetro interior en mm).",
+      "No serán inferiores a los DN 50 (diámetro interior en mm).",
+      "No serán inferiores a los DN 100 (diámetro interior en mm)."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 41,
+    "q": "La descarga de las válvulas de seguridad de una caldera de vapor deberá realizarse:",
+    "o": [
+      "Por la mañana.",
+      "De forma que se impida eficazmente que el vapor evacuado pueda producir daños a personas o a bienes.",
+      "Por la noche.",
+      "En presencia del operador."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 42,
+    "q": "La tubería de alimentación de agua desde la bomba a la caldera, dispondrá:",
+    "o": [
+      "De dos válvulas de retención.",
+      "De una válvula de retención",
+      "De un acelerador.",
+      "De una purga."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 43,
+    "q": "En calderas pirotubulares, ¿qué circula por el interior de los tubos?",
+    "o": [
+      "Agua caliente.",
+      "Gases de combustión.",
+      "Vapor.",
+      "Agua fría."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 44,
+    "q": "Para determinar el caudal que circulará por el circuito de retorno de la red de ACS (agua caliente sanitaria), ¿qué pérdida de temperatura se estimará en el grifo más alejado de la salida del acumulador o intercambiador?",
+    "o": [
+      "Unos 10 grados centígrados.",
+      "Variará según la hora del día y en función de los consumos mínimos.",
+      "Como máximo de 3 grados centígrados.",
+      "Dependerá de si es verano o invierno."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 45,
+    "q": "La instalación de ACS, ¿qué elemento usa para evitar que se mezcle el agua que usan las calderas con el agua caliente de la red de distribución a los puntos de uso?",
+    "o": [
+      "Válvula de retención.",
+      "Vaso de expansión.",
+      "Intercambiador de calor.",
+      "Depósito de condensados."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 46,
+    "q": "La revisión, limpieza y desinfección de los depósitos acumuladores en instalaciones de ACS, se realizará:",
+    "o": [
+      "Mensualmente.",
+      "Quincenalmente.",
+      "Trimestralmente.",
+      "Anualmente."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 47,
+    "q": "A través de las válvulas de drenaje de las tuberías en instalaciones de ACS, se realizará la eliminación de sedimentos:",
+    "o": [
+      "Diariamente.",
+      "Semanalmente.",
+      "Quincenalmente.",
+      "Mensualmente."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 48,
+    "q": "Según el anexo IV del R.D. 487/2022, la revisión, la limpieza y la desinfección de toda la instalación se efectuará:",
+    "o": [
+      "Al menos una vez al año, sin superar los 12 meses entre una desinfección y la siguiente.",
+      "Mensualmente, en orden secuencial: depósito, acumulador, red y puntos terminales.",
+      "Trimestralmente, en orden secuencial: depósito, acumulador, red y puntos terminales.",
+      "Semestralmente, en orden secuencial: depósito, acumulador, red y puntos terminales."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 49,
+    "q": "Según el anexo IV del R.D. 487/2022, se abrirán los grifos y duchas de habitaciones o instalaciones con poco uso o no utilizadas, dejando correr el agua unos minutos:",
+    "o": [
+      "Diariamente.",
+      "Semanalmente.",
+      "Quincenalmente.",
+      "Mensualmente."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 50,
+    "q": "Según el anexo IV del R.D. 487/2022, la revisión de los puntos terminales (grifos y duchas) se deberá realizar:",
+    "o": [
+      "Semanalmente (muestra rotatoria), y al menos una vez al año en todos los puntos terminales de la instalación.",
+      "Mensualmente (muestra rotatoria), y al menos una vez al año en todos los puntos terminales de la instalación.",
+      "Trimestralmente (muestra rotatoria), y al menos una vez al año en todos los puntos terminales de la instalación.",
+      "Semestralmente (muestra rotatoria), y al menos una vez al año en todos los puntos terminales de la instalación."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 51,
+    "q": "Según la tabla 3.3 operaciones de mantenimiento preventivo y su periodicidad del RITE (R.D. 178/2021), se procederá a la revisión y limpieza de los filtros de agua con una periodicidad:",
+    "o": [
+      "Una vez cada semana.",
+      "Una vez al mes, la primera al inicio de temporada.",
+      "Una vez por temporada (año).",
+      "Dos veces por temporada (año); una al inicio de la misma y otra a la mitad del periodo de uso, siempre que haya una diferencia mínima de dos meses entre ambas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 52,
+    "q": "Según la tabla 3.3 operaciones de mantenimiento preventivo y su periodicidad del RITE (R.D. 178/2021); se procederá a la comprobación y limpieza, si procede, de circuito de humos de calderas:",
+    "o": [
+      "Una vez cada semana.",
+      "Una vez al mes, la primera al inicio de temporada.",
+      "Una vez por temporada (año).",
+      "Dos veces por temporada (año); una al inicio de la misma y otra a la mitad del periodo de uso, siempre que haya una diferencia mínima de dos meses entre ambas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 53,
+    "q": "Según la tabla 3.3 operaciones de mantenimiento preventivo y su periodicidad del RITE (R.D. 178/2021); se procederá a la comprobación y limpieza, si procede, de conductos de humos y chimenea:",
+    "o": [
+      "Una vez cada semana.",
+      "Una vez al mes, la primera al inicio de temporada.",
+      "Una vez por temporada (año).",
+      "Dos veces por temporada (año); una al inicio de la misma y otra a la mitad del periodo de uso, siempre que haya una diferencia mínima de dos meses entre ambas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 54,
+    "q": "Según la tabla 3.3 operaciones de mantenimiento preventivo y su periodicidad del RITE (R.D. 178/2021), la limpieza del quemador de la caldera, se hará con una periodicidad:",
+    "o": [
+      "Semanal.",
+      "Mensual.",
+      "Trimestral.",
+      "Dos veces por temporada (año); una al inicio de la misma y otra a la mitad del periodo de uso, siempre que haya una diferencia mínima de dos meses entre ambas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 55,
+    "q": "Según el RITE (R.D. 178/2021), a fin de prevenir los fenómenos de corrosión e incrustación calcárea en las instalaciones son válidos los criterios indicados en:",
+    "o": [
+      "Las normas UNE-EN 12502, parte 3.",
+      "Las normas UNE-EN 12502, parte 3, y UNE 112076 IN.",
+      "Las normas UNE-EN 12502, parte 3, y UNE 112076 IN, así como los indicados por los fabricantes de los equipos.",
+      "Todas las respuestas anteriores son falsas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 56,
+    "q": "¿Qué medida se debe tomar para evitar futuras acumulaciones de suciedad en las instalaciones de calefacción y de agua caliente sanitaria?",
+    "o": [
+      "No utilizar las instalaciones.",
+      "Limpiarlas solo cuando se presenten problemas.",
+      "Utilizar productos químicos fuertes.",
+      "Realizar mantenimiento preventivo regular."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 57,
+    "q": "Según la guía técnica para la prevención y control de la legionelosis en instalaciones, la purga del fondo de los acumuladores, se realizará con una periodicidad:",
+    "o": [
+      "Diaria.",
+      "Semanal.",
+      "Quincenal.",
+      "Mensual."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 58,
+    "q": "El personal que participa en la realización de los tratamientos de limpieza y desinfección de las instalaciones de ACS, deberá:",
+    "o": [
+      "Haber realizado los cursos autorizados para la realización de las operaciones de mantenimiento higiénico - sanitario para la prevención y control de la legionelosis.",
+      "Haber realizado un curso para la obtención del título homologado de fontanero.",
+      "Disponer de un título universitario homologado en ingeniería hidráulica.",
+      "Ninguna de las respuestas anteriores son válidas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 59,
+    "q": "La limpieza y desinfección de los elementos que componen la instalación de ACS, incluirá:",
+    "o": [
+      "El acumulador, la red de impulsión y la red de retorno.",
+      "El acumulador y la red de impulsión, ya que no es necesario realizar la limpieza y desinfección de la red de retorno.",
+      "El acumulador, la red de impulsión, la red de retorno y los elementos terminales.",
+      "Ninguna de las respuestas anteriores son válidas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 60,
+    "q": "La limpieza y desinfección de choque en caso de detección de Legionella de los elementos desmontables, como grifos y duchas, en las instalaciones de ACS:",
+    "o": [
+      "Se limpiarán a fondo con los medios adecuados que permitan la eliminación de incrustaciones y adherencias.",
+      "Se sumergirán en una solución que contenga 20 mg/l de cloro residual libre, durante 30 minutos, aclarando posteriormente con abundante agua fría.",
+      "Los elementos difíciles de desmontar o sumergir se cubrirán con un paño limpio impregnado en la misma solución durante el mismo tiempo y posteriormente se aclarará con agua fría.",
+      "Todas las respuestas anteriores son válidas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 61,
+    "q": "¿Quién impide que se almacenen presiones peligrosas en la caldera?",
+    "o": [
+      "Válvula de paso.",
+      "Válvula de corte.",
+      "Válvula de seguridad calibrada.",
+      "Alarma de sirena."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 62,
+    "q": "¿Qué nombre recibe la presión a partir de la cual accionan las válvulas de seguridad?",
+    "o": [
+      "Presión de salida.",
+      "Presión de tarado.",
+      "Presión ambiente.",
+      "Presión absoluta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 63,
+    "q": "Entre los tipos de calderas de vapor, NO figura:",
+    "o": [
+      "Las pirotubulares.",
+      "Las acuotubulares.",
+      "De vaporización instantánea.",
+      "Las de agua caliente."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 64,
+    "q": "Uno de los elementos del control mecánico del quemador de la caldera es:",
+    "o": [
+      "El servomotor.",
+      "La electroválvula.",
+      "Microprocesador.",
+      "Los presostatos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 65,
+    "q": "¿Qué tipo de válvula se instala entre la bomba de alimentación de agua y la caldera?",
+    "o": [
+      "Válvula de bola.",
+      "Válvula de retención.",
+      "Válvula de tres vías.",
+      "No se instala válvula."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 66,
+    "q": "Cada generador de calor tendrá su propio conducto de evacuación de los productos de la combustión cuando su potencia térmica nominal sea mayor de:",
+    "o": [
+      "300 KW.",
+      "750 KW.",
+      "150 KW.",
+      "500 KW."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 67,
+    "q": "Las instalaciones térmicas de edificios, estarán dotadas para que se puedan mantener las condiciones de diseño previstas en los locales climatizados de:",
+    "o": [
+      "Sistemas de regulación y control.",
+      "Sistema de confort.",
+      "Señalización correcta.",
+      "Sistemas dependientes."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 68,
+    "q": "El monóxido de carbono, se forma generalmente en combustiones con:",
+    "o": [
+      "Exceso de oxígeno.",
+      "Exceso de carbono.",
+      "Defecto de oxígeno.",
+      "Defecto de agua."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 69,
+    "q": "El agua para calderas debe de estar desprovista de:",
+    "o": [
+      "Dureza temporal.",
+      "Residuos.",
+      "Gases.",
+      "Suciedad."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 70,
+    "q": "De las siguientes actuaciones en calderas, ¿cuál NO se requiere realizar a diario?",
+    "o": [
+      "Vigilancia de la temperatura de aportación de agua.",
+      "Análisis de gases y ajuste de la combustión, si es necesario.",
+      "Comprobar el correcto funcionamiento de los indicadores de nivel ópticos.",
+      "Vigilancia del equipo de tratamiento de agua de aporte y dosificación de aditivos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 71,
+    "q": "Los presostatos en las calderas de vapor saturado sirven para controlar:",
+    "o": [
+      "La presión del vapor.",
+      "Una variación de temperatura en el vapor.",
+      "Una falta de agua.",
+      "No tiene presostatos las calderas de vapor saturado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 72,
+    "q": "El operador de calderas, deberá disponer al alcance de su mano en la sala de caldera de:",
+    "o": [
+      "Manuales de instrucciones de la caldera, del quemador y del tratamiento de agua.",
+      "Un sistema de aviso de los servicios de mantenimiento de la fábrica.",
+      "Mantas ignífugas.",
+      "Extintores contra incendios."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 73,
+    "q": "Los economizadores sirven para:",
+    "o": [
+      "Aumentar la temperatura del aire del quemador.",
+      "Aumentar la temperatura del vapor.",
+      "Aumentar la temperatura del agua de alimentación.",
+      "Ahorrar vapor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 74,
+    "q": "Las calderas de recuperación de lejías negras, dispondrán:",
+    "o": [
+      "De un sistema de alimentación de agua segura.",
+      "De dos sistemas de alimentación de agua, accionados por distintas fuentes de energía.",
+      "De un tanque de agua de reserva para casos necesarios.",
+      "De agua suficiente para una autonomía de diez días."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 75,
+    "q": "¿Cuál de las siguientes es una causa de aumento de la presión de una caldera de vapor?",
+    "o": [
+      "Disminución del consumo de vapor.",
+      "Fugas de vapor.",
+      "Aumento del consumo de vapor.",
+      "Aumento del nivel de agua en el depósito de alimentación."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 76,
+    "q": "Los conductos y accesorios de la red de impulsión de aire dispondrán de un aislamiento térmico:",
+    "o": [
+      "Suficiente para que la pérdida de calor no sea mayor que el 4 % de la potencia que transportan y siempre que sea suficiente para evitar condensaciones.",
+      "Suficiente para que la ganancia de calor no sea mayor que el 4 % de la potencia.",
+      "En el que la ganancia de frío no sea mayor que el 4 % de la potencia que recibe.",
+      "En el que la pérdida de calor sea mayor que el 10 % de la potencia que transportan."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 77,
+    "q": "Los conductos de tomas de aire exterior:",
+    "o": [
+      "Se aislarán con el nivel necesario para evitar la formación de condensaciones.",
+      "No es necesario aislar independientemente que se formen condensaciones.",
+      "Se aislarán al nivel inferior necesario a la formación de condensaciones.",
+      "Se aislarán con el nivel necesario para la formación de condensaciones."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 78,
+    "q": "El espesor mínimo de aislamiento de ramales finales de conductos de longitud menor de 5 metros:",
+    "o": [
+      "Se podrá reducir a 26 mm.",
+      "Se podrá reducir a 35 mm si existe impedimento físico demostrable de espacio.",
+      "Se podrá reducir a 90 mm.",
+      "Se podrá reducir a 13 mm si existe impedimento físico demostrable de espacio."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 79,
+    "q": "Todas las tuberías y accesorios, así como equipos, aparatos y depósitos de las instalaciones térmicas dispondrán de un aislamiento térmico cuando contengan:",
+    "o": [
+      "Fluidos refrigerados con temperatura mayor que la temperatura del local.",
+      "Fluidos refrigerados con temperatura ambiente.",
+      "Fluidos refrigerados con temperatura menor que la temperatura del ambiente del local por el que discurran.",
+      "Fluidos refrigerados con temperatura mayor a la temperatura ambiente del local."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 80,
+    "q": "Para evitar la congelación del agua en tuberías expuestas a temperaturas del aire menores que la de cambio de estado se podrá recurrir a estas técnicas:",
+    "o": [
+      "Empleo de una mezcla de agua con anticongelante.",
+      "Calentamiento directo del fluido incluso mediante «traceado» de la tubería excepto en los subsistemas solares.",
+      "Circulación del fluido o aislamiento de la tubería calculado de acuerdo a la norma UNE-EN ISO 12241, apartado 6.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 81,
+    "q": "Para evitar la congelación del agua en tuberías expuestas a temperaturas del aire menores que la de cambio de estado se podrá recurrir a estas técnicas:",
+    "o": [
+      "Empleo de una mezcla de agua con anticongelante.",
+      "Calentamiento directo de la tubería , en los subsistemas solares.",
+      "Aislamiento de la tubería con la norma UNE-EN ISO 20002, apartado 10.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 82,
+    "q": "En el procedimiento simplificado, los espesores mínimos de aislamiento de las redes de tuberías que conduzcan, alternativamente, fluidos calientes y fríos serán:.",
+    "o": [
+      "Los obtenidos para las condiciones de trabajo más exigentes.",
+      "Los obtenidos para las condiciones de trabajo menos exigentes.",
+      "Los obtenidos para las condiciones de trabajo mínimas.",
+      "Los obtenidos para las condiciones de trabajo normales."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 83,
+    "q": "En el procedimiento simplificado, los espesores mínimos de aislamiento de las redes de tuberías de retorno de agua serán:",
+    "o": [
+      "Menor que los de las redes de tuberías de impulsión.",
+      "Los mismos que los de las redes de tuberías de impulsión.",
+      "Los mismos de las redes de tuberías.",
+      "Mayor que los de las redes de impulsión."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 84,
+    "q": "En el procedimiento simplificado, los espesores mínimos de aislamiento de los accesorios de la red, como válvulas, filtros, etc.:",
+    "o": [
+      "Serán mayor que los de las redes de tuberías de impulsión.",
+      "Serán menor que los de la tubería en que estén instalados.",
+      "Serán mayor que los de la tubería en que estén instalados.",
+      "Serán los mismos que los de la tubería en que estén instalados."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 85,
+    "q": "Procedimiento alternativo. El método de cálculo elegido para justificar el cumplimiento de esta opción tendrá en consideración alguno de los siguientes factores:",
+    "o": [
+      "El diámetro exterior de la tubería.",
+      "La temperatura del fluido, máxima o mínima.",
+      "La resistencia térmica del material de la tubería.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 86,
+    "q": "Los equipos, componentes y tuberías, que se suministren aislados de fábrica, deben cumplir con su normativa específica en materia de aislamiento o la que determine el fabricante. En particular, todas las superficies frías de los equipos frigoríficos estarán aisladas térmicamente:",
+    "o": [
+      "Con el espesor determinado por el fabricante.",
+      "Con el espesor determinado por el instalador.",
+      "Con el espesor determinado por el constructor de la obra.",
+      "Con el espesor mínimo determinado por el constructor."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 87,
+    "q": "¿Para evitar la congelación del agua en tuberías expuestas a temperaturas del aire menores que la de cambio de estado se podrá recurrir al empleo de una mezcla de agua con anticongelante?",
+    "o": [
+      "Si.",
+      "No.",
+      "Depende del anticongelante sin mezclar con agua y sólo para temperaturas superiores a 15 grados.",
+      "Depende del anticongelante sin mezclar con agua y sólo para temperaturas superiores a 10 grados."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 88,
+    "q": "¿Cuál de los siguientes materiales se trata de un aislante sintético?",
+    "o": [
+      "Perlita.",
+      "Silicato.",
+      "Espumas de poliuretano.",
+      "Algas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 89,
+    "q": "¿Cuál de los siguientes materiales se trata de un aislante sintético?",
+    "o": [
+      "Magnesia.",
+      "Espumas de polietileno.",
+      "Espumas de urea.",
+      "Lana de roca."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 90,
+    "q": "¿Cuál de las siguientes definiciones, corresponde con una máquina de fluido?",
+    "o": [
+      "Es un sistema eléctrico que intercambia energía con el medio que está contenido.",
+      "Es un sistema eléctrico que intercambia con el fluido que está en ella.",
+      "Es un sistema mecánico que crea energía.",
+      "Es un sistema mecánico que intercambia energía con el fluido que está contenido o que circula a través de ella."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 91,
+    "q": "¿Cuál de las siguientes definiciones, corresponde con una bomba hidráulica?",
+    "o": [
+      "Es una máquina que trabaja y produce energía mecánica.",
+      "Es una máquina generadora que trabaja con un flujo incompresible en la que se produce una transformación de energía mecánica en hidráulica.",
+      "Es una máquina que trabaja y produce energía hidráulica.",
+      "Es una máquina que produce energía mecánica o hidráulica."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 92,
+    "q": "¿Cuál de las siguientes respuestas, es un tipo de bomba hidráulica?",
+    "o": [
+      "Bombas turbomáquinas.",
+      "Bombas mecánicas.",
+      "Bombas líquidas.",
+      "Bombas físicas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 93,
+    "q": "¿Cuál de las siguientes respuestas, es un tipo de bomba hidráulica?",
+    "o": [
+      "Bombas mecánicas.",
+      "Bombas físicas.",
+      "Bombas volumétricas.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 94,
+    "q": "¿Cuál es el modelo de bomba hidráulica que no necesita ningún tipo de fuente primaria de energía, ya sea recibida de un motor o de un fluido auxiliar?",
+    "o": [
+      "La bomba de ariete.",
+      "La bomba de aire.",
+      "La bomba de agua.",
+      "La bomba de gas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 95,
+    "q": "No pueden trabajar contra válvula de impulsión cerrada. Necesitan una válvula de seguridad que limite la presión máxima, ¿de qué tipo de bomba hidráulica es esta característica?",
+    "o": [
+      "Bombas turbomáquinas.",
+      "Bombas centrífugas.",
+      "Bombas volumétricas.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 96,
+    "q": "El caudal de impulsión es proporcional a las revoluciones del accionamiento dentro del intervalo de velocidades facilitado por el fabricante, ¿de qué tipo de bomba hidráulica es esta característica?",
+    "o": [
+      "Bombas turbomáquinas.",
+      "Bombas hélice.",
+      "Bombas volumétricas.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 97,
+    "q": "La potencia hidráulica transmitida resulta de la variación del momento cinético que experimenta el fluido al atravesar el rodete de la máquina, ¿de qué tipo de bomba hidráulica es esta característica?",
+    "o": [
+      "Bombas turbomáquinas.",
+      "Bombas de membrana.",
+      "Bombas volumétricas.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 98,
+    "q": "¿Cuál de las siguientes definiciones, corresponde con un intercambiador de calor?",
+    "o": [
+      "Son dispositivos usados para la transferencia de calor entre dos o más fluidos.",
+      "Es una máquina que produce energía mecánica o hidráulica.",
+      "Es una máquina que trabaja y produce energía hidráulica.",
+      "Son dispositivos usados para la transferencia de calor de un fluido."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 99,
+    "q": "En las redes de agua caliente para radiadores, se utiliza:",
+    "o": [
+      "Dos sistemas: monotubular y bitubular.",
+      "Un sistema, el monotubular.",
+      "Un sistema, el primario.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 100,
+    "q": "La instalación bitubular, utiliza dos tuberías:",
+    "o": [
+      "Una de impulsión, que conduce el agua fría del generador hasta los emisores, y otra de retorno, que va recogiendo el agua, ya más caliente, de los emisores.",
+      "Una de impulsión, que conduce el agua del generador hasta los emisores, que va recogiendo el agua, ya más caliente, de los emisores.",
+      "Una de impulsión, que conduce el agua del generador hasta los emisores, y otra de retorno, que va recogiendo el agua, ya más fría, de los emisores y la devuelve al generador.",
+      "Una de impulsión y otra de retorno, que va recogiendo el agua del generador."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 101,
+    "q": "Los equipos para el transporte de fluidos cumplirán los requisitos establecidos en los reglamentos europeos de diseño ecológico vigentes que les sean de aplicación. ¿A qué equipos para el transporte de fluidos afectan dichos requisitos?",
+    "o": [
+      "Bombas hidráulicas.",
+      "Circuladores sin prensaestopas independientes y circuladores sin prensaestopas integrados en productos.",
+      "Ventiladores de motor con una potencia eléctrica de entrada comprendida entre 125 W y 500 KW.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 102,
+    "q": "Los circuitos hidráulicos de diferentes edificios conectados a una misma central térmica estarán hidráulicamente separados del circuito principal mediante:",
+    "o": [
+      "Bombas.",
+      "Intercambiadores de calor.",
+      "Ventiladores de motor.",
+      "Bombas hélice."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 103,
+    "q": "En instalaciones de potencia térmica nominal mayor que 70 KW, el equipamiento mínimo de aparatos de medición en los intercambiadores de calor será:",
+    "o": [
+      "Manómetro a la entrada de los fluidos.",
+      "Termómetros y manómetros a la entrada y salida de los fluidos, salvo cuando se trate de agentes frigorígenos.",
+      "Termómetro a la entrada de los fluidos.",
+      "Manómetro a la salida de los fluidos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 104,
+    "q": "¿Cuál de las siguientes definiciones, corresponde con las válvulas?",
+    "o": [
+      "Son dispositivos hidráulicos, cuya función es la de medir la circulación del agua.",
+      "Son dispositivos hidráulicos, cuya función es la de controlar o regular la circulación del agua.",
+      "Son dispositivos mecánicos, cuya función es la de controlar o regular la circulación de un fluido a través de un conducto.",
+      "Son dispositivos mecánicos, cuya función es la de medir la cantidad de agua a través de un conducto."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 105,
+    "q": "Las válvulas se componen de:",
+    "o": [
+      "Cuerpo de válvula, accionamiento o tapón, junta o asiento.",
+      "Cuerpo de válvula, accionamiento, obturador o tapón, junta o asiento.",
+      "Válvula de accionamiento, tapón o asiento.",
+      "Válvula de accionamiento, obturador o junta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 106,
+    "q": "¿Cuál de las siguientes definiciones, corresponde con las válvulas de seguridad?",
+    "o": [
+      "Es un tipo de válvula de acción automática cuya función es la de aumentar la presión que puede alcanzarse un sistema.",
+      "Es un tipo de válvula de acción manual cuya función es la de aumentar la presión máxima que puede alcanzarse dentro de un sistema cerrado.",
+      "Es un tipo de válvula de acción manual cuya función es la de limitar el consumo.",
+      "Es un tipo de válvula de acción automática cuya función es la de limitar la presión máxima que puede alcanzarse dentro de un sistema cerrado."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 107,
+    "q": "¿Cuál de las siguientes definiciones, corresponde con las válvulas de tres vías?",
+    "o": [
+      "Las válvulas de tres vías disponen de dos vías comunes.",
+      "Las válvulas de tres vías disponen de una vía común que puede unirse a una vía directa (válvula abierta) o la vía de bypass (válvulas cerradas).",
+      "Las válvulas de tres vías disponen de dos vías comunes y una vía de bypass.",
+      "Las válvulas de tres vías disponen de tres vías comunes y una vía directa."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 108,
+    "q": "¿Cuál de las siguientes definiciones, corresponde con el cuerpo de válvula?",
+    "o": [
+      "Contiene el soporte de los demás elementos.",
+      "Mecanismo a través del cual se controla la apertura de la válvula.",
+      "Contiene y sirve de soporte a los demás elementos que componen la válvula.",
+      "Mecanismo a través del cual se controla la apertura y cierre de la válvula."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 109,
+    "q": "¿Cuál de las siguientes definiciones, corresponde con la junta o asiento de la válvula?",
+    "o": [
+      "Es el elemento que dará estanqueidad a la válvula cuando esté cerrada.",
+      "Mecanismo a través del cual se controla la apertura de la válvula.",
+      "Contiene y sirve de soporte a los demás elementos que componen la válvula.",
+      "Mecanismo a través del cual se controla la apertura y cierre de la válvula."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 110,
+    "q": "¿Cuál de las siguientes definiciones, corresponde con el obturador o tapón de la válvula?",
+    "o": [
+      "Es el elemento que dará estanqueidad a la válvula cuando esté cerrada.",
+      "Componente que realiza el cierre mecánico, impidiendo o limitando la circulación del fluido.",
+      "Contiene y sirve de soporte a los demás elementos que componen la válvula.",
+      "Mecanismo a través del cual se controla la apertura y cierre de la válvula."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 111,
+    "q": "Las electroválvulas son dispositivos que:",
+    "o": [
+      "Responden a pulsos eléctricos.",
+      "Responden a tonos eléctricos.",
+      "Responden a pulsos físicos.",
+      "Responden a tonos magnéticos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 112,
+    "q": "Al circular corriente por el solenoide se genera un campo magnético que atrae el núcleo móvil y al finalizar el efecto del campo magnético, el núcleo vuelve a su posición, en la mayoría de los casos, por efecto de un resorte, ¿de qué dispositivo hablamos?",
+    "o": [
+      "Radiador.",
+      "Bomba hidráulica.",
+      "Electroválvula.",
+      "Motor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 113,
+    "q": "¿Qué dispositivo es más fácil de controlar mediante programas de software y son ideal para la automatización industrial?",
+    "o": [
+      "Electroválvula.",
+      "Radiador.",
+      "Bomba hidráulica.",
+      "Motor."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 114,
+    "q": "¿Qué función tiene la válvula de seguridad?",
+    "o": [
+      "Es la encargada de aliviar la presión en caso de que haya un exceso de presión debido a una falla en el sistema, por lo tanto, asegura unos niveles óptimos de trabajo mientras está cerrada.",
+      "Es la encargada de mantener la presión en caso de que haya una pérdida de presión.",
+      "Es la encargada de mantener la presión en caso de que haya un exceso de fluido.",
+      "Es la encargada de aliviar la presión en caso de que haya una pérdida de presión."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 115,
+    "q": "¿Cuál de las siguientes definiciones, corresponde con las válvulas de dos vías?",
+    "o": [
+      "Tiene una conexión de entrada y dos de salida, y controla el flujo del fluido en dos líneas.",
+      "Tiene una conexión de entrada y una de salida, y controla el flujo del fluido en una sola línea.",
+      "Tiene dos conexiones de entrada, y controla el flujo del fluido en dos líneas.",
+      "Tiene dos conexiones de salida, y controla el flujo del fluido en una sola línea."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 116,
+    "q": "¿Qué válvula tiene una conexión de entrada y una de salida, y controla el flujo del fluido en una sola línea?",
+    "o": [
+      "Válvula de cinco vías.",
+      "Válvula de dos vías.",
+      "Válvula de tres vías.",
+      "Válvula de cuatro vías."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 117,
+    "q": "Según el R.I.T.E. (Reglamento de Instalaciones Térmicas en los Edificios), ¿qué norma hace referencia a la climatización, ensayos de estanquidad de redes de tuberías?",
+    "o": [
+      "UNE-EN 15378-1:2018.",
+      "UNE-EN 13779:2008.",
+      "UNE-EN 12599:2014.",
+      "UNE 100151:2004."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 118,
+    "q": "¿Cuál de las siguientes respuestas es una propiedad física de los combustibles sólidos?",
+    "o": [
+      "Temperatura de ignición.",
+      "Densidad volumétrica.",
+      "Temperatura de inflamación.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 119,
+    "q": "El punto de inflamación e ignición en los combustibles líquidos, se expresan en:",
+    "o": [
+      "Grados Celsius.",
+      "Grados Engler.",
+      "Grados Medios.",
+      "Grados IEI."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 120,
+    "q": "Cuál de las siguientes propiedades físicas en los combustibles sólidos, es la cantidad de calor obtenido en la combustión a presión constante de 1kg de combustible sólido, cuando los productos de la misma se enfrían hasta 25ºC. En base seca:",
+    "o": [
+      "Índice de abrasividad.",
+      "Poder calorífico.",
+      "Temperatura de inflamación.",
+      "Temperatura de ignición."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 121,
+    "q": "Cuál de las siguientes propiedades físicas en los combustibles sólidos, es la temperatura, superior a la de inflamación, a la que la llama originada por la combustión de los vapores inflamables es duradera y persistente:",
+    "o": [
+      "Índice de abrasividad.",
+      "Poder calorífico.",
+      "Temperatura de inflamación.",
+      "Temperatura de ignición."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 122,
+    "q": "¿Cuál de las siguientes respuestas es una propiedad física de los combustibles sólidos?",
+    "o": [
+      "Índice de abrasividad.",
+      "Poder calorífico.",
+      "Índice de hinchamiento.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 123,
+    "q": "Según la norma UNE 60 002 clasificación de combustibles gaseosos, ¿qué familia incluye los gases manufacturados (Grupo A) con un índice de Wobbe superior comprendido entre 22,4 MJ/m3 y 24,8 MJ/m3?",
+    "o": [
+      "Primera familia.",
+      "Segunda familia.",
+      "Tercera familia.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 124,
+    "q": "El punto de congelación en los combustibles líquidos, se expresa en:",
+    "o": [
+      "Grados Celsius.",
+      "Grados Engler.",
+      "Grados Medios.",
+      "Grados IEI."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 125,
+    "q": "En los depósitos de almacenamiento, la capacidad que se usa en la práctica al realizar operaciones de llenado o vaciado del tanque es la:",
+    "o": [
+      "Capacidad nominal.",
+      "Capacidad total o geométrica.",
+      "Capacidad útil.",
+      "Capacidad librada."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 126,
+    "q": "En los depósitos de almacenamiento, la capacidad que figura en los planos o documentos que definen el tanque, representa una cifra redondeada en metros cúbicos es la:",
+    "o": [
+      "Capacidad nominal.",
+      "Capacidad total o geométrica.",
+      "Capacidad útil.",
+      "Capacidad librada."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 127,
+    "q": "Un depósito de GLP no se puede llenar más del:",
+    "o": [
+      "55 % del volumen total.",
+      "75 % del volumen total.",
+      "65 % del volumen total.",
+      "85 % del volumen total."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 128,
+    "q": "El volumen útil que se debe considerar en un depósito de GLP es del:",
+    "o": [
+      "85 % del volumen total.",
+      "75 % del volumen total.",
+      "65 % del volumen total.",
+      "55 % del volumen total."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 129,
+    "q": "El equipo de trasiego es:",
+    "o": [
+      "El encargado del llenado del tanque de almacenamiento.",
+      "El encargado del llenado del combustible en el tanque de almacenamiento.",
+      "El encargado de impulsar el combustible a los tanques de almacenamiento.",
+      "El encargado de impulsar el combustible del tanque de almacenamiento a los puntos de consumo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 130,
+    "q": "En las redes de distribución de combustible líquido, se montarán equipos de control de medida:",
+    "o": [
+      "Para el usuario principal.",
+      "Para todos y cada uno de los usuarios de forma individualizada.",
+      "Para un usuario determinado de forma general.",
+      "Para el usuario con más demanda."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 131,
+    "q": "La red de distribución de combustible líquido tendrá distintas formas y lugares de alojamiento:",
+    "o": [
+      "En función del tipo de red.",
+      "En función del edificio para el que se diseñe.",
+      "En función del tipo de red y del edificio para el que se diseñe.",
+      "En función del tipo de combustible a adquirir."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 132,
+    "q": "¿Qué mecanismo realiza la transformación de la presión de la botella a la presión de trabajo de soldadura?",
+    "o": [
+      "Motorreductor.",
+      "Reductor.",
+      "Sincrorreductor.",
+      "Manorreductor."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 133,
+    "q": "Para identificar y diferenciar el contenido de las botellas en la soldadura oxiacetilénica se utilizan códigos:",
+    "o": [
+      "Numéricos normalizados.",
+      "Alfabéticos normalizados.",
+      "De colores normalizados.",
+      "Alfanuméricos normalizados."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 134,
+    "q": "En la soldadura denominada TIG, ¿qué gas se usa?",
+    "o": [
+      "Gas raro.",
+      "Gas licuado.",
+      "Gas de fundir.",
+      "Gas inerte."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 135,
+    "q": "En la soldadura MAG, ¿qué gas se usa?",
+    "o": [
+      "Enfriador.",
+      "Inerte.",
+      "Activo.",
+      "Pasivo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 136,
+    "q": "La unión continua, rígida y estanca de elementos metálicos, obtenida por aportación de aleaciones metálicas fundidas, siendo la temperatura de fusión de dichas aleaciones inferior a 550 °C y superior a 200 °C, se denomina:",
+    "o": [
+      "Unión por soldadura blanda.",
+      "Unión fija.",
+      "Unión dura.",
+      "Unión por soldadura en superficie."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 137,
+    "q": "La soldadura TIG, se caracteriza por el empleo de un electrodo permanente de:",
+    "o": [
+      "Tungsteno.",
+      "Antracita.",
+      "Carbono.",
+      "Magnesio."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 138,
+    "q": "Las botellas de acetileno llenas, al menos 12 horas antes de ser usadas, se deben mantener en posición:",
+    "o": [
+      "Invertida.",
+      "Vertical.",
+      "Horizontal.",
+      "Inclinada."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 139,
+    "q": "Señala la opción que NO forma parte del equipo de protección individual del soldador:",
+    "o": [
+      "Pantalla de protección de la cara y los ojos.",
+      "Guantes de cuero de manga larga con costuras en su interior.",
+      "Martillo de punta para romper la cubierta de las escorias.",
+      "Calzado de seguridad tipo bota, preferiblemente aislante."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 140,
+    "q": "Mientras trabajamos con soldadura oxioacetilénica, en caso de retorno de la llama NO debemos:",
+    "o": [
+      "Cerrar la llave de paso del oxígeno interrumpiendo la alimentación de la llama interna.",
+      "Doblar las mangueras para interrumpir el paso del gas.",
+      "Cerrar la llave de paso del acetileno y después las llaves de alimentación de ambas botellas.",
+      "Efectuar las comprobaciones pertinentes para averiguar las causas y proceder a solucionarlas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 141,
+    "q": "¿Cómo se denomina la varilla metálica especialmente preparadas, para servir como material de aporte en los procesos de soldadura por arco?",
+    "o": [
+      "Una varilla roscada.",
+      "Un alambre galvanizado.",
+      "Un electrodo.",
+      "Una varilla de acero."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 142,
+    "q": "Entre los factores de riesgos de una persona que está soldando, no está:",
+    "o": [
+      "Las proyecciones en ojos.",
+      "Contacto eléctrico directo.",
+      "Contacto eléctrico indirecto.",
+      "Pinchazo con jeringuilla."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 143,
+    "q": "Las mamparas de separación de puestos de trabajo de soldadura para proteger al resto de operarios, además de ser opacas, deben estar separadas del suelo:",
+    "o": [
+      "Al menos a 50 cm. del suelo para facilitar la ventilación.",
+      "No, deben estar pegadas al suelo para evitar que salgan las radiaciones.",
+      "Si, pero da lo mismo la altura a la que estén.",
+      "No son necesarias las mamparas de separación."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 144,
+    "q": "Una buena soldadura se considera cuando:",
+    "o": [
+      "Tiene un cordón homogéneo de buen aspecto sin importar la penetración.",
+      "Existe completa fusión entre el metal base y el metal fundido.",
+      "Tiene penetración completa y discontinuidades relevantes.",
+      "Cualquiera de las anteriores."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 145,
+    "q": "¿Qué función cumplen los transformadores de soldadura?",
+    "o": [
+      "Adecuar la corriente de la red a una intensidad y tensión propias para el soldeo.",
+      "Preparar los bordes de las uniones a soldar.",
+      "Servir de puente a los cables de soldadura.",
+      "Regular la pinza porta electrodos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 146,
+    "q": "El autoclave es un aparato que se utiliza para esterilizar mediante:",
+    "o": [
+      "Calor seco.",
+      "Calor húmedo.",
+      "Rayos gamma.",
+      "Radiación ionizante."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 147,
+    "q": "¿Qué es el óxido de etileno?",
+    "o": [
+      "Un gas medicinal empleado en el tratamiento de enfermos con problemas respiratorios.",
+      "Un gas empleado en soldadura.",
+      "Un gas empleado para esterilizar material sanitario.",
+      "Un gas empleado en anestesia."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 148,
+    "q": "¿La prueba de Bowie Dick es un indicador?",
+    "o": [
+      "Químico del calor seco.",
+      "Químico del vapor a pre vacío.",
+      "Del plasma de peróxido de hidrógeno.",
+      "Del autoclave flash."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 149,
+    "q": "El cumplimiento de las recomendaciones de organismos internacionales en el uso de controles de esterilización a vapor, deben ser:",
+    "o": [
+      "Una vez al mes.",
+      "De manera esporádica.",
+      "Todos los días con resultados seguros.",
+      "Ninguna."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 150,
+    "q": "En los procesos de esterilización, los parámetros a controlar son:",
+    "o": [
+      "Calor y humedad.",
+      "Temperatura y presión.",
+      "Presión, temperatura y tiempo.",
+      "Todos los que se pueda."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 151,
+    "q": "El test de Bowie-Dick, en los autoclaves de vapor con pre-vacío, se realiza para:",
+    "o": [
+      "Comprobar la capacidad de esterilizar del equipo.",
+      "Demostrar la ausencia de aire u otros gases durante la esterilización.",
+      "Detectar fugas en la línea de retorno del vapor.",
+      "Comprobar si alcanza la temperatura de esterilización."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 152,
+    "q": "El test de Bowie-Dick se realiza:",
+    "o": [
+      "Una vez a la semana.",
+      "Al inicio de cada jornada laboral y después de una avería o reparación.",
+      "Cuando se sospecha que hay pérdidas de vapor.",
+      "Cuando lo pida la supervisora del servicio."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 153,
+    "q": "Los esterilizadores de vapor, para minimizar los condensados cuando el vapor entra en contacto con las paredes de la cámara:",
+    "o": [
+      "Cuentan con una recámara que rodea a la propia cámara.",
+      "Tienen un purgador junto al intercambiador de calor.",
+      "Aprovechan el cierre hermético de las puertas.",
+      "Filtran la entrada de vapor a la cámara."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 154,
+    "q": "¿Cuál de las siguientes opciones, NO es una fase de los ciclos de esterilización en los autoclaves de vapor?",
+    "o": [
+      "Acondicionamiento.",
+      "Exposición al calor.",
+      "Salida o evacuación del vapor.",
+      "Lavado del material."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 155,
+    "q": "El resultado de la medición del manómetro de la autoclave, se considera un control de esterilización del tipo:",
+    "o": [
+      "Biológico.",
+      "Químico.",
+      "Físico.",
+      "No es un control de esterilización."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 156,
+    "q": "¿Cuál de las siguientes causas no abortará el proceso de esterilización ya iniciado en un autoclave de vapor con pre-vacío?",
+    "o": [
+      "Corte en el suministro de vapor.",
+      "Corte de suministro eléctrico.",
+      "Corte de suministro de agua.",
+      "Filtro de la cámara sucio."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 157,
+    "q": "Se considerará que el material quirúrgico está estéril:",
+    "o": [
+      "Cuando se halla sometido a un buen ciclo de lavado y desinfección térmica.",
+      "Cuando el lavado a mano se haya realizado con lejía.",
+      "Cuando complete un ciclo en el autoclave de vapor y se compruebe que todos los testigos químicos estén bien.",
+      "Cuando se compruebe que sale seco de la autoclave de vapor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 158,
+    "q": "Tras un corte eléctrico en medio de un proceso de esterilización en las autoclaves de vapor, se abortará el ciclo y saldrá una alarma por fallo eléctrico, ¿qué debemos hacer?",
+    "o": [
+      "Abrir la puerta de la autoclave por la zona estéril para sacar la carga.",
+      "Abrir la puerta de la autoclave por la zona limpia, para sacar la carga.",
+      "Reiniciar el ciclo nuevamente.",
+      "No hay que hacer nada, se reinicia solo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 159,
+    "q": "El test de fuga o prueba de vacío de las autoclaves de vapor, se considerará valido o positivo, cuando:",
+    "o": [
+      "La tasa de fuga sea superior a 1,3 mbar/min durante un tiempo de 10 minutos.",
+      "La tasa de fuga sea inferior o igual a 1,3 mbar/min durante un tiempo de 10 minutos.",
+      "La fuga sea evidente por las juntas de puerta.",
+      "El equipo con 2 bares de presión no fugue durante una hora con las puertas cerradas a cal y canto."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 160,
+    "q": "En una instalación de energía solar térmica, el sistema de captación:",
+    "o": [
+      "Realiza la transferencia de calor entre distintos circuitos.",
+      "Se encarga de transformar la radiación solar incidente en energía térmica.",
+      "Almacenan la energía térmica hasta que se precise su uso.",
+      "Aplica las estrategias de funcionamiento y de protección organizando el arranque y parada de bombas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 161,
+    "q": "No es un criterio de selección de captadores de una instalación solar térmica:",
+    "o": [
+      "La vigencia del certificado de homologación del captador emitido por el organismo competente.",
+      "Las condiciones de mantenimiento previstas.",
+      "La capacidad de adaptación al edificio y a las condiciones de generales de la instalación.",
+      "La potabilidad y la calidad del agua caliente sanitaria."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 162,
+    "q": "En cuanto a los vasos de expansión de las instalaciones solares:",
+    "o": [
+      "No pueden estar instalados a la intemperie.",
+      "Absorben la dilatación del agua caliente y evitan el accionamiento de las válvulas de seguridad.",
+      "No deberían presurizarse con nitrógeno puro.",
+      "El llenado de gas es independiente de la presión de trabajo y de la altura manométrica de la instalación."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 163,
+    "q": "Si se instala una instalación solar térmica para producción de calor para A.C.S.. las pruebas de resistencia mecánica en circuitos cerrados del primario del campo solar se harán a una presión de:",
+    "o": [
+      "Dos veces la presión máxima efectiva de trabajo, con un mínimo de 6 bar.",
+      "Una vez y media la presión máxima efectiva de trabajo, con un mínimo de 6 bar.",
+      "Dos veces la presión máxima efectiva de trabajo, con un mínimo de 3 bar.",
+      "Una vez y media la presión máxima de trabajo, con un mínimo de 3 bar."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 164,
+    "q": "¿Cuál es el principal objetivo de la energía solar térmica?",
+    "o": [
+      "Aumentar la radiación solar en una zona determinada.",
+      "Calentar agua mediante la captación de la energía solar.",
+      "Enfriar edificios con el uso de paneles solares.",
+      "Generar energía eléctrica."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 165,
+    "q": "La constante solar es y se estima aproximadamente en w/m²:",
+    "o": [
+      "La energía que llega hasta la tierra y se estima en 1.367 w/m².",
+      "La energía que llega hasta la capa externa de la atmósfera y se estima en 1.367 w/m².",
+      "La energía que llega hasta la capa externa de la atmósfera y se estima en 1.000 w/m².",
+      "La energía que llega hasta la capa externa de la atmósfera y se estima en 975 w/m²."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 166,
+    "q": "Entre los criterios específicos que definen el correcto funcionamiento y durabilidad del acumulador solar y son necesarios para evaluar y decidir su elección se encuentran:",
+    "o": [
+      "La disponibilidad del certificado CE y, en su caso, del etiquetado energético.",
+      "Los materiales constructivos y los revestimientos interiores. La compatibilidad con el resto de materiales de la instalación.",
+      "El tipo de sistema de protección catódica.",
+      "Todas las respuestas anteriores son válidas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 167,
+    "q": "Las placas de los intercambiadores de calor externos o independientes, de las instalaciones solares térmicas, pueden ser de:",
+    "o": [
+      "Cobre.",
+      "Acero inoxidable.",
+      "Titanio.",
+      "Todas las respuestas anteriores son ciertas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 168,
+    "q": "Los componentes, materiales y accesorios de las instalaciones solares térmicas, para que sean adecuados deberán:",
+    "o": [
+      "Cumplir la normativa vigente que les sea de aplicación y disponer de los certificados justificativos correspondientes.",
+      "Resistir las condiciones extremas de presión y temperatura a las que pueden estar sometidos.",
+      "Resistir las condiciones exteriores a las que vayan a estar expuestos y ser compatibles con los fluidos de trabajo que puedan contener.",
+      "Todas las respuestas anteriores son válidas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 169,
+    "q": "La inclinación de los captadores debe elegirse en función:",
+    "o": [
+      "De la latitud del lugar y de la estacionalidad de la demanda.",
+      "De la longitud del lugar.",
+      "De la longitud y de la latitud del lugar.",
+      "De la altura del lugar sobre el nivel del mar."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 170,
+    "q": "¿Qué parte del captador solar es el encargado de transformar la radiación solar en energía térmica y transmitirla al fluido caloportador que circula por su interior?",
+    "o": [
+      "Aislamiento térmico.",
+      "Juntas y selladores.",
+      "Absorbedor metálico.",
+      "Cubierta transparente."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 171,
+    "q": "El líquido que circula por el interior del circuito primario de una instalación solar térmica se conoce con el nombre de:",
+    "o": [
+      "Gas amoniaco.",
+      "Fluido caloportador.",
+      "Gas refrigerante.",
+      "Glicol."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 172,
+    "q": "Normalmente, el fluido caloportador que circula por el interior del circuito primario de una instalación solar térmica, es una mezcla de:",
+    "o": [
+      "Agua y alcohol etílico en la proporción adecuada para que su temperatura de evaporación sea superior a las temperaturas mínimas que se pueden alcanzar en la zona donde está situada la instalación.",
+      "Agua y liquido anticongelante en la proporción adecuada para que su temperatura de congelación sea inferior a las temperaturas mínimas que se pueden alcanzar en la zona donde está situada la instalación.",
+      "Agua y gas refrigerante en una proporción del 50%.",
+      "Ninguna de las respuestas anteriores es válida."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 173,
+    "q": "Las válvulas de equilibrado en una instalación solar térmica permiten:",
+    "o": [
+      "Regular el caudal y/o la pérdida de carga del circuito permitiendo el equilibrado hidráulico de la instalación y evitando caminos preferentes del fluido.",
+      "Impedir la circulación en sentido contrario al deseado, evitando caminos preferentes del fluido, que provoquen el desequilibrado de la instalación.",
+      "Evitar que en los circuitos se puedan producir sobrepresiones excesivas que puedan producir desequilibrios.",
+      "Todas las respuestas anteriores son válidas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 174,
+    "q": "¿Qué instrucción técnica del RITE establece la obligatoriedad de diseñar programas específicos de mantenimiento de las instalaciones térmicas de los edificios?",
+    "o": [
+      "IT1.",
+      "IT2.",
+      "IT3.",
+      "IT4."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 175,
+    "q": "¿Qué instrucción técnica del RITE define el manual de uso y mantenimiento de la instalación?",
+    "o": [
+      "IT1.",
+      "IT2.",
+      "IT3.",
+      "IT4."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 176,
+    "q": "¿Qué es el mantenimiento técnico-legal?",
+    "o": [
+      "Conjunto de actuaciones preventivas y correctivas necesarias para dar cumplimiento a las especificaciones establecidas por reglamentos o normas de obligado cumplimiento.",
+      "Conjunto de actuaciones periódicas de supervisión de las condiciones de estado y funcionamiento de las instalaciones.",
+      "Conjunto de actuaciones predictivas necesarias para dar cumplimiento a las especificaciones establecidas por reglamentos o normas de obligado cumplimiento.",
+      "Ninguna de las anteriores respuestas es válida."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 177,
+    "q": "En general, ¿qué es el mantenimiento integral de las instalaciones de un centro sanitario?",
+    "o": [
+      "Un mantenimiento que involucra a todo el personal del centro sanitario.",
+      "Un mantenimiento que se enfoca solamente en el funcionamiento de equipos médicos.",
+      "Un mantenimiento en el que se reparan solamente averías.",
+      "Un mantenimiento que engloba la realización de las tareas de mantenimiento correctivo, conductivo, preventivo y técnico-legal encaminadas a asegurar el correcto funcionamiento y conservación de las instalaciones ."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 178,
+    "q": "¿Cuál es la finalidad del mantenimiento integral en centros sanitarios?",
+    "o": [
+      "Evitar averías en el equipo médico.",
+      "Mantener el orden del centro sanitario.",
+      "Asegurar el correcto funcionamiento y conservación de las instalaciones.",
+      "Ahorrar costos para el centro sanitario."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 179,
+    "q": "¿Qué es el mantenimiento preventivo?",
+    "o": [
+      "Un mantenimiento que busca reparar averías en el menor tiempo posible.",
+      "Un mantenimiento periódico que busca prevenir las averías antes de que sucedan.",
+      "Un mantenimiento que se realiza únicamente cuando se presenta una avería.",
+      "Un mantenimiento que se enfoca en reparar equipos médicos que ya presentan fallos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 180,
+    "q": "¿Qué es el mantenimiento predictivo?",
+    "o": [
+      "Un mantenimiento que se enfoca únicamente en la reparación de equipos médicos en uso.",
+      "Un mantenimiento para determinar el momento en que un equipo fallará y evitar que se produzca la avería.",
+      "Un mantenimiento periódico que busca prevenir fallos.",
+      "Un mantenimiento que busca reparar equipos médicos que ya presentan fallos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 181,
+    "q": "¿En qué consiste el mantenimiento correctivo?",
+    "o": [
+      "Mantenimiento que se realiza en el menor tiempo posible.",
+      "Mantenimiento que se realiza únicamente cuando se presenta una avería.",
+      "Mantenimiento que se enfoca únicamente en la reparación de equipos médicos.",
+      "Mantenimiento que se realiza periódicamente para prevenir fallos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 182,
+    "q": "Respecto a las inspecciones periódicas en equipos a presión, las de nivel B serán cada:",
+    "o": [
+      "Cada dos años.",
+      "Cada tres años.",
+      "Cada cinco años.",
+      "Anualmente."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 183,
+    "q": "El mantenimiento de una caldera debe ser:",
+    "o": [
+      "Predictivo.",
+      "Correctivo.",
+      "Preventivo.",
+      "Las tres respuestas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 184,
+    "q": "A partir del momento de la entrada en servicio de una caldera, ¿cuándo debe realizarse la primera inspección periódica de nivel C?",
+    "o": [
+      "A los 3 años.",
+      "A los 5 años.",
+      "A los 6 años.",
+      "A los 15 años."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 185,
+    "q": "Según la ITC-EP-1 relativa a calderas, del Real Decreto 809/2021, de 21 de Septiembre, por el que se aprueba el reglamento de equipos a presión y sus instrucciones técnicas complementarias, la norma UNE que define las condiciones de las inspecciones y pruebas periódicas de las calderas es:",
+    "o": [
+      "ASME calderas.",
+      "UNE 9-103:1985.",
+      "UNE-EN 12953-10:2004.",
+      "UNE 192011-1."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 186,
+    "q": "Según el Real Decreto 809/2021, de 21 de Septiembre, por el que se aprueba el reglamento de equipos a presión y sus instrucciones técnicas complementarias, las inspecciones periódicas de nivel A, pueden ser realizadas con la instalación:",
+    "o": [
+      "Fuera de servicio con prueba de presión.",
+      "Fuera de servicio.",
+      "En servicio.",
+      "En servicio con prueba de presión."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 187,
+    "q": "¿Quién es el responsable de vigilar, supervisar y realizar el control del correcto funcionamiento de la caldera?",
+    "o": [
+      "El usuario.",
+      "El operador.",
+      "El fabricante.",
+      "El instalador."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 188,
+    "q": "Antes de la puesta en servicio de un equipo a presión reparado, deberá realizarse:",
+    "o": [
+      "Una inspección periódica de nivel A.",
+      "Una inspección periódica de nivel B.",
+      "Una inspección periódica de nivel C.",
+      "Ninguna de las anteriores es válida."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 189,
+    "q": "Según la Ley 31/1995, de 8 de noviembre, de prevención de riesgos laborales, ¿qué se entiende por \"prevención\"?",
+    "o": [
+      "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+      "El conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa.",
+      "La vacunación de los trabajadores con el fin de evitar enfermedades futuras.",
+      "Evitar un daño grave para la salud de los trabajadores en un futuro inmediato."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 190,
+    "q": "¿Qué es un \"equipo de protección individual\"?",
+    "o": [
+      "Los equipos de socorro y salvamento.",
+      "Los aparatos portátiles para la detección y señalización de los riesgos.",
+      "Cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de riesgos que amenacen su seguridad o salud.",
+      "Es un equipo que debe utilizarse en cualquier profesión sin tener en cuenta los riesgos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 191,
+    "q": "¿Qué se entiende como \"riesgo laboral\"?",
+    "o": [
+      "Es la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+      "Si el trabajador se lesiona intencionalmente ya sea solo o con ayuda de otra persona.",
+      "Cuando el trabajador por voluntad propia se niega a utilizar equipos de protección individual necesarios para la realización de su trabajo.",
+      "Solo se entiende por riesgo laboral aquel que pueda suponer un daño grave para el trabajador en un futuro inmediato."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 192,
+    "q": "Según el artículo 14 relativo al derecho a la protección frente a los riesgos laborales dice:",
+    "o": [
+      "Los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud en el trabajo.",
+      "El empresario deberá garantizar la seguridad y la salud de los trabajadores a su servicio solo en algunos aspectos relacionados con el trabajo.",
+      "El coste de las medidas relativas a la seguridad y la salud en el trabajo recaerá sobre los trabajadores.",
+      "Los derechos de información y formación en materia preventiva no forman parte del derecho a los trabajadores en materia de salud y seguridad en el trabajo."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 193,
+    "q": "Es un principio de la acción preventiva relativos al derecho a la protección frente a los riesgos laborales los siguientes:",
+    "o": [
+      "Evitar las riesgos.",
+      "Evaluar los riesgos que no se puedan evitar.",
+      "Combatir los riesgos en su origen.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 194,
+    "q": "En cumplimiento con la Ley 31/1995 de PRL el empresario adoptará las medidas adecuadas para que los trabajadores reciban todas las informaciones necesarias en relación con:",
+    "o": [
+      "Los riesgos para la seguridad y la salud de los trabajadores en el trabajo.",
+      "Las medidas solo de protección aplicables a los riesgos de su trabajo.",
+      "Los trabajadores no tendrán derecho a efectuar propuestas al empresario en cuestiones que afecten a la salud y seguridad en el trabajo.",
+      "La información relativa a la seguridad y a la salud en el trabajo siempre se facilitará al trabajador directamente, nunca a los representantes de estos en su caso."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 195,
+    "q": "Los trabajadores, con arreglo a su formación y siguiendo las instrucciones del empresario deberá en particular:",
+    "o": [
+      "Poner fuera de funcionamiento y utilizar correctamente los dispositivos de seguridad existentes o que se instalen en los medios relacionados con su actividad.",
+      "Utilizar los medios y equipos de protección facilitados por el empresario solo si lo considera conveniente.",
+      "Informar de inmediato únicamente a su superior jerárquico directo si existiera un riesgo para la seguridad y la salud de los trabajadores.",
+      "Usar adecuadamente, de acuerdo con su naturaleza y los riesgos previsibles, las máquinas, aparatos, herramientas,... en general, cualesquiera otros medios con los que desarrollen su actividad."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 196,
+    "q": "¿Los trabajadores tienen derecho a participar en la empresa en las cuestiones relacionadas con la prevención de riesgo en el trabajo?",
+    "o": [
+      "Solamente en aquellas empresas que cuenten con menos de 6 trabajadores.",
+      "No, nunca.",
+      "Sí, independientemente del número de trabajadores.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 197,
+    "q": "¿Quiénes son los delegados de prevención?",
+    "o": [
+      "Son personas contratadas directamente por el empresario para dicha materia.",
+      "Son representantes de la empresa ante los trabajadores.",
+      "Son los representantes de los trabajadores con funciones específicas en materia de prevención de riesgo en el trabajo.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 198,
+    "q": "Los delegados de prevención serán designados por y entre los representantes del personal, con arreglo a la siguiente escala:",
+    "o": [
+      "De 50 a 100 trabajadores: 1 delegado de prevención.",
+      "De 101 a 500 trabajadores: 3 delegados de prevención.",
+      "De 1001 a 2000 trabajadores: 6 delegados de prevención.",
+      "De 4001 en adelante: 8 delegados de prevención."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 199,
+    "q": "¿Qué se entiende como \"equipo de trabajo\"?",
+    "o": [
+      "Toda ropa, calzado o complemento necesaria para la realización del trabajo.",
+      "Cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo.",
+      "Es aquel destinado únicamente a la protección del trabajador.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 200,
+    "q": "Se define como \"condición del trabajo\":",
+    "o": [
+      "Las características generales de los locales, instalaciones, equipos, productos y demás útiles existentes en el centro de trabajo.",
+      "La naturaleza de los agentes físicos, químicos y biológicos presentes en el ambiente del trabajo sin tener en cuenta sus intensidades.",
+      "Cualquier característica del trabajo siempre y cuando no incluya las relativas a su organización y ordenación.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 201,
+    "q": "En cumplimiento del deber de prevención de riesgos profesionales, el empresario:",
+    "o": [
+      "El empresario designará uno o varios trabajadores para ocuparse de dicha actividad.",
+      "Constituirá un servicio de prevención o concertará dicho servicio con una entidad especializada ajena a la empresa.",
+      "Los trabajadores designados deberán tener la capacidad necesaria, disponer del tiempo y de los medios precisos y ser suficientes en números, teniendo en cuenta el tamaño de la empresa.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 202,
+    "q": "Según el artículo 41 de la LPRL, ¿cuáles son las obligaciones de los fabricantes, importadores y suministradores?",
+    "o": [
+      "Los de maquinarias, equipos, productos y útiles de trabajo están obligados a asegurar que estos no constituyan una fuente de peligro para el trabajador.",
+      "Los de productos y sustancias químicas de utilización en el trabajo están obligados a envasar y etiquetar los mismos de forma que se permita su conservación y manipulación en condiciones de seguridad.",
+      "Los de elementos para la protección de los trabajadores están obligados a asegurar la efectividad de los mismos, siempre que sean instalados y usados en las condiciones y recomendaciones por ellos.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 203,
+    "q": "¿A qué se llama calor específico de una sustancia?",
+    "o": [
+      "Al calor, medido en Kcal/h, que desprende el vapor durante el intercambio con el aire.",
+      "A la energía que absorbe la unidad de masa de esa sustancia cuando su temperatura aumenta un grado centígrado.",
+      "Al calor producido por la combustión de 1 gramo de esa sustancia.",
+      "A la energía desprendida por la combustión completa de 1 kilogramo de esa sustancia."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 204,
+    "q": "¿Qué tipo de válvula es la más adecuada para regular el flujo de vapor a través de una tubería?",
+    "o": [
+      "Válvula de compuerta.",
+      "Válvula de bola.",
+      "Válvula de globo.",
+      "Válvula de mariposa."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 205,
+    "q": "¿Cuál de los siguientes materiales se trata de un aislante vegetal?",
+    "o": [
+      "Amianto.",
+      "Espumas de PVC.",
+      "Espumas de goma.",
+      "Fibra de madera."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 206,
+    "q": "Según el R.I.T.E. (reglamento de instalaciones térmicas en los edificios), ¿qué norma hace referencia a la higienización de sistemas de climatización?",
+    "o": [
+      "UNE-EN 15378-1:2018.",
+      "UNE-EN 13779:2008.",
+      "UNE 100012:2005.",
+      "UNE 100151:2004."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 207,
+    "q": "Los centros de almacenamiento y distribución de envases de GLP, en cuantas categorías se clasifican:",
+    "o": [
+      "3.",
+      "4.",
+      "5.",
+      "Ninguna."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 208,
+    "q": "En la técnica de soldadura blanda por capilaridad:",
+    "o": [
+      "Se calienta el metal de aportación.",
+      "Es una soldadura en frío.",
+      "Se calientan las piezas a unir.",
+      "No es necesario aportar material."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 209,
+    "q": "En una instalación solar térmica, tanto el circuito primario, como el secundario, deberán contar con una válvula de seguridad tarada:",
+    "o": [
+      "A una presión igual a la máxima admisible por los componentes de la instalación.",
+      "A una presión 1,5 veces superior a la máxima admisible por los componentes de la instalación.",
+      "A una presión inferior a la máxima admisible por los componentes de la instalación.",
+      "Ninguna de las respuestas anteriores es válida."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 210,
+    "q": "Los usuarios de todos los equipos a presión incluidos en el ámbito de aplicación del reglamento de equipos a presión, deberán realizar el mantenimiento de las instalaciones, equipos a presión, accesorios de seguridad y dispositivos de control de acuerdo con las condiciones de operación y las instrucciones del fabricante, debiendo examinarlos al menos una vez al:",
+    "o": [
+      "Mes.",
+      "Trimestre.",
+      "Semestre.",
+      "Año."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 211,
+    "q": "¿Cuál de las siguientes revisiones debe realizar diariamente el personal encargado de la conducción de una caldera?",
+    "o": [
+      "Purgar el manómetro.",
+      "Levantar manualmente las válvulas de seguridad.",
+      "Limpiar el sistema de encendido del quemador.",
+      "Limpiar filtros de agua y combustibles líquidos y gaseosos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 212,
+    "q": "Según el Real Decreto Legislativo 1/2016, de 16 de diciembre, por el que se aprueba el texto refundido de la Ley de prevención y control integrados de la contaminación se define \"contaminación\":",
+    "o": [
+      "La introducción directa o indirecta, mediante la actividad humana, de sustancias, vibraciones, calor o ruido en la atmósfera, el agua o el suelo, que puedan tener efectos perjudiciales para la salud humana o la calidad del medio ambiente.",
+      "La introducción directa de sustancias, vibraciones, calor o ruido en la atmósfera, el agua o el suelo, que puedan tener efectos perjudiciales para la salud humana o la calidad del medio ambiente.",
+      "La introducción indirecta, mediante la actividad humana, de sustancias, vibraciones, calor o ruido en la atmósfera, el agua o el suelo, que puedan tener efectos perjudiciales para la salud humana o la calidad del medio ambiente.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 213,
+    "q": "Según el Real Decreto Legislativo 1/2016, de 16 de diciembre, por el que se aprueba el texto refundido de la ley de prevención y control integrados de la contaminación, define \"emisión\" como:",
+    "o": [
+      "La expulsión a la atmósfera, al agua o al suelo de sustancias de forma directa.",
+      "La expulsión a la atmósfera o al agua de sustancias de forma directa de fuentes puntuales o difusas de la instalación.",
+      "La expulsión a la atmósfera o al suelo de sustancias, vibraciones, calor o ruido procedentes de forma directa o indirecta de fuentes puntuales o difusas de la instalación.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 214,
+    "q": "Cuál es la diferencia entre impacto y riesgo ambiental:",
+    "o": [
+      "Impacto ambiental es algo que está sucediendo porque no se pusieron las medidas oportunas en su momento y el riesgo ambiental es lo que puede suceder si no se toman las medidas adecuadas y oportunas para evitar consecuencias nefastas.",
+      "No hay diferencia entre impacto y riesgo ambientales.",
+      "Impacto es la incertidumbre de los resultados y riesgo es el conjunto de consecuencias que origina un impacto.",
+      "El impacto ambiental no tiene relación alguna con el riesgo ambiental."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 215,
+    "q": "Qué tipos de contaminación ambiental existen:",
+    "o": [
+      "Contaminación atmosférica, hídrica, del suelo y acústica.",
+      "Contaminación atmosférica, hídrica y del suelo.",
+      "Contaminación atmosférica, hídrica, del suelo, acústica, lumínica, visual y térmica.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 216,
+    "q": "Las principales causas de la contaminación ambiental son:",
+    "o": [
+      "Generación y mala gestión de la basura.",
+      "Vertidos de químicos en fuentes hídricas y el uso de combustibles fósiles.",
+      "La extracción de minerales y metales y el uso de pesticidas en los cultivos.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 217,
+    "q": "Entre las consecuencias de la contaminación ambiental encontramos:",
+    "o": [
+      "El calentamiento global, la insalubridad del agua y la erosión del suelo.",
+      "La pérdida de biodiversidad y la destrucción de hábitats.",
+      "Las enfermedades respiratorias en los seres vivos.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 218,
+    "q": "Los titulares de las instalaciones en donde se desarrolle alguna de las actividades industriales incluidas en el ámbito de aplicación de esta la ley de prevención y control integrados de la contaminación deberán:",
+    "o": [
+      "Disponer de la autorización ambiental integrada y cumplir las condiciones establecidas en la misma.",
+      "Cumplir las obligaciones de control y suministro de información previstas por la legislación sectorial aplicable y por la propia autorización ambiental integrada.",
+      "Comunicar al órgano competente para otorgar la autorización ambiental integrada cualquier modificación, sustancial o no, que se proponga realizar en la instalación.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 219,
+    "q": "Es una infracción muy grave en materia de prevención y control integrados de la contaminación:",
+    "o": [
+      "Ejercer la actividad con la preceptiva autorización ambiental integrada.",
+      "Incumplir las condiciones establecidas en la autorización ambiental integrada, siempre que se haya producido un daño o deterioro grave para el medio ambiente o se haya puesto en peligro grave la seguridad o salud de las personas.",
+      "Ejercer la actividad incumpliendo las obligaciones fijadas en las normas adicionales de protección que hayan dictado la administración del estado, sin que se haya producido un daño o deterioro grave para el medio ambiente o se haya puesto en peligro grave la seguridad o salud de las personas.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 220,
+    "q": "Es infracción grave en materia de prevención y control integrados de la contaminación:",
+    "o": [
+      "Transmitir la titularidad de la autorización ambiental integrada sin comunicarlo al órgano competente para otorgar la misma.",
+      "No comunicar al órgano competente de la comunidad autónoma las modificaciones realizadas en la instalación, siempre que no revistan el carácter de sustanciales.",
+      "Impedir, retrasar u obstruir la actividad de inspección o control.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 221,
+    "q": "Las infracciones clasificadas como muy graves podrán dar lugar a la imposición de todas o algunas de las siguientes sanciones:",
+    "o": [
+      "Multa desde 200.001 hasta 2.000.000 de euros.",
+      "Clausura definitiva, total o parcial, de las instalaciones.",
+      "Inhabilitación para el ejercicio de la actividad por un período no inferior a un año ni superior a dos.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 222,
+    "q": "Las infracciones clasificadas como graves podrán dar lugar a la imposición de las siguientes sanciones:",
+    "o": [
+      "Multa desde 30.001 hasta 300.000 euros.",
+      "Clausura temporal, total o parcial, de las instalaciones por un período máximo de dos años.",
+      "Inhabilitación para el ejercicio de la actividad por un período máximo de tres años.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 223,
+    "q": "Cuál de los siguientes gases refrigerantes tiene un mayor impacto negativo en el medio ambiente:",
+    "o": [
+      "R-22.",
+      "R-32.",
+      "R-410A.",
+      "R-407C."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 224,
+    "q": "¿Cuál de estas siglas es la fórmula química de un refrigerante prohibido actualmente que daña la capa de ozono?",
+    "o": [
+      "FHC.",
+      "CFC.",
+      "CQC.",
+      "HCFC."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 225,
+    "q": "De los siguientes gases, ¿cuál no provoca el efecto invernadero?",
+    "o": [
+      "Dióxido de Carbono (CO2).",
+      "Óxido Nitroso (N2O).",
+      "Helio (He).",
+      "Metano (CH4)."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 226,
+    "q": "Los tipos de riesgos laborales en el desempeño de las funciones en el puesto de calefactor son:",
+    "o": [
+      "Ergonómicos, higiénicos, psicosociales y de seguridad.",
+      "Ergonómicos y de seguridad.",
+      "Solamente de seguridad.",
+      "Ergonómicos, higiénicos y de seguridad."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 227,
+    "q": "Los riesgos de seguridad se definen como:",
+    "o": [
+      "Posibilidad de sufrir una caída en tu lugar de trabajo.",
+      "Cualquier tipo de accidente mientras utilizas herramientas.",
+      "Cualquier tipo de accidente que puedas sufrir únicamente cuando utilizas máquinas o aparatos.",
+      "La probabilidad de que sufras algún tipo de accidente o daño mientras utilizas herramientas, máquinas o aparatos en tu lugar de trabajo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 228,
+    "q": "Alguno tipos de riesgos de seguridad en el desempeño de las funciones de calefactor:",
+    "o": [
+      "Contacto térmico.",
+      "Caídas de personas al mismo o distinto nivel.",
+      "Caída de objetos en manipulación o desprendidos.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 229,
+    "q": "Los riesgos higiénicos se definen como:",
+    "o": [
+      "Solamente los factores físicos que crean unas condiciones ambientales inadecuadas en tu lugar de trabajo.",
+      "Solamente los factores químicos y biológicos que crean unas condiciones ambientales inadecuadas en tu lugar de trabajo.",
+      "Aquellos factores físicos, químicos y biológicos que crean unas condiciones ambientales inadecuadas en tu lugar de trabajo.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 230,
+    "q": "Alguno tipos de riesgos higiénicos en el desempeño de las funciones de calefactor:",
+    "o": [
+      "Exposición a temperaturas extremas y fuentes de ruido.",
+      "Exposición a radiaciones no ionizantes.",
+      "Exposición a agentes químicos y biológicos.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 231,
+    "q": "El trabajador estaría obligado a informar a su superior si detecta que alguna máquina de trabajo no funciona correctamente:",
+    "o": [
+      "Si, después de finalizar los trabajos.",
+      "Sólo cuando falla la máquina.",
+      "Si, en el momento que detecta el mal funcionamiento.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 232,
+    "q": "¿Cuáles son las vías de entrada de los contaminantes químicos al cuerpo humano?",
+    "o": [
+      "Respiratoria, digestiva y parenteral.",
+      "Respiratoria, dérmica, digestiva y parenteral.",
+      "Respiratoria, dérmica y parenteral.",
+      "Respiratoria y dérmica."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 233,
+    "q": "¿Quién tiene obligaciones en materia de PRL?",
+    "o": [
+      "El empresario.",
+      "Los delegados de prevención.",
+      "Los trabajadores.",
+      "Todas las anteriores son ciertas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 234,
+    "q": "¿Puede un trabajador/a cesar la actividad en caso de riesgo grave?",
+    "o": [
+      "Si.",
+      "No.",
+      "Debe de notificárselo a su superior jerárquico y será este quien tome la decisión.",
+      "Solamente si es fijo en la empresa."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 235,
+    "q": "¿Puede sancionar la empresa al trabajador en caso de incumplimiento en materia de prevención de riesgos?",
+    "o": [
+      "No.",
+      "Solamente si provocó un accidente.",
+      "Si.",
+      "Solo si no llevo los EPIS."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 236,
+    "q": "Los equipos de protección individual deberán utilizarse cuando:",
+    "o": [
+      "Los riesgos se puedan evitar.",
+      "Los riesgos puedan limitarse suficientemente por medios técnicos de protección colectiva o mediante medidas, métodos o procedimientos de organización del trabajo.",
+      "Cuando lo indique únicamente el empresario.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 237,
+    "q": "El empresario deberá garantizar que cada trabajador reciba una formación teórica y práctica, suficiente y adecuada, en materia preventiva:",
+    "o": [
+      "Sólo el momento de su contratación, cualquiera que sea la modalidad o duración de ésta.",
+      "Sólo cuando se produzcan cambios en las funciones que desempeñe.",
+      "En el momento de su contratación, cuando se produzcan cambios en las funciones que desempeñe y cuando se introduzcan nuevas tecnologías o cambios en los equipos de trabajo.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 238,
+    "q": "No se considera un equipo de protección individual:",
+    "o": [
+      "Una banqueta aislante.",
+      "Una pantalla de soldador de mano.",
+      "Unos guantes de protección química.",
+      "Calzado con puntera reforzada."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 239,
+    "q": "No es una obligación del trabajador, en cuanto a los EPI (equipos de protección individual) se refiere:",
+    "o": [
+      "Utilizar y mantener los EPI asignados conforme a las instrucciones recibidas.",
+      "Colocar los EPI en el lugar indicado después de su uso.",
+      "Informar al superior jerárquico de los defectos, daños o anomalías observadas.",
+      "Velar por la correcta utilización de los EPI y disponer de la información pertinente."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 240,
+    "q": "¿Cuál es la función principal de un depósito acumulable en un sistema de calefacción?",
+    "o": [
+      "Almacenar y proporcionar agua caliente.",
+      "Regular la presión del sistema.",
+      "Evitar la corrosión en las tuberías.",
+      "Controlar la temperatura ambiente."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 241,
+    "q": "¿Qué tipo de energía suele utilizarse en los depósitos acumulables para la calefacción en España?",
+    "o": [
+      "Gas natural.",
+      "Energía eólica.",
+      "Energía geotérmica.",
+      "Combustible fósiles."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 242,
+    "q": "¿Cuál de los siguientes materiales es adecuado para la fabricación de depósitos de expansión?",
+    "o": [
+      "Acero inoxidable.",
+      "Plástico PVC.",
+      "Cobre.",
+      "Aluminio."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 243,
+    "q": "¿Cuál es la función principal de un depósito de expansión en un sistema de calefacción?",
+    "o": [
+      "Regular la temperatura del agua.",
+      "Almacenar el combustible.",
+      "Aumentar la presión del sistema.",
+      "Absorber las variaciones de volumen del agua."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 244,
+    "q": "Según la normativa española, ¿cuál es la temperatura máxima permitida en los sistemas de calefacción?",
+    "o": [
+      "50°C.",
+      "60°C.",
+      "70°C.",
+      "80°C."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 245,
+    "q": "¿Cuál es el objetivo de un purgador en un sistema de calefacción?",
+    "o": [
+      "Eliminar el aire acumulado en el sistema.",
+      "Regular la presión del agua.",
+      "Controlar la temperatura ambiente.",
+      "Aumentar la eficiencia del quemador."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 246,
+    "q": "¿Cuál de los siguientes productos se utiliza comúnmente como medio de transferencia de calor en los sistemas de calefacción?",
+    "o": [
+      "Agua.",
+      "Gasolina.",
+      "Aire.",
+      "Petróleo."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 247,
+    "q": "¿Cuál es el propósito de la válvula de seguridad en un sistema de calefacción?",
+    "o": [
+      "Regular el caudal del agua.",
+      "Controlar la temperatura ambiente.",
+      "Evitar la sobrepresión del sistema.",
+      "Reducir el consumo de combustible."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 248,
+    "q": "¿Cuál es el tipo más común de purgador utilizado en instalaciones de calefacción?",
+    "o": [
+      "Purgador manual.",
+      "Purgador automático.",
+      "Purgador termostático.",
+      "Purgador de boya."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 249,
+    "q": "¿Cuál de los siguientes materiales se utiliza comúnmente para las tuberías en instalaciones de calefacción?",
+    "o": [
+      "Cobre.",
+      "Acero inoxidable.",
+      "PVC.",
+      "Aluminio."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 250,
+    "q": "¿Qué se recomienda hacer periódicamente para mantener el rendimiento de un depósito acumulable?",
+    "o": [
+      "Limpiar las tuberías de calefacción.",
+      "Reparar las fugas de agua.",
+      "Eliminar los sedimentos acumulados.",
+      "Reemplazar el quemador del sistema."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 251,
+    "q": "¿Cuál es la función principal de una válvula de llenado en una instalación de calefacción?",
+    "o": [
+      "Controlar la presión del agua.",
+      "Regular el flujo de aire.",
+      "Aumentar la temperatura ambiente.",
+      "Evitar el sobrecalentamiento del sistema."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 252,
+    "q": "¿Qué tipo de energía se utiliza generalmente en las máquinas de producción de frío?",
+    "o": [
+      "Energía nuclear.",
+      "Energía solar.",
+      "Energía térmica.",
+      "Energía eólica."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 253,
+    "q": "¿Cuál de las siguientes máquinas de producción de frío utiliza refrigerantes químicos para su funcionamiento?",
+    "o": [
+      "Enfriadores evaporativos.",
+      "Torres de enfriamiento.",
+      "Refrigeradores de compresión.",
+      "Enfriadores de absorción."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 254,
+    "q": "¿Qué normativa regula la instalación y el funcionamiento de las centrales de frío en España?",
+    "o": [
+      "Ley de energías renovables.",
+      "Código técnico de la edificación.",
+      "Real decreto de instalaciones térmicas en los edificios.",
+      "Norma ISO 9001."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 255,
+    "q": "¿Cuál es la función principal de la conducción en un sistema de refrigeración?",
+    "o": [
+      "Generar frío.",
+      "Distribuir el frío generado.",
+      "Eliminar el calor del sistema.",
+      "Controlar la temperatura ambiente."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 256,
+    "q": "¿Cuál de las siguientes opciones describe mejor a las torres de enfriamiento?",
+    "o": [
+      "Equipos que generan frío mediante compresión de vapor.",
+      "Equipos que distribuyen el frío a través de tuberías.",
+      "Equipos que eliminan calor mediante la evaporación de agua.",
+      "Equipos que controlan la temperatura ambiente."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 257,
+    "q": "¿Cuál de las siguientes afirmaciones sobre la legislación de centrales de frío en España es CORRECTA?",
+    "o": [
+      "No existe legislación específica para las centrales de frío.",
+      "La normativa solo se aplica a las centrales de frío de gran tamaño.",
+      "Todas las centrales de frío deben cumplir con la legislación vigente.",
+      "La legislación solo se aplica a las centrales de frío industriales."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 258,
+    "q": "¿Qué tipo de refrigerante es más comúnmente utilizado en las centrales de frío en España?",
+    "o": [
+      "Amoníaco.",
+      "Dióxido de carbono.",
+      "Hidrofluorocarbonos (HFC).",
+      "Clorofluorocarbonos (CFC)."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 259,
+    "q": "¿Cuál de las siguientes opciones describe mejor la función de los enfriadores evaporativos?",
+    "o": [
+      "Eliminar la humedad del aire.",
+      "Enfriar el aire mediante el uso de agua.",
+      "Generar frío utilizando compresión de vapor.",
+      "Distribuir el frío a través de tuberías."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 260,
+    "q": "¿Cuál es la temperatura mínima a la que puede llegar un sistema de refrigeración en una central de frío?",
+    "o": [
+      "-10°C.",
+      "0°C.",
+      "-20°C.",
+      "-30°C."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 261,
+    "q": "¿Cuál de las siguientes afirmaciones sobre el mantenimiento de las centrales de frío es CORRECTA?",
+    "o": [
+      "No es necesario realizar mantenimiento en las centrales de frío.",
+      "El mantenimiento solo debe ser realizado por personal especializado.",
+      "Cualquier persona puede realizar el mantenimiento de una central de frío.",
+      "El mantenimiento solo debe ser realizado cada cinco años."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 262,
+    "q": "¿Cuál de las siguientes opciones describe mejor el proceso de desescarche en una máquina de producción de frío?",
+    "o": [
+      "Eliminación de residuos del sistema de refrigeración.",
+      "Retirada del hielo acumulado en el evaporador.",
+      "Limpieza de las tuberías de distribución de frío.",
+      "Comprobación de los niveles de refrigerante en el sistema."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 263,
+    "q": "¿Cuál es el principal riesgo asociado al uso de amoníaco como refrigerante en una central de frío?",
+    "o": [
+      "Contaminación del aire.",
+      "Riesgo de incendio.",
+      "Daño a la capa de ozono.",
+      "Pérdida de eficiencia energética."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 264,
+    "q": "¿Cuál de los siguientes factores se asocia con la corrosión del agua?",
+    "o": [
+      "Dureza.",
+      "Salinidad.",
+      "PH.",
+      "Incrustación."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 265,
+    "q": "¿Qué parámetro mide la cantidad de iones de calcio y magnesio en el agua?",
+    "o": [
+      "Dureza.",
+      "Alcalinidad.",
+      "Salinidad.",
+      "PH."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 266,
+    "q": "¿Cuál es el rango de pH recomendado para el agua potable según la normativa española?",
+    "o": [
+      "0-4.",
+      "5-7.",
+      "6,5-9,5.",
+      "11-14."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 267,
+    "q": "¿Qué propiedad del agua se refiere a su capacidad para neutralizar ácidos?",
+    "o": [
+      "Dureza.",
+      "Alcalinidad.",
+      "Salinidad.",
+      "Incrustación."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 268,
+    "q": "¿Cuál de los siguientes factores se relaciona con la presencia de sales en el agua?",
+    "o": [
+      "Dureza.",
+      "Alcalinidad.",
+      "Salinidad.",
+      "PH."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 269,
+    "q": "¿Cuál de los siguientes tratamientos se utiliza para eliminar los gases disueltos en el agua?",
+    "o": [
+      "Cloración.",
+      "Hipercloración.",
+      "Descalcificación.",
+      "Desmineralización."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 270,
+    "q": "¿Qué fenómeno se produce cuando los minerales contenidos en el agua se depositan en las superficies de los conductos?",
+    "o": [
+      "Corrosión.",
+      "Incrustación.",
+      "Agresividad.",
+      "Desalinización."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 271,
+    "q": "¿Cuál de los siguientes tratamientos se utiliza para desinfectar el agua y eliminar microorganismos patógenos?",
+    "o": [
+      "Cloración.",
+      "Hipercloración.",
+      "Descalcificación.",
+      "Desmineralización."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 272,
+    "q": "¿Qué enfermedad puede transmitirse a través del agua contaminada por la bacteria Legionella?",
+    "o": [
+      "Hepatitis.",
+      "Gripe.",
+      "Legionelosis.",
+      "Tuberculosis."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 273,
+    "q": "¿Cuál de las siguientes medidas preventivas es recomendada para controlar la proliferación de Legionella en instalaciones de agua?",
+    "o": [
+      "Implementación de un programa de gestión de riesgos y control de Legionella.",
+      "Evitar el uso de desinfectantes.",
+      "Realizar análisis de dureza periódicos.",
+      "Limpiar los conductos con ácido sulfúrico."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 274,
+    "q": "¿Qué tratamiento se utiliza para reducir la concentración de minerales que causan incrustaciones en los equipos?",
+    "o": [
+      "Cloración.",
+      "Hipercloración.",
+      "Descalcificación.",
+      "Desmineralización."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 275,
+    "q": "¿Qué proceso se utiliza para eliminar los minerales disueltos en el agua y obtener agua desionizada?",
+    "o": [
+      "Cloración.",
+      "Hipercloración.",
+      "Descalcificación.",
+      "Desmineralización."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 276,
+    "q": "¿Cuál es el objetivo principal de la normativa española sobre refrigerantes?",
+    "o": [
+      "Facilitar la importación de refrigerantes.",
+      "Reducir la emisión de gases de efecto invernadero.",
+      "Promover el uso de refrigerantes tóxicos.",
+      "Establecer restricciones en la venta de refrigerantes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 277,
+    "q": "¿Cuál es el propósito del almacenamiento adecuado de los refrigerantes?",
+    "o": [
+      "Evitar el robo de refrigerantes.",
+      "Reducir el riesgo de fugas y contaminación ambiental.",
+      "Ahorrar espacio en los almacenes.",
+      "Facilitar el acceso a los refrigerantes más utilizados."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 278,
+    "q": "¿Cuál de las siguientes afirmaciones es CORRECTA sobre el almacenamiento de refrigerantes en España?",
+    "o": [
+      "Los refrigerantes pueden almacenarse en cualquier tipo de contenedor.",
+      "Los refrigerantes deben almacenarse en áreas bien ventiladas.",
+      "No es necesario etiquetar los recipientes de almacenamiento de refrigerantes.",
+      "No existen requisitos específicos para el almacenamiento de refrigerantes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 279,
+    "q": "¿Cuál es el procedimiento adecuado para la recuperación de refrigerantes en España?",
+    "o": [
+      "Liberar los refrigerantes directamente al medio ambiente.",
+      "Enviar los refrigerantes a un vertedero autorizado.",
+      "Realizar la recuperación por personal no cualificado.",
+      "Utilizar equipos y técnicas adecuadas para la recuperación."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 280,
+    "q": "¿Qué organismo se encarga de la certificación de empresas para la recuperación de refrigerantes en España?",
+    "o": [
+      "Agencia Española de Consumo, Seguridad Alimentaria y Nutrición (AECOSAN).",
+      "Ministerio de Medio Ambiente y Cambio Climático.",
+      "Agencia Española de Protección de Datos (AEPD).",
+      "Agencia Española de Medio Ambiente y Agua (MAGRAMA)"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 281,
+    "q": "¿Cuál es el propósito principal del reciclaje de refrigerantes?",
+    "o": [
+      "Reducir la demanda de nuevos refrigerantes.",
+      "Aumentar la emisión de gases de efecto invernadero.",
+      "Facilitar la importación de refrigerantes.",
+      "Evitar la necesidad de recuperación de refrigerantes."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 282,
+    "q": "¿Cuál es el destino adecuado para los refrigerantes recuperados en España?",
+    "o": [
+      "Venta en el mercado secundario sin procesamiento adicional.",
+      "Almacenamiento indefinido en instalaciones no especializadas.",
+      "Envío a instalaciones de tratamiento autorizadas para su regeneración o destrucción.",
+      "Liberación directa al medio ambiente sin ningún tratamiento."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 283,
+    "q": "¿Cuál es la normativa que regula la manipulación de refrigerantes en España?",
+    "o": [
+      "Normativa Ambiental de la Unión Europea.",
+      "Real Decreto 115/2017 de Manipulación de Sustancias Peligrosas.",
+      "Reglamento Europeo de Seguridad en el Manejo de Refrigerantes.",
+      "Reglamento Delegado (UE) 2015/2067 sobre gases fluorados."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 284,
+    "q": "¿Cuál es el documento obligatorio para la gestión de residuos de aparatos de refrigeración y climatización en España?",
+    "o": [
+      "Informe de impacto ambiental.",
+      "Certificado de manipulador de refrigerantes.",
+      "Documento de aceptación de residuos (DAR).",
+      "Certificado de seguridad industrial."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 285,
+    "q": "¿Cuál es el propósito principal de la etiqueta de identificación en los equipos de refrigeración?",
+    "o": [
+      "Indicar el precio del equipo.",
+      "Mostrar la marca y el modelo del equipo.",
+      "Identificar el tipo y cantidad de refrigerante utilizado.",
+      "Indicar las horas de funcionamiento del equipo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 286,
+    "q": "¿Cuál de las siguientes acciones es necesaria para garantizar la trazabilidad de los refrigerantes?",
+    "o": [
+      "Etiquetar correctamente los equipos de refrigeración.",
+      "Enviar los refrigerantes a vertederos autorizados.",
+      "Realizar el mantenimiento de los equipos con regularidad.",
+      "Registrar las operaciones de recuperación y recarga de refrigerantes."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 287,
+    "q": "¿Cuál de las siguientes afirmaciones es CORRECTA sobre la manipulación de refrigerantes en España?",
+    "o": [
+      "No se requiere formación específica para manipular refrigerantes.",
+      "Solo se requiere formación para manipular refrigerantes inflamables.",
+      "La formación en manipulación de refrigerantes es obligatoria para todos los operarios.",
+      "La formación en manipulación de refrigerantes solo es obligatoria para los técnicos de mantenimiento."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 288,
+    "q": "¿Cuál es el propósito principal de una unidad de tratamiento de aire (UTA)?",
+    "o": [
+      "Generar electricidad.",
+      "Filtrar el agua.",
+      "Acondicionar y distribuir el aire en un espacio interior.",
+      "Regular la temperatura exterior."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 289,
+    "q": "¿Qué función desempeñan los climatizadores en una UTA?",
+    "o": [
+      "Calentar el aire.",
+      "Enfriar y deshumidificar el aire.",
+      "Distribuir el agua.",
+      "Regular el flujo de gas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 290,
+    "q": "¿Cuál es uno de los principios fundamentales de funcionamiento de una UTA?",
+    "o": [
+      "Generar electricidad a partir del aire.",
+      "Tratar el aire para mantenerlo limpio y a la temperatura adecuada.",
+      "Eliminar por completo la humedad del aire.",
+      "Reducir el oxígeno en el aire."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 291,
+    "q": "¿Cuál es una parte esencial de una UTA para filtrar el aire?",
+    "o": [
+      "Filtros de aire.",
+      "Paneles solares.",
+      "Bomba de calor.",
+      "Batería de agua."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 292,
+    "q": "¿Qué elemento constituyente de una UTA se encarga de la distribución del aire a través de un edificio?",
+    "o": [
+      "Filtros de aire.",
+      "Climatizador.",
+      "Difusor.",
+      "Compresor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 293,
+    "q": "¿Cuál es el propósito de los conductos en un sistema de tratamiento de aire?",
+    "o": [
+      "Regular la temperatura exterior.",
+      "Filtrar el aire.",
+      "Distribuir y transportar el aire a diferentes áreas del edificio.",
+      "Controlar la humedad del aire."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 294,
+    "q": "¿Qué componente se utiliza comúnmente en la entrada de aire a una UTA para evitar la entrada de partículas grandes?",
+    "o": [
+      "Difusor.",
+      "Rejilla.",
+      "Climatizador.",
+      "Filtro de aire."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 295,
+    "q": "¿Qué tipo de componente se utiliza para direccionar el flujo de aire en una UTA hacia áreas específicas?",
+    "o": [
+      "Difusor.",
+      "Rejilla.",
+      "Compresor.",
+      "Climatizador."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 296,
+    "q": "¿Qué proceso se utiliza para mantener el aire en condiciones óptimas dentro de una UTA?",
+    "o": [
+      "Evaporación del agua.",
+      "Electrocutar el aire.",
+      "Congelar el aire.",
+      "Comprimir el aire."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 297,
+    "q": "¿Qué función realiza la filtración del aire en una UTA?",
+    "o": [
+      "Eliminar partículas y contaminantes del aire.",
+      "Enfriar el aire.",
+      "Controlar la humedad.",
+      "Generar electricidad."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 298,
+    "q": "¿Cuál es el propósito principal de las rejillas en una UTA?",
+    "o": [
+      "Filtrar el agua.",
+      "Distribuir el aire de manera uniforme en un espacio.",
+      "Calentar el aire.",
+      "Eliminar la humedad del aire."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 299,
+    "q": "¿Qué componente esencial se utiliza para eliminar la humedad del aire en una UTA?",
+    "o": [
+      "Compresor.",
+      "Bomba de calor.",
+      "Climatizador.",
+      "Filtros de aire."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 300,
+    "q": "¿Cuál es el objetivo principal de los difusores en un sistema de tratamiento de aire?",
+    "o": [
+      "Enfriar el aire.",
+      "Filtrar el agua.",
+      "Distribuir el aire de manera uniforme y silenciosa.",
+      "Generar electricidad."
+    ],
+    "a": 2
+  }
+]

@@ -1,0 +1,3280 @@
+[
+  {
+    "numero": 1,
+    "q": "¿Qué es una intranet?",
+    "o": [
+      "Una red de computadoras que conecta diferentes empresas.",
+      "Una red de computadoras que conecta diferentes sucursales de la misma empresa.",
+      "Una red de computadoras que conecta diferentes países.",
+      "Una red que da acceso a Internet."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 2,
+    "q": "¿Cuál de las siguientes afirmaciones sobre Internet es correcta?",
+    "o": [
+      "Internet se basa en una infraestructura física centralizada.",
+      "Internet permite la comunicación solo entre computadoras de una misma red local.",
+      "Internet es una red mundial de computadoras interconectadas.",
+      "Internet permite el acceso a los recursos de red locales de una empresa."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 3,
+    "q": "¿Qué protocolo se utiliza para enviar y recibir correos electrónicos?",
+    "o": [
+      "SMTP",
+      "FTP",
+      "HTTP",
+      "SSH"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 4,
+    "q": "¿Qué significa la sigla FTP en informática?",
+    "o": [
+      "File Transfer Protocol.",
+      "File Tracking Process.",
+      "File Testing Program.",
+      "Fast Transfer Protocol."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 5,
+    "q": "¿Cuál de las siguientes opciones es un servicio de correo electrónico?",
+    "o": [
+      "Word",
+      "Excel",
+      "Gmail",
+      "Access"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 6,
+    "q": "¿Qué función tiene un servidor DNS en Internet?",
+    "o": [
+      "Controlar el acceso a los sitios web.",
+      "Traducir nombres de dominio a direcciones IP.",
+      "Enviar correos electrónicos.",
+      "Sincronizar fecha y hora entre diferentes sistemas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 7,
+    "q": "¿Cuál de las siguientes opciones es un navegador web?",
+    "o": [
+      "Word.",
+      "Excel.",
+      "Chrome.",
+      "Netflix."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 8,
+    "q": "¿Qué es un hipervínculo?",
+    "o": [
+      "Un archivo adjunto en un correo electrónico.",
+      "Un enlace que permite navegar entre páginas web.",
+      "Una imagen en un documento de texto.",
+      "Un atajo de teclado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 9,
+    "q": "¿Cuál de los siguientes protocolos se utiliza para acceder a páginas web?",
+    "o": [
+      "HTML.",
+      "HTTP.",
+      "FTP .",
+      "SMTP."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 10,
+    "q": "¿Qué significa la sigla URL en informática?",
+    "o": [
+      "Uniform Resource Locator.",
+      "Universal Routing Label.",
+      "User Registration Language.",
+      "User Resource Label."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 11,
+    "q": "¿Cuál de las siguientes opciones es un cliente de correo electrónico?",
+    "o": [
+      "Outlook.",
+      "Photoshop.",
+      "PowerPoint.",
+      "Paint."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 12,
+    "q": "¿ En cual de los siguientes prefijos el coste integro es asumido por el propietario de la línea?.",
+    "o": [
+      "700.",
+      "800.",
+      "500.",
+      "600."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 13,
+    "q": "La tarificación la realiza:",
+    "o": [
+      "El propio teléfono.",
+      "La centralita.",
+      "El operador telefónico.",
+      "Ninguno de los anteriores."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 14,
+    "q": "Las instalaciones individuales de tarificación sirven para:",
+    "o": [
+      "Controlar el consumo telefónico a nivel privado.",
+      "Tarificar las llamadas nacionales.",
+      "Tarificar las llamadas internacionales.",
+      "Controlar las llamadas entre fijos y móviles."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 15,
+    "q": "El precio para llamar a la línea 905 es de :",
+    "o": [
+      "Entre 0,15 euros y 0,60 euros por minuto.",
+      "Entre 0,07 euros y 0,60 euros por minuto.",
+      "Entre 0,04 euros y 0,62 euros por minuto.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 16,
+    "q": "El prefijo 00800 se utiliza para:",
+    "o": [
+      "Llamada de coste compartido.",
+      "Llamada internacional Europea Gratuita.",
+      "Llamada a cobreo revertido automáticos.",
+      "Llamadas a servicios públicos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 17,
+    "q": "El prefijo conocido como numero universal es el:",
+    "o": [
+      "800.",
+      "901.",
+      "902.",
+      "905."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 18,
+    "q": "De norma general, el coste de una llamada telefónica al 902 lo asume:",
+    "o": [
+      "El que acepta la llamada.",
+      "El que realiza la llamada.",
+      "Indistintamente por elección.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 19,
+    "q": "El servicio de información internacional se obtiene llamando al:",
+    "o": [
+      "205",
+      "002",
+      "005",
+      "025"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 20,
+    "q": "Cuando realizamos una llamada internacional a través a través del servicio automático debemos:",
+    "o": [
+      "Marcar 00, después del indicativo del país y por último el número que deseamos precedido del indicativo de la localidad.",
+      "Marcar el indicativo del País, después el 00 y por último el número que deseamos.",
+      "Marcar 00, después el número que deseamos precedido del indicativo de la localidad, y por último el indicativo del país.",
+      "Marcar el indicativo del país precedido del número que deseamos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 21,
+    "q": "Las redes internacionales pueden ser:",
+    "o": [
+      "Submarinas y Terrestres.",
+      "Terrestres y Vía satélite.",
+      "Vía satélite y submarinas.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 22,
+    "q": "En función de su distribución geográfica, podemos distinguir entre redes:",
+    "o": [
+      "Urbanas.",
+      "Interurbanas.",
+      "Internacionales.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 23,
+    "q": "La tensión o señal que nos entrega el micrófono sin que exista ningún sonido incidiendo sobre él es:",
+    "o": [
+      "El ruido de fondo.",
+      "La gama dinámica.",
+      "La sensibilidad.",
+      "La fidelidad"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 24,
+    "q": "Son micrófonos por presión de zona que producen una vibración como las pastillas de una guitarra eléctrica, los micrófonos:",
+    "o": [
+      "Cerámicos.",
+      "De carbón.",
+      "PZM.",
+      "Electroestático."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 25,
+    "q": "El sonido audible tiene un espectro que se encuentra entre:",
+    "o": [
+      "Los 0Hz y 10.000 Hz (10KHz).",
+      "Los 10 Hz y 10.000Hz (10KHz).",
+      "Los 20 Hz y 20.000 Hz (20KHz).",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 26,
+    "q": "Las características del sonido que percibe el ser humano se distinguen en:",
+    "o": [
+      "Nivel de intensidad y sonido audible.",
+      "Nivel de intensidad y tono de timbre",
+      "Sonido audible, timbre.",
+      "Nivel de intensidad, tono y timbre."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 27,
+    "q": "Capta el sonido por las dos caras los micrófonos:",
+    "o": [
+      "De presión.",
+      "Gradiante de presión.",
+      "Parabólicos.",
+      "De cañón."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 29,
+    "q": "Los altavoces que se basan en una placa cargada eléctricamente que ejerce de diafragma y se mueve por la fuera electrostática que se produce al virar la carga de las dos placas entre las que se encuentra, son los:",
+    "o": [
+      "Electrodinámicos.",
+      "Dinámicos.",
+      "Piezoeléctricos.",
+      "Electroestáticos"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 30,
+    "q": "Aquellos amplificadores que reciben una pequeña alimentación constante, independiente de las entradas, en suma a laque será producida en función de la señal, son de clase:",
+    "o": [
+      "AC.",
+      "BC.",
+      "CA.",
+      "AB."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 31,
+    "q": "Los micrófonos de cañón:",
+    "o": [
+      "Concentran todas las ondas y las manda al micrófono o cápsula captora.",
+      "Tienen gran direccionalidad.",
+      "Tienen la captación de sonido en forma de 8.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 32,
+    "q": "Los micrófonos parabólicos son:",
+    "o": [
+      "Bidireccionales.",
+      "Omnidireccionales.",
+      "Unidireccionales.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 33,
+    "q": "Los micrófonos de presión se caracterizan por:",
+    "o": [
+      "Su membrana o diafragma se encuentra en una cavidad cerrada.",
+      "Capta el sonido por las dos caras.",
+      "Ser unidireccionales.",
+      "Tener gran direccionalidad."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 34,
+    "q": "¿Los usuarios sin derecho a la asistencia sanitaria podrán acceder a los servicios sanitarios?",
+    "o": [
+      "Sí, como pacientes privados.",
+      "Sí.",
+      "No.",
+      "Nunca."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 35,
+    "q": "¿Quiénes serán los titulares de la Tarjeta Sanitaria Canaria?",
+    "o": [
+      "Los residentes empadronados en cualquier municipio de las islas y acrediten derecho a la asistencia sanitaria.",
+      "Los residentes empadronados en cualquier comunidad autónoma y acrediten derecho a la asistencia sanitaria.",
+      "Los que acrediten derecho a la asistencia sanitaria.",
+      "Los residentes en cualquier municipio de las Islas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 36,
+    "q": "El documento de inclusión temporal expedido por el S.C.S. será expedido a solicitud de:",
+    "o": [
+      "Oficio.",
+      "Oficio o a instancias del interesado.",
+      "A instancias del interesado.",
+      "Por el I.N.S.S"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 38,
+    "q": "La tarjeta sanitaria individual es el documento mediante el que, como regla general, se facilita el acceso de la población a :",
+    "o": [
+      "Las prestaciones de la atención sanitaria que proporciona el Sistema Nacional de Salud.",
+      "A la atención en los centros solo Atención Primaria.",
+      "A la atención en los centros solo de Atención Especializada.",
+      "Solo a la receta electrónica."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 39,
+    "q": "¿Quién puede solicitar la A/A en la tarjeta sanitaria individual?",
+    "o": [
+      "Cualquier paciente que pertenezca al Sistema Nacional de Salud.",
+      "Pacientes que, en términos generales, presentan situaciones de mayor vulnerabilidad .",
+      "Cualquier paciente que pertenezca al Servicio Canario de Salud.",
+      "Solo se emite de oficio por el Servicio Canario de Salud."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 40,
+    "q": "¿Cuál es el organismo competente para la expedición de la Tarjeta Sanitaria Canaria?",
+    "o": [
+      "La Consejería de Sanidad.",
+      "El Ministerio de Sanidad.",
+      "El Servicio Canario de Salud.",
+      "Los Centros de Salud."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 41,
+    "q": "¿Quiénes podrán ser incluidos en el documento de inclusión temporal?",
+    "o": [
+      "Cualquier extranjero que llegue a Canarias.",
+      "Embarazadas y menores de 18 años extranjeros no residentes.",
+      "Ciudadanos que tengan Mutua o seguro privados.",
+      "Nadie puede ser incluido sin ser de la CCAA de canarias."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 42,
+    "q": "La Ley Orgánica 15/1999, de Protección de Datos de Carácter Personal (en adelante LOPDCP) tiene por objeto garantizar y proteger, en lo que concierne al tratamiento de los datos personales:",
+    "o": [
+      "Las libertades públicas de las personas físicas.",
+      "Los derechos fundamentales de las personas físicas y jurídicas.",
+      "Las libertades públicas y los derechos fundamentales de las personas físicas y jurídicas .",
+      "Las libertades públicas y los derechos fundamentales de las personas física."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 43,
+    "q": "A los efectos de la LOPDCP se entenderá por \"Afectado o interesado\":",
+    "o": [
+      "Persona física o jurídica titular de los datos que sean objeto del tratamiento.",
+      "Persona física titular de los datos personales .",
+      "Persona física titular de los datos que sean objeto del tratamiento.",
+      "Persona física o jurídica titular de los datos personales."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 44,
+    "q": "El ámbito especial de protección de la LOPDCP es:",
+    "o": [
+      "El honor de las personas físicas.",
+      "El honor de las personas físicas y jurídicas.",
+      "El honor e intimidad personal de las personas físicas.",
+      "El honor e intimidad personal y familiar de las personas física."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 45,
+    "q": "Cuando el responsable del tratamiento de datos personales no esté establecido en el territorio de la Unión Europea y utilice en el tratamiento de datos medios situados en territorio español, deberá designar (salvo que tales medios se utilicen con fines de trámite):",
+    "o": [
+      "Un delegado.",
+      "Un representante en España.",
+      "Un representante internacional.",
+      "Un delegado en España."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 46,
+    "q": "Cuando los datos de carácter personal no hayan sido recabados del interesado, éste deberá ser informado de forma expresa, precisa e inequívoca:",
+    "o": [
+      "Por el responsable del fichero.",
+      "Por el representante del responsable del fichero.",
+      "Por el responsable del fichero o su representante.",
+      "Por el responsable de la recogida de datos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 47,
+    "q": "A los efectos de la LOPDCP se entenderá por \"Datos de carácter personal\":",
+    "o": [
+      "Cualquier información concerniente a personas físicas.",
+      "Cualquier información concerniente a personas físicas o jurídicas.",
+      "Cualquier información concerniente a personas físicas identificadas.",
+      "Cualquier información concerniente a personas físicas identificadas o identificables."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 48,
+    "q": "El régimen de protección de los datos de carácter personal que se establece en la LOPDCP no será de aplicación a los ficheros mantenidos por:",
+    "o": [
+      "Personas físicas en el ejercicio de cualquier actividad.",
+      "Personas físicas en el ejercicio de actividades exclusivamente personales.",
+      "Personas físicas o jurídicas en el ejercicio de actividades exclusivamente personales o domésticas.",
+      "Personas físicas en el ejercicio de actividades exclusivamente personales o domésticas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 49,
+    "q": "A los efectos de la LOPDCP se entenderá por \"Fichero\":",
+    "o": [
+      "Todo conjunto organizado de datos de carácter personal.",
+      "Todo conjunto organizado de datos de carácter personal, cualquiera que fuere la forma de su creación y acceso.",
+      "Todo conjunto organizado de datos de carácter personal, cualquiera que fuere la modalidad de su creación, organización y acceso.",
+      "Todo conjunto organizado de datos de carácter personal, cualquiera que fuere la forma o modalidad de su creación, almacenamiento, organización y acceso."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 50,
+    "q": "A los efectos de la LOPDCP se entenderá por \"Tratamiento de datos\":",
+    "o": [
+      "Operaciones y procedimientos técnicos de carácter automatizado o no, que permitan la recogida, grabación, conservación, elaboración, modificación, bloqueo y cancelación, así como las cesiones de datos que resulten de comunicaciones, consultas, interconexiones y transferencias.",
+      "Operaciones y procedimientos informáticos de carácter automatizado o no, que permitan la recogida, grabación, conservación, elaboración, distribución, modificación, bloqueo y cancelación, así como las cesiones de datos que resulten de comunicaciones, consultas, interconexiones y transferencias.",
+      "Operaciones y procedimientos técnicos de carácter informatizado o no, que permitan la recogida, grabación, conservación, transformación, elaboración, modificación, bloqueo y cancelación, así como las cesiones de datos que resulten de comunicaciones, consultas, interconexiones y transferencias.",
+      "Operaciones y procedimientos técnicos de carácter automatizado o no, que no permitan la recogida, grabación, conservación, elaboración, modificación, bloqueo y cancelación, así como las cesiones de datos que resulten de comunicaciones, consultas, interconexiones y transferencia."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 51,
+    "q": "A los efectos de la LOPDCP se entenderá por \"Responsable del fichero o tratamiento\":",
+    "o": [
+      "Persona de naturaleza privada u órgano administrativo, que decida sobre la finalidad y uso del tratamiento.",
+      "Persona física o jurídica, de naturaleza pública o privada, que decida sobre el contenido y uso del tratamiento.",
+      "Persona física o jurídica, de naturaleza pública o privada, u órgano administrativo, que decida sobre la finalidad, contenido y uso del tratamiento.",
+      "Persona de naturaleza pública o privada, u órgano administrativo, que decida sobre la finalidad, contenido y uso del tratamiento."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 52,
+    "q": "A los efectos de la LOPDCP se entenderá por \"Procedimiento de disociación\":",
+    "o": [
+      "Todo tratamiento de datos personales de modo que la información que se obtenga pueda asociarse a persona identificada.",
+      "Todo tratamiento de datos personales de modo que la información que se obtenga no pueda asociarse a persona física o jurídica alguna.",
+      "Todo tratamiento de datos personales de modo que la información que se obtenga no pueda asociarse a persona identificada o identificable.",
+      "Todo tratamiento de datos personales de modo que la información que se obtenga pueda asociarse a persona identificada o identificable."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 53,
+    "q": "¿Qué significa O.D.D.U.S?",
+    "o": [
+      "Oficina Canaria de defensa del usuario consumidor.",
+      "Oficina Canaria de defensa de los Derechos de los Usuarios Sanitarios.",
+      "Oficina Canaria de defensa del medio Ambiente",
+      "Oficina canaria de defensa de los derechos de los niños."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 54,
+    "q": "La ODDUS es la unidad responsable del cumplimiento con efectividad del régimen de los derechos y deberes reconocidos a los usuarios del Sistema Canario de la Salud entre ellos :",
+    "o": [
+      "Solo a tramitar y resolver reclamaciones y solicitudes.",
+      "Atender, tramitar y resolver las reclamaciones, solicitudes, iniciativas y sugerencias de los usuarios sanitarios.",
+      "Solo a mediar entre la administración y usuarios con las reclamaciones.",
+      "Solo tramita solicitudes, sugerencias e iniciativas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 55,
+    "q": "¿Quién nombra al jefe de la O.D.D.US?",
+    "o": [
+      "El Presidente del Gobierno de Canarias.",
+      "Los Consejos de Salud.",
+      "El Ministro de Sanidad.",
+      "El Consejero de sanidad del Gobierno de Canarias."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 56,
+    "q": "La contestación de una reclamación deber ser como máximo en:",
+    "o": [
+      "Un mes.",
+      "Dos meses.",
+      "Tres meses.",
+      "Cuatro meses."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 57,
+    "q": "¿Cuál es el plazo para la resolución de las solicitudes?",
+    "o": [
+      "Un mes.",
+      "Dos mes.",
+      "Tres meses.",
+      "Cuatro meses."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 58,
+    "q": "¿Qué son las Sugerencias?",
+    "o": [
+      "La capacidad que tienen los usuarios para informar de como mejorar los servicios.",
+      "Las comunicaciones de ideas concretas proporcionadas por los usuarios para la mejora de los servicios.",
+      "Ideas de los usuarios para llevarlas a los Consejos de Salud de Zona.",
+      "Un grupo de ideas donde se reúnen usuarios para la mejora de ciertos servicios."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 59,
+    "q": "La posibilidad del usuario de efectuar discrepancia hacia la contestación a una reclamación o solicitud ,ante el titular del órgano del que dependa la Oficina se harán dentro de:",
+    "o": [
+      "El mes siguiente a su notificación.",
+      "A los dos meses siguientes de la notificación.",
+      "A los tres meses siguientes de la notificación.",
+      "No cabe esa posibilidad."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 60,
+    "q": "La contestación de las reclamaciones y las respuestas de las solicitudes ,iniciativas y sugerencias planteadas por los usuarios del Servicio Canario de Salud a través de la O.D.D.U.S que le correspondan en virtud de normativa especifica ,será función de:",
+    "o": [
+      "El Consejero/a de Sanidad.",
+      "El Director/a del Servicio Canario de salud.",
+      "La Secretaría General Técnica de la Consejería de Sanidad.",
+      "El Director de área del Servicio Canario de Salud."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 61,
+    "q": "La Carta de Derechos y Deberes de los pacientes y usuarios sanitarios se regula por la Consejería de Sanidad en:",
+    "o": [
+      "La Orden del 23 de Febrero 2009.",
+      "La Orden del 20 de Noviembre 1999.",
+      "La Orden del 28 de Febrero de 2005.",
+      "La Orden del 30 de Enero 2010."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 62,
+    "q": "¿A quién corresponde la elaboración de las propuestas de contestación de las reclamaciones y solicitudes?",
+    "o": [
+      "Al Director Gerente del Centro Sanitario.",
+      "Al Director del Área de Salud.",
+      "Al Consejero de Sanidad.",
+      "Al Jefe de la Oficina de la O.D.D.U.S."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 63,
+    "q": "¿Qué es el correo electrónico?",
+    "o": [
+      "Una red social.",
+      "Un servicio de mensajería instantánea.",
+      "Un sistema de envío y recepción de mensajes digitales.",
+      "Una plataforma de streaming."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 64,
+    "q": "¿Qué es un antivirus?",
+    "o": [
+      "Un programa para eliminar virus de una computadora.",
+      "Un servicio de almacenamiento en la nube.",
+      "Una aplicación de edición de imágenes.",
+      "Una suite ofimática."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 65,
+    "q": "¿Cuál de las siguientes opciones es un motor de búsqueda en Internet?",
+    "o": [
+      "Google.",
+      "Photoshop.",
+      "Excel.",
+      "Thunderbird."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 66,
+    "q": "¿Cuál es el número de urgencias sanitarias del Servicio Canario de Salud?",
+    "o": [
+      "012.",
+      "092.",
+      "112.",
+      "061."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 67,
+    "q": "El margen desde el sonido más bajo hasta el más alto, que puede captar un micrófono es:",
+    "o": [
+      "La gama dinámica.",
+      "El ruido de fondo.",
+      "La fidelidad.",
+      "La sensibilidad."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 68,
+    "q": "A los efectos de la LOPDCP se entenderá por \"Cesión o comunicación de datos\":",
+    "o": [
+      "Toda revelación de datos realizada a una persona distinta del interesado.",
+      "Toda revelación de datos realizada mediante sistemas informáticos.",
+      "Toda revelación de datos realizada a una persona distinta del interesado, con o su consentimiento.",
+      "Toda revelación de datos realizada a terceras personas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 69,
+    "q": "Los datos de carácter personal sólo se podrán recoger para su tratamiento, en relación con el ámbito y las finalidades determinadas, explícitas y legítimas para la que se hayan obtenido sean:",
+    "o": [
+      "Adecuados.",
+      "Adecuados, convenientes y mínimos .",
+      "Adecuados, pertinentes y no excesivos.",
+      "Exactos, corroborables y no excesivos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 70,
+    "q": "Reglamentariamente se determinará el procedimiento por el que, por excepción, se decida el mantenimiento integro de determinados datos, atendidos:",
+    "o": [
+      "Los valores que tengan de acuerdo con la legislación específica.",
+      "Los valores históricos de acuerdo con la legislación específica .",
+      "Los valores históricos, estadísticos o científicos de acuerdo con la legislación específica.",
+      "Los valores históricos, estadísticos, académicos o científicos de acuerdo con la legislación específica."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 71,
+    "q": "El IRIS es:",
+    "o": [
+      "Un servicio de comunicaciones de empresa prestado por Telefónica.",
+      "Un servicio de asistencia.",
+      "Una línea multiservicio de Telefónica.",
+      "Un servicio de telefonía móvil."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 72,
+    "q": "El prefijo utilizado para servicio de llamadas masivo o televoto, muy utilizado para conocer la opinión de la audiencia de los diferentes medios de comunicación, sobre temas de actualidad, es el :",
+    "o": [
+      "905.",
+      "704.",
+      "705.",
+      "908."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 73,
+    "q": "Distinguiremos en la guía telefónica los organismos o dependencias que cuentan con centralita porque:",
+    "o": [
+      "Se coloca un asterisco (*) detrás del número de teléfono.",
+      "El número de teléfono va precedido del símbolo D.",
+      "Se antepone un asterisco (*) delante del número de teléfono.",
+      "Delante del número de teléfono se se antepone (C)."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 74,
+    "q": "Se resuelven cuestiones relativas a impuesto y se facilita información de la declaración de la renta en el 012, a través del área de:",
+    "o": [
+      "Empleo.",
+      "Educación .",
+      "Tributos.",
+      "Familia."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 75,
+    "q": "El teléfono 112, ¿ en cual de los siguientes idiomas atiende?",
+    "o": [
+      "Español.",
+      "Inglés.",
+      "Alemán.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 76,
+    "q": "Proporciona información sobre profesionales y empresas que se dedican a una actividad determinada:",
+    "o": [
+      "Las páginas blancas.",
+      "Las guías electrónicas.",
+      "Las paginas amarillas.",
+      "Las paginas blancas electrónicas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 77,
+    "q": "Haciendo referencia a las páginas blancas, señala la opción correcta:",
+    "o": [
+      "El cliente cuyo número de teléfono esté precedido por la letra Z, prohíbe el uso de sus datos para fines de publicidad o prospección comercial.",
+      "Los clientes que dispongan de teléfono de texto y tengan Terminal videotex, aparecerán con una F antepuesta al número de teléfono.",
+      "Si es cliente del servicio de Telefax, procederá al número la letra V.",
+      "Los clientes que dispongan de teléfono de texto diferente a un Terminal videotex, aparecerán con una S antepuesta al número de teléfono."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 78,
+    "q": "Modifica el Reglamento sobre las condiciones para la prestación de servicios de comunicaciones electrónicas, el servicio universal y la protección de los usuarios, el Real Decreto:",
+    "o": [
+      "424/2011 de 15 de abril.",
+      "726/2011 de 20 de mayo.",
+      "725/2009, de 15 de abril.",
+      "424/2005, de 15de abril."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 79,
+    "q": "El prefijo de acceso a Internet, en el que no factura el operador de acceso, es el:",
+    "o": [
+      "908.",
+      "909.",
+      "902.",
+      "901."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 80,
+    "q": "En cada ejemplar de las guías telefónicas en las hojas iniciales se facilitará (señalar la falsa):",
+    "o": [
+      "Las direcciones postales y números telefónicos de los servicio públicos en materia de atención de urgencias.",
+      "Instrucciones que indiquen como acceder y hacer uso de las guía telefónicas y del servicio telefónico disponible al publico.",
+      "Fecha completa de edición y actualización, así como nombre y dirección del editor.",
+      "Los datos estarán recogidos en un tipo de letra claro y de fácil lectura."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 81,
+    "q": "La Guía 11888 ofrece los servicio:",
+    "o": [
+      "Farmacias de guardia próximas a tu domicilio.",
+      "Resultados de la quiniela.",
+      "Cartelera de cine para el próximo viernes.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 82,
+    "q": "La instalación de megafonía se utiliza en las siguiente aplicaciones:",
+    "o": [
+      "Salas de conferencias.",
+      "Residencias.",
+      "Estadios y pabellones deportivos.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 83,
+    "q": "¿ A través de cual de los siguientes teléfonos se puede llamar al 012?.",
+    "o": [
+      "922239301 ó 928219030.",
+      "922470012 ó 928301012.",
+      "922470012 ó 928219903.",
+      "928301012 ó 9222239301."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 84,
+    "q": "El servicio de teleasistencia domiciliaria sin unidad móvil:",
+    "o": [
+      "Estará en comunicación permanente con e centro de atención a través de radio o telefonía móvil.",
+      "Será completado con la atención presencial en los domicilio de los usuarios.",
+      "Presta apoyo a los usuarios a través del centro de atención.",
+      "Realiza llamadas de seguimiento a los usuarios con carácter periódico y en plazos no superiores a 30 días."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 85,
+    "q": "Entre los tipos de tonos de llamada, el polifónico:",
+    "o": [
+      "Es una serie de notas musicales que suenan una a la vez.",
+      "Es una grabación de audio, por lo general en un formato común.",
+      "Consiste en varias notas musicales, sonando al mismo tiempo.",
+      "Es un tono de llamada creado al estilo Karaoke."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 86,
+    "q": "Un fragmento de vídeo utilizado como tono de llamada es un tipo de tono de llamada:",
+    "o": [
+      "Mosquitono.",
+      "Monofónico.",
+      "Polifónico.",
+      "Singtono."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 87,
+    "q": "El primer tipo de sistema telefónico de tecla fue:",
+    "o": [
+      "El sistema de teclas independientes.",
+      "El sistema de control de tecla electromecánico compartido.",
+      "El sistema PBX.",
+      "El conjunto de teclas independientes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 88,
+    "q": "Entre los tipos de sistemas de teléfono más recientes se encuentran:",
+    "o": [
+      "Sistemas híbridos de teléfonos de tecla.",
+      "Sistema PBX.",
+      "Sistema híbrido independiente.",
+      "Sistema de control electrónico compartido."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 89,
+    "q": "Los tonos DTMF representan los números:",
+    "o": [
+      "0-1.",
+      "0-9.",
+      "1-9.",
+      "0-10."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 90,
+    "q": "Un tipo de tono de llamada diseñado en una frecuencia especial que sólo puede ser oída por adolescentes y niños, es un tipo de noto de llamada:",
+    "o": [
+      "Mosquitono.",
+      "Singtone.",
+      "Vedeo Ringtone.",
+      "Polifónico."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 91,
+    "q": "Entre las principales funciones de un sistema telefónico, nos encontramos con:",
+    "o": [
+      "Llamadas conferencia.",
+      "AutoAsistente",
+      "Música en esperando.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 92,
+    "q": "El tono de invitación a marcar es:",
+    "o": [
+      "Un tren de tonos a 425 Hz.",
+      "Tono continúo a 425Hz.",
+      "Tono ocupado.",
+      "Tono continúo a 575 Hz."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 93,
+    "q": "Los tonos DTMF representan los símbolos:",
+    "o": [
+      "* y #.",
+      "# y $.",
+      "* y 0.",
+      "*,# y @"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 94,
+    "q": "En cuento al sistema de correo de voz Central, señala la opción falsa:",
+    "o": [
+      "Pueden incluir personalización o automatización de mensajes para las distintas extensiones.",
+      "Se podrá recoger el correo de voz desde cualquier teléfono o ubicación.",
+      "Suelen tener número o PIN para permitir el uso o revisar el correo de voz desde casa.",
+      "Tiene como función la de manejar gran volumen de varias líneas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 95,
+    "q": "Una grabación de audio, en un formato común, tal como MP3, AAC, WMA, es un:",
+    "o": [
+      "Sing tone.",
+      "True tone.",
+      "Video Ringtone.",
+      "Tono polifónico."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 96,
+    "q": "El método de Sistema Telefónico de Tecla que se utiliza actualmente, es:",
+    "o": [
+      "El sistema PBX.",
+      "El sistema de control de tecla electrónico.",
+      "Conjunto de teclas independientes.",
+      "Sistema híbrido PBX."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 97,
+    "q": "Entre los tipos de comunicación que existen están.",
+    "o": [
+      "Según el medio de propagación.",
+      "Según la movilidad del terminar.",
+      "Según el tipo de señal que transmite.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 98,
+    "q": "¿Cuáles son los tonos de información?",
+    "o": [
+      "Tono de invitación a marcar y tono de llamada.",
+      "Tono de ocupado y tono de congestión.",
+      "Tono de intrusión y tono de información especial.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 99,
+    "q": "¿Cómo se llama el dispositivo de telecomunicación simple que recibe mensajes de texto cortos?",
+    "o": [
+      "Fleeper.",
+      "Beepers.",
+      "Receptor.",
+      "Beapeers."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 100,
+    "q": "En telefonía móvil ¿Cómo se denomina a cada una de las estaciones que constituyen la red?:",
+    "o": [
+      "Estación de conmutación Móvil.",
+      "Estación Telefónica Base Móvil.",
+      "Estación Móvil (BSC).",
+      "Estación Base (Base Station, BS o BTS)."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 101,
+    "q": "Fueron los primeros y son la forma más sencilla de paginación:",
+    "o": [
+      "Localizadores Voz/Tono.",
+      "Beepers.",
+      "Buscapersonas numéricos",
+      "Buscapersonas alfanuméricos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 102,
+    "q": "El tipo de dispositivo que ofrece sólo un indicador numérico del número de teléfono para llamar es:",
+    "o": [
+      "Buscapersonas beepers",
+      "Beepers.",
+      "Buscapersonas numéricos.",
+      "Buscapersonas alfanuméricos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 103,
+    "q": "Haciendo referencia a la telefonía móvil, señala la opción incorrecta:",
+    "o": [
+      "También es llamada telefonía celular.",
+      "Está formada por tres grandes partes.",
+      "El teléfono móvil es un dispositivo inalámbrico para acceder y utilizar los servicio de la red de telefonía celular o móvil.",
+      "La principal función es la comunicación de voz, como el teléfono convencional."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 104,
+    "q": "La batería del teléfono móvil puede ser:",
+    "o": [
+      "NMH o Li-on.",
+      "NoMH o Li-ion.",
+      "NiMH o Li-ion.",
+      "NoiMH o Li-in."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 105,
+    "q": "Los mensajes originados en el teléfono son los:",
+    "o": [
+      "MT-SM.",
+      "SOMS.",
+      "SMSC.",
+      "MO-SM."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 106,
+    "q": "El GPRS pertenece a:",
+    "o": [
+      "La primera generación.",
+      "La segunda generación y media.",
+      "La tercera generación.",
+      "La segunda generación."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 107,
+    "q": "Los mensajes de llegada al teléfono con los:",
+    "o": [
+      "MO-SM.",
+      "SMSC.",
+      "MT-SM.",
+      "SMS.Ç"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 108,
+    "q": "La tercera generación la forman los:",
+    "o": [
+      "UMTS.",
+      "WAPS.",
+      "GSM.",
+      "GPRS."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 109,
+    "q": "El teléfono móvil consta de:",
+    "o": [
+      "Carcasa.",
+      "Antena.",
+      "Batería.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 110,
+    "q": "¿Cuántos caracteres como máximo puede tener SMS?",
+    "o": [
+      "160.",
+      "180.",
+      "200.",
+      "190."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 111,
+    "q": "El elemento que por teléfono crea las primeras impresiones es:",
+    "o": [
+      "La actitud.",
+      "El lenguaje.",
+      "La voz.",
+      "La rapidez en la atención."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 112,
+    "q": "La voz, al atender el teléfono, debe ser:",
+    "o": [
+      "Regresiva.",
+      "Alegre.",
+      "Clara.",
+      "Melodiosa."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 113,
+    "q": "Una vez que la llamada ha pasado la centralita y llega a su destino final conviene:",
+    "o": [
+      "Hablar rápidamente.",
+      "Mantener conversaciones paralelas con otros clientes para mayor eficiencia.",
+      "Explicar al usuario cliente por qué está esperando.",
+      "No identificarnos con nuestro nombre."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 114,
+    "q": "Debemos guardar silencio cuando:",
+    "o": [
+      "El cliente nos habla.",
+      "Obligados por necesidad.",
+      "Aplicamos la técnica de la escucha activa.",
+      "Todas las opciones anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 115,
+    "q": "Entre las funcionalidades de la comunicación telefónica está:",
+    "o": [
+      "Informativa, referencial, denotativa o representativa.",
+      "Fática o de contacto.",
+      "Afectiva, expresiva o emotiva.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 116,
+    "q": "Los terminales digitales:",
+    "o": [
+      "Digitalizan la voz.",
+      "Digitalizan el teclado.",
+      "No digitalizan, digitaliza la centralita.",
+      "Ninguna de las anteriores."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 117,
+    "q": "Son servicios propios de las centralitas digitales:",
+    "o": [
+      "Las llamadas a tres y desvíos de llamadas.",
+      "Las llamadas a números específicos.",
+      "Las llamadas a cuatro con captura de tono.",
+      "Los tonos híbridos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 118,
+    "q": "La seguridad dinámica hace referencia:",
+    "o": [
+      "La forma segura de manejar la consola.",
+      "No hacer nada que ponga en peligro la red",
+      "Mantener confidencialidad en la gestión de una centralita.",
+      "A la seguridad en el trabajo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 119,
+    "q": "El SAI también estabiliza la tensión:",
+    "o": [
+      "Para que el audio telefónica no se vea afectado.",
+      "Para que el flujo de datos sea constante.",
+      "Para que siempre llegue la misma tensión continua.",
+      "Para que no haya picos altos y bajos en la tensión."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 120,
+    "q": "En el sistema on line, el aporte de fluido en caso de avería de la red:",
+    "o": [
+      "Es retardado.",
+      "Es retardado 10 segundos.",
+      "Es inmediato.",
+      "No llega a aportar fluido aporta impulsos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 121,
+    "q": "La central telefónica se encuentra ubicada en:",
+    "o": [
+      "El mismo lugar que la centralitas.",
+      "La centralita y la central son la misma cosa.",
+      "No existe el término central, el correcto es centralitas.",
+      "Se encuentra en la sede central del operador telefónico."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 122,
+    "q": "Las redes de voz, ¿son útiles para transmisiones de datos a mucha velocidad?",
+    "o": [
+      "Son muy útiles.",
+      "Son poco útiles.",
+      "Son tan útiles como las digitales.",
+      "Las redes de voz desaparecieron hace mucho tiempo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 123,
+    "q": "En un sistema PBX (Central Telefónica), deben existir circuitos de emergencia que se conmutan con determinadas extensiones dentro del equipo, con el fin de:",
+    "o": [
+      "Poderse comunicar con el interior en el caso de una caída del sistema. Estas líneas son normalmente línea digitales.",
+      "Poderse comunicar con el exterior en el caso de una caída del sistema. Estas líneas son normalmente líneas analógicas.",
+      "Poderse comunicar solo con las líneas interior de la operadora en el caso de una caída del sistema. Estas líneas son normalmente líneas digitales.",
+      "Poderse comunicar con el interior en el caso de una caída del sistema. Estas líneas son digitales nivel 6."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 124,
+    "q": "Cuál de las siguientes respuestas no es una facilidad del Terminal específico.",
+    "o": [
+      "Aparcamiento de llamadas.",
+      "Puesta en cola de llamadas.",
+      "Desvío de llamadas por la operadora analógica M110.",
+      "Indicación de consola desatendida."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 125,
+    "q": "Que indica el símbolo mostrado en la consola de la operadora PBX (OPI) para consola MD110:",
+    "o": [
+      "La consola a ha pasado a servicio técnico.",
+      "La consola ha pasado a servicio nocturno.",
+      "La consola ha pasado a servicio de emergencia.",
+      "La consola ha pasado a servicio de parada."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 126,
+    "q": "¿Cuál de las siguientes respuesta no es una facilidad del terminal específico de operadora?.",
+    "o": [
+      "Aparcamiento de llamada.",
+      "Puesta en cola de llamadas.",
+      "Desvío de llamadas por la operadora analógica M110.",
+      "Indicación de consola desatendida."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 127,
+    "q": "Las extensiones pueden contactar con el operador y requerir su asistencia, por ejemplo, para llevar a cabo operaciones que el aparato de teléfono que hay en la extensión no puede realizar. El operador puede:",
+    "o": [
+      "Llamar primero a la extensión.",
+      "Llamar primero a la otra línea externa.",
+      "Pedir a la extensión que espere la llamada con el auricular descolgado.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 128,
+    "q": "Una multiconferencia puede establecerse con un máximo de ocho miembros, el operador puede participar o bien como miembro, o bien como líder o iniciador de la multiconferencia:",
+    "o": [
+      "La consola debe estar desocupada en ambos lados.",
+      "La consola debe estar desocupada en el lado del receptor.",
+      "La consola debe estar desocupada en el lado del emisor.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 129,
+    "q": "Las llamadas en las que el usuario marca directamente la extensión deseada sin pasar esta por ninguna línea son las:",
+    "o": [
+      "Externas.",
+      "Internas.",
+      "Entrantes de acceso directo.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 130,
+    "q": "Estarán contenidos en la Central Telefónica:",
+    "o": [
+      "El equipo de conmutación.",
+      "Los equipos de transmisión.",
+      "Los equipos de ventilación.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 131,
+    "q": "El método a través del cual una persona externa a la oficia puede realizar llamadas a través de la centralita es:",
+    "o": [
+      "El Sistema DISA.",
+      "El Paging/Intercom.",
+      "El Direct Inward Dialing.",
+      "El Call Parking"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 132,
+    "q": "Los ciudadanos podrán acceder a la información a través de:",
+    "o": [
+      "Las unidades de información que se regulan en el Real Decreto.",
+      "Por teléfono, a través del servicio de atención telefónica 012.",
+      "A través de internet.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 133,
+    "q": "Por lo general las llamadas salientes se marcan en Europa un código de acceso, que es el:",
+    "o": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 134,
+    "q": "Las PABX de uso doméstico tiene como facilidades:",
+    "o": [
+      "Transferir llamadas hacia otras extensiones.",
+      "Comunicación privada.",
+      "Compatibilidad con portero eléctrico.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 135,
+    "q": "Cuando se produce un fallo en un órgano de la centralita Ibercom.",
+    "o": [
+      "La centralita se para.",
+      "La centralita sigue funcionando con ese órgano aislado.",
+      "La centralita no detecta los fallos.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 136,
+    "q": "La centralita Ibercom :",
+    "o": [
+      "Necesita un mantenimiento manual preventivo.",
+      "No necesita un mantenimiento manual preventivo.",
+      "No necesita mantenimiento de ningún tipo.",
+      "Tiene funciones de mantenimiento."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 137,
+    "q": "Si se producen simultáneamente alarmas de diferente importancia o clase, el sistema activa:",
+    "o": [
+      "Una a una por el orden en que se ha generado la alarma.",
+      "Todas las alarmas.",
+      "Las de clase superior.",
+      "Las alarmas de cada una de las clases que se hayan producido."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 138,
+    "q": "En las centralitas Ibercom existen:",
+    "o": [
+      "3 clases de alarmas",
+      "4 clases de alarmas.",
+      "5 clases de alarmas.",
+      "6 clases de alarmas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 139,
+    "q": "La alarma de clase 0 es:",
+    "o": [
+      "Es la menos importante.",
+      "Es la más importante.",
+      "Es alarma de incendio.",
+      "No se le da ninguna importancia."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 140,
+    "q": "Una pérdida momentánea de sincronismo en la señal daría lugar a una alarma de clase:",
+    "o": [
+      "10.",
+      "4.",
+      "0.",
+      "3."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 141,
+    "q": "La presentación de la alarma se realiza en:",
+    "o": [
+      "En posición operadora y fichero.",
+      "Un fichero y en un panel.",
+      "Un panel y en posición de operadora.",
+      "Un panel, en posición de operadora y en un fichero."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 142,
+    "q": "El panel externo de alarmas dedica:",
+    "o": [
+      "Cinco lámparas a las alarmas.",
+      "Una lámpara a las alarmas.",
+      "Una señal acústica a las alarmas.",
+      "Una señal acústica y una lámpara."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 143,
+    "q": "Las alarmas se presentan en consola de operadora mediante:",
+    "o": [
+      "Cinco lámparas.",
+      "Una alarma.",
+      "Un número.",
+      "Cinco números."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 144,
+    "q": "Las centralitas se alimentan con:",
+    "o": [
+      "Corriente continua.",
+      "Corriente alterna.",
+      "Indistintamente por una o por otra.",
+      "Por las dos por igual."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 145,
+    "q": "La tensión de alimentación de las centralitas es de:",
+    "o": [
+      "-48 voltios.",
+      "+48 voltios.",
+      "220 voltios.",
+      "230 voltios."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 146,
+    "q": "Las centralitas tiene un régimen de alimentación:",
+    "o": [
+      "Ininterrumpida.",
+      "Interrumpida.",
+      "Interrumpida e ininterrumpida.",
+      "Indistintamente cualquiera de las dos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 147,
+    "q": "La continuidad en la alimentación de las centralita se garantiza con:",
+    "o": [
+      "Los rectificadores.",
+      "Un juego de fusibles automáticos.",
+      "Un juego de baterías.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 148,
+    "q": "El SAI también estabiliza la tensión:",
+    "o": [
+      "Para que el audio telefónico no se vea afectado.",
+      "Para que el flujo de datos sea constante.",
+      "Para que siempre llegue la misma tensión continua.",
+      "Para que no haya picos altos y bajos en la tensión."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 149,
+    "q": "¿Cuántas son las normas que han acometido el reconocimiento y la plasmación jurídica de los derechos y los deberes de los pacientes y usuarios sanitarios, y cuyo ámbito de actuación incluye la Comunidad autónoma de Canarias?",
+    "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 150,
+    "q": "¿Cuál de los Derechos figura en la Carta de los Derechos y de los Deberes de los pacientes y usuarios del sistema Canario de la salud?",
+    "o": [
+      "Al respeto de sus opciones politicas.",
+      "A la información parcial sobre su proceso (diagnostico,pronostico,etc).",
+      "Al respeto de su personalidad,dignidad humana e intimidad,a la autonomía de su voluntad y a la no discriminación.",
+      "Ninguna de las anteriores."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 151,
+    "q": "¿Puede un paciente solicitar una segunda opinión Facultativa?",
+    "o": [
+      "No.",
+      "Siempre y cuando lo autorice la Inspección medica.",
+      "Sí, según la normativa vigente.",
+      "Solo cuando lo requiera el Centro Medico."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 152,
+    "q": "¿Debe cumplir el paciente con las órdenes sanitarias y las prescripciones conforme con lo establecido legalmente?.",
+    "o": [
+      "Sí.",
+      "No.",
+      "Solo cuando lo mande un juez.",
+      "Solo cuando o crea necesario."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 153,
+    "q": "Es un derecho de los usuarios de los servicios del sistema sanitario público :",
+    "o": [
+      "Participar, a través de las instituciones comunitarias , en las actividades sanitarias , en los términos establecidos en la ley y en las disposiciones que la desarrollen.",
+      "Cuidar las instalaciones y colaborar en el mantenimiento de la habitabilidad de las Instituciones Sanitarias .",
+      "Responsabilizarse del uso adecuado de las prestaciones ofrecidas por el sistema sanitario, fundamentalmente en lo que se refiere a la utilización de servicios procedimientos de baja laboral o incapacidad permanente y prestaciones terapéuticas y sociales",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 154,
+    "q": "Los derechos y Deberes de los ciudadanos en el Sistema Canario de la Salud se regula en:",
+    "o": [
+      "Decreto 94/1998, de 25 de mayo.",
+      "Ley 44/2003, de 21 de noviembre , de ordenación de las profesiones sanitaria.",
+      "Ley 11/1994, de 26 de julio, de Ordenación Sanitaria de Canarias.",
+      "Ley 16/2003, de 28 de mayo, de cohesión y calidad del Sistema Nacional de Salud."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 155,
+    "q": "Serán obligaciones de los ciudadanos con las instituciones y organismos del sistema sanitario , señalar la opción incorrecta:",
+    "o": [
+      "Cumplir las prescripciones generales de naturaleza sanitaria comunes a toda la población, así como las específicas determinadas por los Servicios Sanitarios.",
+      "Utilizar la vías de reclamación y de propuesta de sugerencias en los plazos previstos o fuera de ellos.",
+      "Responsabilizarse del uso adecuado de las prestaciones ofrecidas por e l sistema sanitario, fundamentalmente en lo que se refiere a la utilización de servicios , procedimientos de baja laboral o incapacidad permanente y prestaciones terapéuticas y sociales.",
+      "Cuidar las instalaciones y colaborar en el mantenimiento de la habitabilidad de las Instituciones Sanitarias."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 156,
+    "q": "La carta de Derechos y de Deberes de los pacientes y usuarios sanitarios se regula por la Consejería de Sanidad en:",
+    "o": [
+      "La Orden de 28 de febrero de 2005.",
+      "La Resolución de 28 de febrero de 2005.",
+      "El Decreto de 28 de febrero de 2005.",
+      "El Reglamento de 28 de febrero de 2005."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 157,
+    "q": "¿Cuál de las siguientes leyes hace un reconocimiento, y lo plasma jurídicamente, de los derechos y deberes de los pacientes y usuarios?",
+    "o": [
+      "La Ley General de Sanidad (Ley 14/1986).",
+      "La Ley Básica Reguladora de la Autonomía del Paciente y de Derechos y Obligaciones en Materia de Información Clínica (Ley 41/2002).",
+      "La Ley de Ordenación Sanitaria de Canarias (Ley 11/1994).",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 158,
+    "q": "Todos los derechos y deberes están regulados por la Orden de 28 de febrero de 2005 de la Consejería de Sanidad, por la que se aprueba:",
+    "o": [
+      "La Oficina de Atención al paciente y usuario.",
+      "La Carta de los Derechos y de los Deberes de los Pacientes y Usuarios Sanitarios.",
+      "La ODDUS.",
+      "La Consejería de Sanidad."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 159,
+    "q": "¿Cuál de los siguientes derechos no está recogidos en la Carta de Derechos?:",
+    "o": [
+      "A la información completa y continuada sobre su proceso en términos comprensibles.",
+      "A que se le extienda certificación acreditativa de su estado de Salud.",
+      "A la incineración en caso de óbito.",
+      "A manifestar por escrito sus instrucciones previas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 160,
+    "q": "¿En qué título de la Ley 11/1994, de 26 de julio, se establece la regulación de los derechos y deberes de los ciudadanos españoles en el marco del Sistema Canario de Salud?",
+    "o": [
+      "Título Preliminar.",
+      "Título Primero.",
+      "Título Segundo.",
+      "Título Tercero."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 161,
+    "q": "El servicio IBERCOM, entre las facilidad es que más han contribuido a su amplia implantación son las de acceso directo de las llamadas a las líneas de usuario, soporte de un plan de numeración privado de ámbito nacional, con números: Largos para uso interno insertados en el plan de numeración nacional Largos para uso interno Largos para uso interno y otros números cortos, insertados en el plan de numeración nacional Cortos para uso interno y otros números largos, insertados en el plan de numeración nacional.",
+    "o": [
+      "Largos para uso interno insertados en el plan de numeración nacional .",
+      "Largos para uso interno.",
+      "Largos para uso interno y otros números cortos, insertados en el plan de numeración nacional.",
+      "Cortos para uso interno y otros números largos, insertados en el plan de numeración nacional."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 162,
+    "q": "¿El servicio IBERCOM, tiene una tarificación específica por la que las llamadas internas no son tasadas? :",
+    "o": [
+      "No.",
+      "Si.",
+      "Si, en las centrales analógicas ATM10 .",
+      "Si, sólo las llamadas internas con Terminal digital RJ12 ."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 163,
+    "q": "Las líneas IBERCOM para conmutación de circuitos pueden ser de tipo:",
+    "o": [
+      "Digital a 32 kbit/s .",
+      "Analógico a 32 kbit/s .",
+      "Analógico o digital a 32 kbit/s.",
+      "Analógico o digital a 64 kbit/s."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 164,
+    "q": "El Servicio IBERCOM :",
+    "o": [
+      "Es un servicio de comunicaciones avanzadas sólo de voz, soportado por tecnología enteramente analógica.",
+      "Es un servicio integral de comunicaciones avanzadas de voz y datos, soportado por tecnología íntegramente analógica.",
+      "Es un servicio integral de comunicaciones avanzadas de voz y datos, soportado por tecnología enteramente digital.",
+      "Es un servicio comunicaciones avanzadas sólo de datos, soportado por tecnología enteramente analógica."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 165,
+    "q": "De las siguientes centrales PBX (centralita telefónica), cual se emplea para proporcionar el Servicio IBERCOM.",
+    "o": [
+      "MD 110 .",
+      "MD 220 .",
+      "MD 330 .",
+      "MD 440 ."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 166,
+    "q": "Los elementos básicos de conmutación y transmisión del sistema digital distribuido MD110 son:",
+    "o": [
+      "Módulo de interfaz de línea (LIM), conmutador de grupo (GS) y enlaces PCM.",
+      "Módulo interno lógico (LIM), conmutador de grupo (GS) y enlaces PCM.",
+      "Módulo de interfaz de línea (LIM), Línea s digitales y analógicas.",
+      "Líneas digitales, analógicas y de datos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 167,
+    "q": "En el servicio IBERCOM usado en la red pública española , ¿ qué cifra utiliza para la selección externa ? :",
+    "o": [
+      "La cifra 0 .",
+      "La cifra 928 .",
+      "La cifra +34 .",
+      "La cifra 1234 ."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 168,
+    "q": "El servicio IBERCOM permite:",
+    "o": [
+      "La gestión de las redes de enlace (con capacidad ilimitada ) por el propio cliente.",
+      "La gestión de los L.I.M. y P.C.M. (con capacidad ilimitada ) por el propio cliente.",
+      "La gestión de la central (con capacidad ilimitada ) por el propio cliente.",
+      "La gestión de la central (con capacidad limitada ) por el propio cliente."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 169,
+    "q": "En un SISTEMA IBERCOM, en cuanto se envía una señal de alarma al registro de alarmas se presenta la clase de alarma en:",
+    "o": [
+      "La consola de operadora y en el visualizador de alarmas interno.",
+      "La consola de operadora y/o en el visualizador de alarmas externo.",
+      "La consola de operadora o en el visualizador de alarmas interno.",
+      "La consola del visualizador de alarmas interno."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 170,
+    "q": "A qué hace referencia las siglas R.A.I:",
+    "o": [
+      "Red Antigua de Ibercom.",
+      "Red de Acceso Ibercom.",
+      "Red de Acceso Inteligente.",
+      "Red de Ambiente de Ibercom."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 171,
+    "q": "La verificación de la tarjeta sanitaria canaria o documento equivalente y la identidad de su titular es requisito imprescindible para recibir la asistencia sanitaria en los términos en que la tuviera reconocida:",
+    "o": [
+      "Siempre, en todo caso.",
+      "Sí, salvo en los supuestos de urgencia, en cuyo caso su aportación se podrá realizar con posterioridad.",
+      "Sí, salvo en los casos de urgencia, debiendo aportarse en los cinco días siguientes a ser atendido.",
+      "No, nunca."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 172,
+    "q": "La tarjeta sanitaria canaria:",
+    "o": [
+      "Reconoce el derecho a la asistencia a los titulares de la misma.",
+      "No tiene nada que ver con el derecho a la asistencia.",
+      "No reconoce el derecho a la asistencia.",
+      "Reconoce el derecho a la asistencia en caso de que se trate de españoles residentes."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 173,
+    "q": "La tarjeta sanitaria canaria, el documento sanitario de inclusión temporal y el acceso a las prestaciones públicas de asistencia sanitaria y farmacéutica se regula en:",
+    "o": [
+      "Real Decreto 56/2007 de 13 de Mayo.",
+      "En la ley 56/2007 de 13 de Marzo.",
+      "En el Decreto 46/2007 de 13 de Marzo.",
+      "En el Decreto 56/2007 de 13 de Marzo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 174,
+    "q": "Los usuarios sin derecho a la asistencia de los Servicios de Salud, así como los previstos en el Art. 80 ¿podrán acceder a los servicios sanitarios?:",
+    "o": [
+      "No, en ningún caso.",
+      "Sí, toda persona tiene derecho.",
+      "Sí, con la consideración de paciente privado y de acuerdo con determinados criterios.",
+      "Depende del Centro de Salud."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 175,
+    "q": "¿Qué es un procesador de textos?",
+    "o": [
+      "Un software que permite realizar cálculos matemáticos.",
+      "Una herramienta para crear y editar documentos de texto.",
+      "Un dispositivo físico que almacena información.",
+      "Un software que almacena datos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 176,
+    "q": "Microsoft Word y Google Docs son ejemplos de:",
+    "o": [
+      "Procesadores de textos.",
+      "Hojas de cálculo.",
+      "Bases de datos.",
+      "Un sistema operativo."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 177,
+    "q": "¿Qué significan las siglas \"HTML\"?",
+    "o": [
+      "HyperText Markup Language.",
+      "High Tech Multimedia Language.",
+      "Hardware Technology Mainframe Language.",
+      "High Technology Multimedia language."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 178,
+    "q": "¿Cuál de las siguientes opciones NO es un formato comúnmente utilizado en procesadores de texto:",
+    "o": [
+      ".docx",
+      ".pdf",
+      ".exe",
+      ".odt"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 179,
+    "q": "¿En qué sección del procesador de textos se puede encontrar la opción de cambiar el tamaño de fuente?",
+    "o": [
+      "Formato.",
+      "Edición.",
+      "Vista.",
+      "Insertar."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 180,
+    "q": "¿Qué es una base de datos?",
+    "o": [
+      "Un programa para crear presentaciones visuales.",
+      "Un conjunto de datos organizados y estructurados.",
+      "Un sistema para navegar por Internet.",
+      "Un programa para consultar datos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 181,
+    "q": "¿Qué tipo de información se puede almacenar en una base de datos?",
+    "o": [
+      "Números de teléfono.",
+      "Imágenes y videos.",
+      "Todo tipo de información estructurada.",
+      "archivos jpg ."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 182,
+    "q": "¿Cuál de las siguientes afirmaciones es cierta en relación con las bases de datos relacionales?",
+    "o": [
+      "No permiten establecer relaciones entre diferentes conjuntos de datos.",
+      "Utilizan tablas para organizar los datos y establecer relaciones entre ellos.",
+      "Solo pueden almacenar texto y números, no otros tipos de datos.",
+      "Utilizan tablas para almacenar datos y gráficos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 183,
+    "q": "SQL es un lenguaje utilizado para:",
+    "o": [
+      "Programar páginas web.",
+      "Crear y consultar bases de datos relacionales.",
+      "Diseñar interfaces de usuario interactivas.",
+      "Crear y diseñar páginas web."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 184,
+    "q": "¿Cuál de las siguientes opciones NO es un sistema de gestión de bases de datos (SGBD) popular?",
+    "o": [
+      "MySQL.",
+      "Microsoft Word.",
+      "Oracle.",
+      "MariaDB"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 185,
+    "q": "¿Qué es un campo en una base de datos?",
+    "o": [
+      "Un registro completo que contiene múltiples campos.",
+      "Una columna de una tabla que contiene un tipo específico de datos.",
+      "Una relación establecida entre dos tablas diferentes.",
+      "Una columna de una tabla que contiene múltiples campos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 186,
+    "q": "¿Cuál es la extensión de archivo comúnmente utilizada para las bases de datos de Microsoft Access?",
+    "o": [
+      ".mdb.",
+      ".docx.",
+      ".xls.",
+      ".odt"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 187,
+    "q": "¿Qué es un filtro en una base de datos?",
+    "o": [
+      "Un tipo especial de campo utilizado para almacenar imágenes.",
+      "Una operación que permite reducir los resultados a aquellos que cumplen ciertos criterios.",
+      "Una función utilizada para realizar cálculos matemáticos en los datos almacenados.",
+      "Una función utilizada para almacenar datos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 188,
+    "q": "¿Cuál es la función principal de una clave primaria en una base de datos?",
+    "o": [
+      "Establecer relaciones con otras tablas.",
+      "Identificar de forma única cada registro en una tabla.",
+      "Almacenar información como texto o números.",
+      "Establecer y almacenar en una tabla información."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 189,
+    "q": "¿Qué es un navegador web?",
+    "o": [
+      "Un programa para editar videos",
+      "Una aplicación para escuchar música en línea",
+      "Un software que permite acceder y visualizar páginas web",
+      "Un software para proteger el ordenador de virus y amenazas"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 190,
+    "q": "La seguridad dinámica hace referencia a:",
+    "o": [
+      "La forma segura de manejar la consola",
+      "No hacer nada que ponga en peligro la red.",
+      "Mantener confidencialidad en la gestión de la centralita.",
+      "A la seguridad en el trabajo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 191,
+    "q": "Si hacemos referencia al terminal de usuario del servicio de teleasistencia:",
+    "o": [
+      "Dispondrá de un botón bien diferenciado del resto, cuya sola pulsación permita la activación del sistema y puesta en contacto.",
+      "Tendrá todos los elementos de control rotulados en castellano o mediante símbolos/colores de fácil comprensión.",
+      "Integrará un altavoz y un micrófono con radios de acción suficientes.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 192,
+    "q": "Un tren de tonos a 425Hz, de 1 Segundo de duración, espacios de 5 segundos, es un tono:",
+    "o": [
+      "De congestión",
+      "De llamada.",
+      "De invitación a marcar.",
+      "Ocupado"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 193,
+    "q": "¿Cuál es la Ley de Prevención de Riesgos Laborales actualmente en vigor? :",
+    "o": [
+      "Ley 30/1992",
+      "Ley 31/1995",
+      "Ley 55/2003",
+      "Ley 14/1986"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 194,
+    "q": "Cuando los trabajadores estén o puedan estar expuestos a un riesgo grave e inminente con ocasión de su trabajo, el empresario estará obligado a :",
+    "o": [
+      "Informar lo antes posible a todos los trabajadores afectados acerca de la existencia de dicho riesgo y de las medida s adoptadas o que , en su caso, deban adoptarse en materia de protección.",
+      "Informar lo antes posible a trabajadores y sindicatos acerca de la existencia de dicho riesgo y de las medidas adoptadas o que , en su caso, deban adoptarse en materia de protección",
+      "Informar a la Administración Laboral",
+      "Ninguna es correcta"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 195,
+    "q": "Indica con qué periodicidad se tiene que revisar el Plan de Autoprotección :",
+    "o": [
+      "No superior a 3 años",
+      "No superior a cinco años",
+      "No superior a dos años",
+      "No superior a 6 meses"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 196,
+    "q": "La protección personal es una técnica :",
+    "o": [
+      "Analítica anterior al accidente",
+      "Operativa (corrección técnica)",
+      "Analítica posterior al accidente",
+      "Operativa (concepción técnica )"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 197,
+    "q": "Las situaciones de emergencia que pueden ser neutralizada por los medios situados en donde surge la emergencia , por el personal presente en el lugar del incidente , se denomina :",
+    "o": [
+      "Evacuación",
+      "Emergencia general",
+      "Emergencia parcial",
+      "Conato de emergencia"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 198,
+    "q": "Cuando una empresa está obligada a disponer de una Evaluación de Riesgos , un Plan de Emergencia Interior y un Plan de Información, Formación y Equipamiento de sus trabajadores se dice que tiene :",
+    "o": [
+      "Un plan de coordinación preventivo",
+      "Un plan director de riesgos compartidos",
+      "Una auditoria medioambiental",
+      "Un plan de Autoprotección."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 199,
+    "q": "¿Qué tipos de emergencias controlan los Equipos de Segunda Intervención?:",
+    "o": [
+      "El conato de emergencia",
+      "La emergencia parcial",
+      "La emergencia total",
+      "El conato de emergencia y la emergencia parcial"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 200,
+    "q": "El aviso o señal por la que se informa a las personas para que sigan instrucciones específicas ante una situación de emergencia se denomina:",
+    "o": [
+      "Alarma",
+      "Alerta",
+      "Actividad",
+      "Autoprotección"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 201,
+    "q": "A efectos de la Ley 31/1995, de prevención de riesgos laborales se entenderá como riesgo laboral:",
+    "o": [
+      "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+      "El peligro al que esta expuesto un trabajador en su puesto de trabajo",
+      "Las enfermedades o lesiones sufridas con motivo y ocasión del trabajo",
+      "No existe riesgo en el trabajo."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 202,
+    "q": "La ley de prevención de Riesgos Laborales tiene por objeto promover la seguridad y salud de los trabajadores , para ello reguladas actuaciones a desarrollar por:",
+    "o": [
+      "Las Administraciones Públicas",
+      "Los empresarios",
+      "Los trabajadores y sus respectiva s organizaciones representativas",
+      "Todas las respuestas anteriores son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 203,
+    "q": "La situación declarada con el fin de tomar precauciones específicas debido a la probable y cercan a ocurrencia de un suceso o accidente se denomina:",
+    "o": [
+      "Alarma",
+      "Alerta",
+      "Autoprotección",
+      "Evacuación"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 204,
+    "q": "Para garantizar la efectividad del Plan de Actuación en Emergencias en el tiempo, es necesario:",
+    "o": [
+      "Llevar a cabo revisiones de los medios técnicos relacionados con el Plan de actuación",
+      "Posibilitar el reciclaje de la formación de los medios humanos",
+      "Realizar la comprobación de la operatividad del Plan de Actuación mediante simulacros periódicos",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 205,
+    "q": "¿Qué departamento se encarga de hacer el seguimiento de satisfacción al cliente? :",
+    "o": [
+      "El departamento de Producción",
+      "El departamento de Calidad",
+      "El departamento de Recursos Humanos",
+      "El departamento de Investigación y Desarrollo (I+D)"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 206,
+    "q": "¿Cómo se llama la acción de comprobar si una empresa u organización cumple con una determinada norma de Gestión de Calidad?:",
+    "o": [
+      "Normalizar",
+      "Certificar",
+      "Acreditar",
+      "Ensayar"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 207,
+    "q": "Los planes de Calidad del Sistema Nacional de Salud están previstos en:",
+    "o": [
+      "Ley 16/2003 de Cohesión y Calidad del Sistema Nacional de Salud",
+      "Ley 44/2003, de Ordenación de las Profesiones Sanitaria",
+      "Ley 14/1986, de 25 de abril, General de Sanidad",
+      "Ley 31/1995, de 8 de noviembre de Prevención de Riesgos Laborales"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 208,
+    "q": "¿Cómo se llaman a todas aquellas acciones que consiguen una mejora continua de la Calidad?:",
+    "o": [
+      "Aseguramiento de la Calidad",
+      "Control de la Calidad",
+      "Mejora Continua",
+      "Inspección"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 209,
+    "q": "Las Auditorias internas se realizan para :",
+    "o": [
+      "Comprobar que los procesos se realizan según lo estipulado",
+      "Registrar el sistema de calidad de la empresa",
+      "Decidir qué normativa debe aplicarse",
+      "Describir las acciones a realizar"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 210,
+    "q": "La Agencia de Calidad del Sistema Nacional de Salud dependerá :",
+    "o": [
+      "De la Consejería de Sanidad",
+      "Del Director del Servicio Canario de Salud",
+      "De la Dirección Genera l de Programas Asistenciales del Servicio Canario de la Salud",
+      "Del Ministerio de Sanidad y Consumo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 211,
+    "q": "La Agencia de Calidad del Sistema Nacional de Salud:",
+    "o": [
+      "Podrá promover convenios con instituciones científicas para elaborar o gestionar los elementos de la infraestructura.",
+      "Está obligada por Ley a promover convenios con instituciones científicas.",
+      "Tiene prohibido difundir los elementos de la infraestructura.",
+      "Todas las respuestas anteriores son correctas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 212,
+    "q": "¿A quién dará cuenta el Ministerio de Sanidad y Consumo del cumplimiento de los planes de calidad del Sistema Nacional de Salud?:",
+    "o": [
+      "Al Congreso.",
+      "Al Gobierno.",
+      "Al Senado.",
+      "Al consejo interterritorial del Sistema Nacional de Salud"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 213,
+    "q": "¿Quién realizará las auditorías de calidad y seguridad de los centros y servicios sanitarios?",
+    "o": [
+      "Sólo empresas privadas independientes.",
+      "Exclusivamente instituciones públicas.",
+      "Instituciones públicas o empresas privadas que garanticen una evaluación independiente.",
+      "El cuerpo de auditores."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 214,
+    "q": "¿Cada cuánto tiempo se elaborarán los planes de calidad del Sistema Nacional de Salud?:",
+    "o": [
+      "Semestralmente.",
+      "Mensualmente.",
+      "Periódicamente.",
+      "Anualmente"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 215,
+    "q": "La infraestructura para la mejora de la calidad del Sistema Nacional de Salud no estará constituida por:",
+    "o": [
+      "Normas de calidad y seguridad.",
+      "Indicadores estadísticos.",
+      "Guías de práctica clínica.",
+      "Registro de documentos"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 216,
+    "q": "La mejora de la calidad en el sistema sanitario debe presidir las actuaciones de las instituciones sanitarias tanto públicas como privadas.",
+    "o": [
+      "La mejora de la calidad en el sistema sanitario debe presidir las actuaciones de las instituciones sanitarias tanto públicas como privadas.",
+      "La mejora de la calidad en el sistema sanitario debe presidir las actuaciones solamente de las instituciones sanitarias públicas.",
+      "La mejora de la calidad en el sistema sanitario debe presidir las actuaciones solamente de las instituciones privadas.",
+      "La mejora de la calidad no es un objetivo de las instituciones sanitarias."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 217,
+    "q": "Al contestar una llamada se debe:",
+    "o": [
+      "Responder rápidamente al teléfono.",
+      "Utilizar en lo posible la frase: Buenos días, en que puedo ayudarle.",
+      "Hablar con voz clara y pausada",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 218,
+    "q": "Al transferir una llamada se debe:",
+    "o": [
+      "Nunca se transfiere una llamada.",
+      "Solo se transferirán las llamadas que no se puedan atender.",
+      "Solo se transferirán las llamadas que provengan de otros centros sanitarios.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 219,
+    "q": "Al terminar una llamada se debe:",
+    "o": [
+      "Se debe esperar al que el interlocutor corte antes la llamada.",
+      "Pasar a la siguiente.",
+      "Filtrar la siguiente llamada por orden de entrada.",
+      "Todas son falsas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 220,
+    "q": "¿Cómo se llama una de las tecnologías usadas por los móviles de tercera generación?",
+    "o": [
+      "STMU",
+      "TMUS",
+      "MSTU",
+      "UMTS"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 221,
+    "q": "¿Cómo se llama el sistema de marcación por tonos?",
+    "o": [
+      "FDMT",
+      "MTFA",
+      "DTMB",
+      "DTMF"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 222,
+    "q": "¿Cómo se clasifican las estaciones bases?.",
+    "o": [
+      "Macrocélulas.",
+      "Microcélulas.",
+      "Picocélulas",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 223,
+    "q": "¿En qué año llegó la telefonía móvil a España?",
+    "o": [
+      "1976",
+      "1990",
+      "1985",
+      "1979"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 224,
+    "q": "El sistema telefónico que se utiliza actualmente es :",
+    "o": [
+      "El sistema XBP",
+      "El sistema BPX",
+      "El sistema PBX",
+      "El sistema XXB"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 225,
+    "q": "En telefonía móvil ¿ cómo de denomina a cada una de las estaciones que constituyen la red?",
+    "o": [
+      "Estación de conmutación Móvil",
+      "Estación Telefónica Base Móvil",
+      "Estación Móvil (BSC)",
+      "Estación Base (Base Station, BS o BTS)"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 226,
+    "q": "En un sistema PBX (Centralita telefónica ), deben existir circuitos de emergencia que se conmutan con de terminadas extensiones dentro del equipo, con el fin de:",
+    "o": [
+      "Poderse comunicar con el interior en el caso de una caída del sistema . Estas líneas son normalmente línea digitales",
+      "Poderse comunicar con el exterior en el caso de una caída del sistema . estas líneas son normalmente líneas analógicas",
+      "Poderse comunicar sólo con la línea interior de la operadora en el ca so de una caída del sistema . Estas líneas son normalmente líneas digitales.",
+      "Poderse comunicar con el interior en el caso de una caída del sistema . Estas líneas son digitales nivel 6."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 227,
+    "q": "¿Qué es un Terminal Móvil?",
+    "o": [
+      "Es el equipo que emplea el usuario para ser localizado.",
+      "Es el equipo que emplea el usuario en un lugar, momento y formato.",
+      "Es un aparato que sirve para recibir llamadas.",
+      "Todas las respuestas son falsas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 228,
+    "q": "¿Qué elemento básico dentro del funcionamiento de la PBX (Centralita telefónica ), realiza la función de estabilización de la tensión suministrada por el rectificador, ya que la tensión suministrada por éste no es una alimentación estable? :",
+    "o": [
+      "El equipo de fuerza alterna",
+      "La fuente",
+      "La batería",
+      "La central eléctrica"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 229,
+    "q": "La comunicación :",
+    "o": [
+      "La comunicación reduce el estrés.",
+      "La comunicación es un proceso mediante el cual la persona que emite el mensaje no desea entrar en contacto con quien lo recibe para no conseguir un objetivo.",
+      "La comunicación no implica dialogo.",
+      "La comunicación aumenta el estrés."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 230,
+    "q": "Los comportamientos de los ciudadanos pueden ser:",
+    "o": [
+      "Comportamiento pasivo.",
+      "Comportamiento agresivo.",
+      "Comportamiento pasivo-agresivo",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 231,
+    "q": "Cuando hablamos de personalidad presuntuosa:",
+    "o": [
+      "Nuestro trato hacia ellos ha de ser igual al suyo para competir con ellos.",
+      "No expresar humildad para que no se crean llevan razón.",
+      "Debemos expresarle humildad, no competir con él, expresarles amabilidad y adulación.",
+      "Nuestro trato hacía ellos debe ser de indiferencia."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 232,
+    "q": "Las personas inquisitivas son:",
+    "o": [
+      "Críticos, meticulosos, preguntan mucho, y son inseguros.",
+      "Mentirosos.",
+      "Críticos, mentirosos, preguntan mucho e inseguros.",
+      "Críticos"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 233,
+    "q": "El comportamiento asertivo:",
+    "o": [
+      "Este comportamiento de da en las personas que dudan al expresarse.",
+      "Este comportamiento se da en las personas que afirman claramente, se expresan con franqueza y de manera constructiva. Es el comportamiento ideal que todos deberíamos tener siempre.",
+      "Este comportamiento se da en las personas que afirman claramente, se expresan con franqueza y de manera contructiva. No es el comportamiento ideal que todos deberíamos tener siempre.",
+      "No es el comportamiento que deberíamos tener."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 234,
+    "q": "Los tipos de personalidad de los ciudadanos.",
+    "o": [
+      "Habladores",
+      "Silenciosos.",
+      "Entre los distintos tipos de personalidad nos encontramos los habladores y los silenciosos",
+      "Tímidos"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 235,
+    "q": "Comportamiento pasivo:",
+    "o": [
+      "Se da en la persona que trata de influenciar a otra.",
+      "Es propio de las personas con alta autoestima.",
+      "Se da cuando una persona no trata de influenciar a otra. Es propio de personas que no suelen tener alta autoestima, sienten temor de actuar de forma agresiva y generalmente no manifiestan su opinión sobre los hechos y las cosas.",
+      "Se sa cuando se tiene un problema de personalidad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 236,
+    "q": "¿Cuándo empieza y termina la atención al ciudadano?",
+    "o": [
+      "La atención al cliente es una labor personal de relaciones humanas.",
+      "La atención al cliente es una labor personal de relaciones humanas. Se trata de una actividad permanente, aunque para su estudio la descompongamos en fases o etapas: acercamiento y emisión de la información.",
+      "La atención al cliente es una labor personal de intenciones humanas.",
+      "La atención al cliente es una labor personal de intenciones humanas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 237,
+    "q": "La percepción global del cliente es la valoración promedio que este hace de su Administración, comparada con otras. Esta percepción global queda formada a partir de las actuaciones de la Administración a la que pertenece, que son percibidas por el cliente. Lo que el ciudadano cliente percibe son:",
+    "o": [
+      "Elementos tangibles.",
+      "Fiabilidad.",
+      "Elementos tangibles y fiabilidad.",
+      "Elementos intangibles"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 238,
+    "q": "Elementos tangibles:",
+    "o": [
+      "Lo que se percibe de la entidad a través de las instalaciones, edificio, equipos, apariencia del personal que le atiende, documentos, impresos...",
+      "Es la capacidad de la entidad para ejecutar el servicio en las condiciones de derecho anunciadas y prometidas.",
+      "Todas las respuestas son correctas.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 239,
+    "q": "Y si hablamos en relación con la atención personal:",
+    "o": [
+      "Cortesía.",
+      "Cortesía,educación,empatía,profesionalidad y resolutividad.",
+      "Educación.",
+      "Empatía."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 240,
+    "q": "Ante un cliente irrazonable, nuestro trato ha de ser:",
+    "o": [
+      "Calma. Mantenerse firmes.",
+      "Permanecer impasibles. Conseguir cortos acuerdos.",
+      "Presentar argumentos.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 241,
+    "q": "La falta de comunicación entre los distintos departamentos de la empresa puede dar lugar a graves problemas, en ocasiones puede resultar difícil transmitir una noticia de forma interna en una empresa, por ello existen unos documentos para este fin. Entre ellos está el memorándum. El memorándum es:",
+    "o": [
+      "Su contenido debe estar referido a un solo tema",
+      "Una falta de comunicación.",
+      "Su contenido ha de estar referido a varios temas.",
+      "Un recordatorio sobre una información."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 242,
+    "q": "Es necesario que en todo acto comunicativo se den una serie de elementos y condiciones para que esta sea efectiva, de tal manera que en detrimento o ausencia de ellos no se produciría la misma. Uno de los elementos que nos podemos encontrar es el siguiente:",
+    "o": [
+      "Receptor: es la persona que comunica algo.",
+      "Receptor: es la vía por la que se transmite el mensaje.",
+      "Receptor: es la persona que recibe la información y la interpreta (es el que codifica el mensaje).",
+      "Receptor: es la persona que recibe la información y la interpreta (es el que descodifica el mensaje)."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 243,
+    "q": "La comunicación en el ámbito laboral se clasifica según los aspectos que se quieran destacar, y entre ellos nos podemos encontrar que la comunicación puede ser:",
+    "o": [
+      "Vertical u horizontal en función de su contenido.",
+      "Formal o informal en función de su direccionalidad.",
+      "Formal o informal en función de su estructura.",
+      "Vertical u horizontal en función de su estructura."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 244,
+    "q": "La comunicación informal pretende comunicar :",
+    "o": [
+      "Temas dependientes del trabajo.",
+      "Temas independientes del trabajo",
+      "Temas no relacionados con el trabajo.",
+      "Temas relacionados con información laboral"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 245,
+    "q": "Las personas perciben e interpretan el mensaje en distinta manera en función de sus distintas formas de pensamiento y cognición. El receptor, al interpretar el mensaje recibido, lo filtra en función de:",
+    "o": [
+      "Estereotipos.",
+      "Efecto halo.",
+      "Ninguna es correcta.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 246,
+    "q": "Cuando nos referimos al efecto halo, estamos hablando de :",
+    "o": [
+      "Impresión favorable sobre una persona generalizando sobre el aspecto de la misma.",
+      "Impresión desfavorable sobre una persona generalizando sobre el aspecto de la misma.",
+      "Impresión favorable o desfavorable sobre una persona generalizando sobre el aspecto de la misma.",
+      "Impresión generalizada sobre el aspecto de la persona."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 247,
+    "q": "Ya sabemos que en toda comunicación intervienen seis elementos básicos :",
+    "o": [
+      "Emisor y receptor.",
+      "Mensaje y canal.",
+      "Código y ruido.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 248,
+    "q": "Feed back (retroalimentación): consiste en facilitar a nuestro interlocutor información sobre cómo hemos percibido o entendido lo que nos está comunicando. Efectos positivos del feed back:",
+    "o": [
+      "Apoya y estimula modos de comportamiento negativos, cuando estos son reconocidos.",
+      "Corrige los modos de comportamiento negativo.",
+      "Apoya y estimula modos de comportamiento positivos, cuando estos son reconocidos ( \"Si no le he entendido mal, Vd. Está interesado en\").",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 249,
+    "q": "Feed back (retroalimentación): consiste en facilitar a nuestro interlocutor información sobre cómo hemos percibido o entendido lo que nos está comunicando. La retroalimentación la podemos emplear:",
+    "o": [
+      "Preguntando.",
+      "Confirmando.",
+      "La retroalimentación la podemos emplear preguntando o confirmando.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 250,
+    "q": "Efectos positivos del feed back:",
+    "o": [
+      "Apoya, estimula, corrige y aclara",
+      "Estimula",
+      "Corrige",
+      "Apoya"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 251,
+    "q": "Claves del feed back para el que recibe:",
+    "o": [
+      "No argumentar ni defender.",
+      "Sólo escuchar, pedir información y aclarar.",
+      "La eficacia de la ayuda depende también de la sinceridad del receptor.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 252,
+    "q": "Los efectos de la reformulación :",
+    "o": [
+      "Animamos a seguir hablando.",
+      "Sabremos más y con más precisión sobre las necesidades de nuestro interlocutor.",
+      "Demostraremos que hemos comprendido bien.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 253,
+    "q": "Componentes no verbales:",
+    "o": [
+      "La mirada, la expresión facial, la sonrisa, la apariencia, la distancia y proximidad, el tiempo de respuesta, y el contacto físico.",
+      "La sonrisa y la mirada no lo son..",
+      "La apariencia, no lo es.",
+      "Todas son falsas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 254,
+    "q": "Componentes paralingüísticos :",
+    "o": [
+      "La voz,la fluidez las perturbaciones y el tiempo del habla.",
+      "La fluidez no lo es.",
+      "El tiempo del habla no lo es.",
+      "La voz no lo es."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 255,
+    "q": "La mirada ejerce algunas funciones en la comunicación pues regula los turnos de palabra, ayuda a sincronizar, acompañar o comentar la palabra hablada, etc. Hay cuatro tipos básicos de miradas:",
+    "o": [
+      "Social, negocios, intima y amena.",
+      "Negocios, social, intima y de reojo.",
+      "Intima, social, negocios y central.",
+      "Todas son falsas"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 256,
+    "q": "En cuanto a la distancia y proximidad se podría decir que estas pueden variar en función del grado de relación con el interlocutor y de las pautas culturales. El espacio personal es el área donde no pueden entrar los intrusos también denominada burbuja personal. Cada persona necesita un espacio personal que puede variar según el sexo, edad, cultura, el espacio personal se puede clasificar en cuatro zonas:",
+    "o": [
+      "Zona íntima: comprende de 0 a 45 cm. En esta se puede sentir y oler a la otra persona. Solo está permitida a personas muy lejanas.",
+      "Zona intima : comprende de 0 a 45 cm. En esta se puede sentir y oler a la otra persona. Solo está permitida a personas muy cercanas.",
+      "La respuesta A es la correcta.",
+      "Todas son falsas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 257,
+    "q": "Tiempo de habla. Hablar durante mucho tiempo o no hablar nada se considera inadecuado en situaciones de dialogo; para que resulte agradable todos los participantes deberían hablar más o menos el mismo tiempo. Es decir:",
+    "o": [
+      "Emisor y receptor deben estar en distinto nivel.",
+      "Emisor y receptor deben estar en el mismo nivel.",
+      "La respuesta A es la correcta.",
+      "Todas son falsas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 258,
+    "q": "Niveles de comunicación. La comunicación se produce en diferentes niveles que debemos conocer, además de producirse en diferentes situaciones o contextos:",
+    "o": [
+      "Intrapersonal",
+      "Interpersonal",
+      "Grupal, y colectiva.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 259,
+    "q": "Conducta o comportamiento asertivo:",
+    "o": [
+      "Escucha no activa.",
+      "No hay empatía.",
+      "No hay autocontrol.",
+      "Escucha activa, empatía, autocontrol, acuerdo parcial, disco rayado, general expectativas, no juzgar. Aquí hablamos de características del comportamiento asertivo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 260,
+    "q": "La voz. En función de tono que utilicemos transmitiremos una sensación u otra y es por ello que resulta acertado distinguir los diferentes tipos de tono.",
+    "o": [
+      "Tono cálido. Paciente y ameno",
+      "Tono cálido. seguro. Sugerente y tranquilo.",
+      "Tono sugerente,pasivo y cálido.",
+      "Tono seguro, ameno y sugerente"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 261,
+    "q": "Al contestar una llamada:",
+    "o": [
+      "Debemos responder rápidamente, o lo antes posible.",
+      "Debemos usar en lo posible la siguiente frase. buenos días habla¿en que le puedo ayudar?",
+      "Saludemos a nuestro interlocutor con espontaneidad, hablando con voz clara y pausada.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 262,
+    "q": "Al transferir una llamada:",
+    "o": [
+      "Debemos transferir solo aquellas llamadas que no podemos atender. Y asegurarnos de conocer el funcionamiento del teléfono para poder transferir de forma correcta.",
+      "Antes de realizar dicha información se debe informar al usuario. Un momento, le transfiero la llamada al departamento correspondiente",
+      "Al transferir la llamada a otro sector, debemos explicar a nuestro compañero el motivo o motivos que el cliente tiene fruto de su demanda, así como su nombre para evitar repeticiones de datos por parte de nuestro interlocutor.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 263,
+    "q": "La voz, está formada por varios elementos:",
+    "o": [
+      "El volumen y el timbre.",
+      "El tono y el timbre.",
+      "El volumen, el timbre y el tono",
+      "Todas son falsas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 264,
+    "q": "El tiempo de respuesta es el intervalo temporal de silencio entre la terminación de una oración por parte del hablante y la iniciación de otra por parte de su interlocutor; esta denota determinantes actitudes:",
+    "o": [
+      "Una excesiva demora indica pasividad.",
+      "Una respuesta rápida indica agresividad.",
+      "Una respuesta ni larga ni corta es la adecuada, aunque depende en la situación en que se dé.",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 265,
+    "q": "¿Como se define un plan de autoprotección?",
+    "o": [
+      "Al informe en el que se precisa y establece como distribuir todos los medios ,tanto físicos como humanos,con los que dispone un edificio o servicio para hacer frente aún eventual emergencia o evacuación.",
+      "Al informe en el establece como distribuir todos los medios físicos ,con los que dispone un edificio o servicio para hacer frente aún eventual emergencia o evacuación.",
+      "Al informe en el que se precisa y establece como distribuir todos los medios humanos,con los que dispone un edificio o servicio para hacer frente aún eventual emergencia o evacuación.",
+      "Todas son falsas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 266,
+    "q": "¿En cuantas secciones se divide un plan de autoprotección?",
+    "o": [
+      "5",
+      "7",
+      "4",
+      "6"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 267,
+    "q": "Deben aparecer en los edificios oficiales los planos con indicación grafiada de las rutas de evacuación ,instalaciones contraincendios y sistemas de emergencia?",
+    "o": [
+      "Sí",
+      "No",
+      "Según el tipo de edificio.",
+      "todas son falsas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 268,
+    "q": "¿cómo se definen los medios de protección?",
+    "o": [
+      "como el conjunto de medios humanos y técnicos para prevenir ,combatir y eliminar los efectos de una emergencia",
+      "como el conjunto de medios humanos para prevenir ,combatir y eliminar los efectos de una emergencia.",
+      "como el conjunto de medios técnicos para prevenir ,combatir y eliminar los efectos de una emergencia.",
+      "Todas las respuestas son falsas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 269,
+    "q": "¿Cuáles son los medios de protección técnicos?",
+    "o": [
+      "Alarmas,instalaciones de detección,s y alumbrados especiales.",
+      "Alarmas,instalaciones de detección,medios para la extinción de incendios y alumbrados especiales.",
+      "Instalaciones de detección,medios para la extinción de incendios y alumbrados especiales.",
+      "Alarmas y alumbrados especiales."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 270,
+    "q": "¿Qué funciones tiene el Centro de Control y Comunicaciones?",
+    "o": [
+      "No existe tal centro",
+      "Es el encargado solo de comunicar los avisos de posibles situaciones de emergencias",
+      "Es el encargado de recibir todos los avisos de posibles situaciones de emergencias y trasmitirlos oportunamente,bajo la supervisión del jefe de emergencia.",
+      "Todas las respuestas son falsas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 271,
+    "q": "¿ Cómo debe ser El Plan de Autoprotección?",
+    "o": [
+      "Completo pero con una estructura y flexible que no permita su actualización y divulgación con poco esfuerzo.",
+      "Completo, pero con una estructura sencilla y flexible que permita su actualización y divulgación con poco esfuerzo.",
+      "Completo pero con una estructura homogénea y rápida que permita su actualización y divulgación con poco esfuerzo.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 272,
+    "q": "Las instalaciones de los equipos de sistemas centralizados de alarma pueden generar alarmas de que tipo:",
+    "o": [
+      "Solo de intrusismo y incendio.",
+      "No existen sistemas centralizados de alarma,solo individuales.",
+      "Incendios,intrusiones,humos,redes de comunicaciones,funcionamiento sistemas informáticos.",
+      "Todas las respuestas son falsas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 273,
+    "q": "De que dependerá la secuencia de actuación en las comunicaciones de emergencias?",
+    "o": [
+      "De la localización y de las características del evento.",
+      "Del tipo de secuencia sonora",
+      "de la rapidez con que se actúe",
+      "Todas las anteriores son falsas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 274,
+    "q": "¿ Qué tipo de situaciones de emergencias existen?",
+    "o": [
+      "Previsibles e imprevisibles.",
+      "Normales y Extrañas.",
+      "Previsibles y extrañas.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 275,
+    "q": "¿ En que sección de los planes de autoprotección contiene el Manual de gestión?",
+    "o": [
+      "Sección 1",
+      "Sección 2",
+      "Sección 3",
+      "Sección 4"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 276,
+    "q": "¿En que sección de los planes de autoprotección deben aparecer los planos del edificio con indicación grafiada de las rutas de evacuación,instalaciones contraincendios y sistemas de emergencias ?",
+    "o": [
+      "Sección 1",
+      "Sección 2",
+      "Sección 3",
+      "Sección 4"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 277,
+    "q": "¿ Qué tipos de componentes podemos diferenciar del proceso comunicador de salud?",
+    "o": [
+      "Relaciones,interacciones y proceso.",
+      "Relaciones,Transacciones y proceso",
+      "Procesos,comunicación y salud",
+      "Todas son falsas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 278,
+    "q": "¿ Qué tipos de barreras más comunes pueden dificultar el proceso comunicador haciéndolo en ocasiones ineficaz?",
+    "o": [
+      "Mecánicas,sociológicas y experimentales.",
+      "Mecánicas y experimentales.",
+      "Mecánicas o naturales,gnoseológicas y socio-psicológicas.",
+      "Todas son falsas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 279,
+    "q": "¿ De cuantas fases se compone por lo general el protocolo general de intervención en crisis y duelo?",
+    "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 280,
+    "q": "¿Cuales son las fases de la que se compone por lo general el Protocolo General de Intervención y Duelo?",
+    "o": [
+      "Fase previa,de comunicación, de intervención y fase de resolución.",
+      "Fase previa,de comunicación y de intervención .",
+      "Fase previa,de comunicación y de resolución",
+      "Todas son falsas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 281,
+    "q": "Las Barreras mecánicas o Naturales en la comunicación se deben:",
+    "o": [
+      "No existen.",
+      "Cuando se producen ruidos ambientales,la distancia entre los hablantes no es la correcta o cuabdo una terceras personas interrumpen la comunicación y distrae de la misma",
+      "La mala conexión de las lineas.",
+      "Todas son falsas"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 282,
+    "q": "Las barreras gnoseológicas relativas al conocimiento en la comunicación se producen por :",
+    "o": [
+      "Por la incultura del sujeto que emite o recibe el mensaje,por poca experiencia, o ignorancia",
+      "Por falta de atención a lo que se le dice.",
+      "Por la falta de empatía del sujeto.",
+      "Todas son falsas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 283,
+    "q": "¿Qué son las señales no verbales del engaño y ocultamiento?",
+    "o": [
+      "Son los intentos de ocultamiento por parte de los pacientes.",
+      "Son los intentos de ocultamiento por parte de los pacientes y también del personal que los atiende.",
+      "Son los intentos de ocultamiento por parte del personal que los atiende a los pacientes.",
+      "Todas son falsas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 284,
+    "q": "¿Qué son las barreas Socio-Psicológicas?",
+    "o": [
+      "Son aquellas que el sujeto no tiene como validas y bien fundamentadas y que actúan de elementos de bloqueo ante nuevas informaciones que le pretendan transmitir,",
+      "Son aquellas que el sujeto tiene como validas y bien fundamentadas y que no actúan de elementos de bloqueo ante nuevas informaciones que le pretendan transmitir,",
+      "Son aquellas que el sujeto tiene como validas y bien fundamentadas y que actúan de elementos de bloqueo ante nuevas informaciones que le pretendan transmitir,",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 285,
+    "q": "¿ qué otro tipo de barreras Socio-Psicológicas existen?",
+    "o": [
+      "La Critica y la amenaza",
+      "El elogio manipulador y los argumentos lógicos",
+      "La Orden y el tranquilizar",
+      "Todas las anteriores son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 286,
+    "q": "¿Cómo debemos comunicar las malas noticias?",
+    "o": [
+      "No las comunicaremos para evitar malestar a los pacientes.",
+      "Hay que comunicarla desde una perspectiva holística,humanizando al paciente en todo momento y con optimismo",
+      "La comunicaremos solo de forma escrita.",
+      "Todas son falsas"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 287,
+    "q": "¿ Qué debemos evitar en el trato y actitud hacia mayores discapacitados?",
+    "o": [
+      "Expresiones como: que lastima o pobrecito",
+      "Violar la distancia afectiva.",
+      "Interrumpir las manifestaciones de dolor o de silencia.",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 288,
+    "q": "¿ Qué actitud es la correcta en el trato hacia mayores discapacitados?",
+    "o": [
+      "Aceptar a la persona tal como es.",
+      "Llamar a la persona por su nombre y tratarla de Usted.",
+      "No utilizar una jerga infantil",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 289,
+    "q": "Cuando nos referimos a personas con discapacidad sensorial, hablamos de:",
+    "o": [
+      "Discapacidad visual.",
+      "Discapacidad auditiva.",
+      "Discapacidad auditiva y visual.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 290,
+    "q": "Se puede definir a las personas sordas.",
+    "o": [
+      "A las personas con una pérdida total de visión.",
+      "Estas personas obtienen información por vía auditiva y táctil principalmente.",
+      "Las respuestas A y B son correctas.",
+      "Se puede definir a las personas sordas como aquellas que tienen una pérdida auditiva, en mayor o menor grado, desde sordera profunda a sordera leve o moderada (hipoacúsicos), y encuentran en su vía cotidiana barreras de comunicación."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 291,
+    "q": "La sordoceguera:",
+    "o": [
+      "Es una discapacidad auditiva.",
+      "Es una discapacidad visual.",
+      "Es una discapacidad física.",
+      "La sordoceguera es una discapacidad que resulta de la combinación de dos deficiencias sensoriales (visual y auditiva), genera en las personas que la padecen, problemas de comunicación únicos y necesidades especiales derivadas de la dificultad para percibir de manera global, conocer y, por tanto, interesarse y desenvolverse en su entorno."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 292,
+    "q": "Una discapacidad física:",
+    "o": [
+      "Es cuando la persona va siempre en silla de ruedas.",
+      "Nunca se le vera en silla de ruedas.",
+      "Las respuestas AyB son correctas.",
+      "A pesar de que solemos asociar discapacidad física con sillas de ruedas, hay que tener en cuenta que no todos la usan, ya que también pueden valerse de muletas, bastones, o incluso no necesitar ningún tipo de apoyo en ese aspecto."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 293,
+    "q": "Discapacidad psiquiátrica o trastorno mental. Existen distintos tipos de enfermedades mentales, entre ellos:",
+    "o": [
+      "Los trastornos del estado de ánimo.",
+      "Los trastornos psicóticos, los trastornos de ansiedad, los trastornos de la personalidad.",
+      "Los trastornos del sueño, los trastornos de conducta alimentaria.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 294,
+    "q": "La mayoría de las enfermedades mentales",
+    "o": [
+      "La mayoría de las enfermedades mentales, no se perciben físicamente, son invisibles, lo que contribuye a que se mantenga la confusión que existe entre las distintas patologías.",
+      "Son alteraciones que percibimos visualmente, solo con verlos.",
+      "Son alteraciones que percibimos auditivamente solo con escucharlos.",
+      "Las respuestas B y C son correctas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 295,
+    "q": "Las lenguas de signos son un tipo de comunicación:",
+    "o": [
+      "Verbal, de carácter viso-gestual.",
+      "No verbal, de carácter gestual.",
+      "Verbal, de expresión oral.",
+      "No verbal, de carácter visual."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 296,
+    "q": "Lengua de signos:",
+    "o": [
+      "Es la lengua natural de las personas con dificultad visual.",
+      "Es la lengua única y universal para las personas con discapacidad sordoceguera.",
+      "A y B son correctas.",
+      "Es la lengua natural de las personas sordas. La lengua de signos no es universal. Cada país posee su propio idioma. En España se utiliza la Lengua de Signos Española (LSE), y en el ámbito de Cataluña, la Lengua de Signos Catalana (LSC)."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 297,
+    "q": "En el lenguaje de la discapacidad auditiva se habla de sordera prelocutiva cuando:",
+    "o": [
+      "La sordera es adquirida a través de alguna enfermedad o accidente.",
+      "La sordera cuando se ha adquirido las técnicas de la lengua oral.",
+      "Todas las respuestas son erróneas.",
+      "La sordera antes de adquirir las técnicas de la lengua oral."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 298,
+    "q": "Para comunicarnos de forma eficaz con personas de discapacidad física:",
+    "o": [
+      "Se deberá aumentar el tiempo de respuesta en el caso de número de llamadas antes de que salte el contestador para las personas con dificultades físicas.",
+      "Le desplazaremos sin preguntarle primero si quiere que le ayudemos.",
+      "Cuando la persona se haya sentado, alejaremos de ella su andador, muletas o bastón.",
+      "Se deberá reducir el tiempo necesario para atender a una persona con problemas de movilidad, dejando que haga las cosas por sí misma."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 299,
+    "q": "Para comunicarnos de forma eficaz con personas de discapacidad auditiva:",
+    "o": [
+      "Debemos vocalizar y aumentar el volumen de voz ligeramente, pero sin gritar.",
+      "Debemos utilizar un ritmo acelerado, sin que parezca exagerado.",
+      "No debemos preocuparnos por nuestros gestos",
+      "Si la persona no termina de expresar su idea, debemos apresurarle."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 300,
+    "q": "Dentro de las acciones que se pueden llevar a cabo para facilitar la comunicación telefónica a una persona con discapacidad auditiva esta:",
+    "o": [
+      "La indicación visual de sonidos generados para las personas con discapacidad auditiva.",
+      "La videotelefonía para la comunicación entre las personas sordas, ya que permite ver al interlocutor y comunicarse en directo con él a través de la lengua de signos.",
+      "El Centro de Intermediación telefónica, que pone en contacto a cualquier persona sorda u oyente, independientemente del modelo de teléfono.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  }
+]

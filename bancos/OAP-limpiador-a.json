@@ -1,0 +1,3302 @@
+[
+  {
+    "numero": 1,
+    "q": "Entre las razones actuales que provocan cambios en la percepción de la limpieza como un tema fundamental, ¿cuál de las siguientes destaca más?",
+    "o": [
+      "El incremento en los estándares de vida.",
+      "Las transformaciones culturales.",
+      "El avance de la tecnología.",
+      "La creación de nuevos entornos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 2,
+    "q": "¿En qué contextos la limpieza adquiere un papel crucial para prevenir posibles enfermedades o el deterioro de las instalaciones?",
+    "o": [
+      "En residencias de temporada o segundas viviendas.",
+      "En residencias de ancianos, ambulatorios y hospitales.",
+      "En áreas comunitarias o pisos en edificios de departamentos.",
+      "Ninguna de las opciones anteriores."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 3,
+    "q": "¿En qué situaciones la limpieza tradicional ya no es suficiente?",
+    "o": [
+      "En compañías de alta tecnología.",
+      "En grandes establecimientos comerciales.",
+      "En residencias para personas mayores.",
+      "En todas las anteriores."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 4,
+    "q": "Ante una situación en la que la limpieza es considerada un problema, que demanda para su solución de personal capacitado en el uso de las técnicas de limpieza, ¿qué es lo que prima en el ámbito empresarial?",
+    "o": [
+      "La eficiencia y la sostenibilidad.",
+      "La calidad y la economía.",
+      "La equidad y la sostenibilidad.",
+      "La solidaridad y la empatía."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 5,
+    "q": "El componente principal del polvo vegetal en otoño consiste principalmente en:",
+    "o": [
+      "El polen.",
+      "Los residuos de las raíces.",
+      "Restos de plantas procedentes de su descomposición.",
+      "Las semillas en el aire."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 6,
+    "q": "La procedencia del polvo elevado por los vehículos y el viento en las carreteras es:",
+    "o": [
+      "De origen físico y químico.",
+      "De origen biológico y físico.",
+      "De origen mineral y/o químico.",
+      "De origen vegetal y químico."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 7,
+    "q": "El tipo predominante de polvo en suspensión en la mayoría de las ciudades es:",
+    "o": [
+      "Polvo de tipo físico.",
+      "Polvo de tipo químico.",
+      "Polvo de tipo mineral.",
+      "Polvo de tipo vegetal."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 8,
+    "q": "La principal fuente de producción de polvo en las ciudades proviene mayoritariamente de:",
+    "o": [
+      "Las chimeneas de fábricas.",
+      "Los establecimientos de restauración.",
+      "Los automóviles.",
+      "Los humos de calefacción doméstica."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 9,
+    "q": "¿Qué enfermedad respiratoria suele ser causada con mayor frecuencia por el polvo, especialmente el doméstico?",
+    "o": [
+      "Tuberculosis.",
+      "Neumonías.",
+      "Bronquiolitis.",
+      "Asma."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 10,
+    "q": "¿Cuántas bacterias pueden encontrarse en un gramo de polvo?",
+    "o": [
+      "Puede contener hasta 100.000 bacterias.",
+      "Puede contener hasta 250.000 bacterias.",
+      "Puede contener hasta 500.000 bacterias.",
+      "Puede contener hasta 1.500.000 bacterias."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 11,
+    "q": "¿Cuál es el método adecuado para eliminar el cemento y sus manchas?",
+    "o": [
+      "Fregar, frotar y usar detergente alcalino.",
+      "El empleo de productos ácidos.",
+      "Fregar, frotar y emplear detergente neutro.",
+      "Ninguna de las opciones anteriores es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 12,
+    "q": "¿Cuál de las siguientes consecuencias no está asociada con la suciedad?",
+    "o": [
+      "Alteración significativa de la estética.",
+      "Interferencia en la actividad normal.",
+      "Constitución de una amenaza para la salud.",
+      "Puede acarrear todas las consecuencias anteriores."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 13,
+    "q": "La limpieza rutinaria se llama así porque se efectúa:",
+    "o": [
+      "De la misma manera en todo momento.",
+      "Por las mismas personas constantemente.",
+      "Con un costo siempre igual.",
+      "Con una periodicidad fija"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 14,
+    "q": "La limpieza que no está programada y surge debido a una necesidad, se llama limpieza:",
+    "o": [
+      "Rutinaria.",
+      "A fondo.",
+      "De mantenimiento.",
+      "Extraordinaria."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 15,
+    "q": "Una limpieza exhaustiva es una limpieza:",
+    "o": [
+      "Rudimentaria.",
+      "En fino.",
+      "Excepcional.",
+      "Posterior a una obra."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 16,
+    "q": "¿Cuál de los siguientes factores que influyen en la limpieza, se busca minimizar?",
+    "o": [
+      "Acción química.",
+      "Humedad.",
+      "Temperatura.",
+      "Acción mecánica o trabajo físico."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 17,
+    "q": "¿Cuál es el efecto de los medios técnicos actuales de limpieza?",
+    "o": [
+      "Nos permiten realizar un trabajo de calidad con menor esfuerzo.",
+      "Nos permiten realizar un trabajo de calidad a pesar de requerir más tiempo.",
+      "Nos permiten llevar a cabo un trabajo más eficiente pero menos efectivo.",
+      "Nos permiten llevar a cabo un trabajo más efectivo pero menos eficiente."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 18,
+    "q": "¿Cómo se denomina a toda partícula que se encuentra en estado libre en una superficie o suspendida en la atmósfera?",
+    "o": [
+      "Contaminación.",
+      "Aerosol.",
+      "Polvo.",
+      "Vapor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 19,
+    "q": "¿De qué parámetros depende la velocidad de caída de las partículas de polvo?",
+    "o": [
+      "Depende del tamaño y la forma.",
+      "Depende del tamaño y el peso específico.",
+      "Depende de la forma y el peso específico.",
+      "Depende del tamaño, la forma y el peso específico que posea."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 20,
+    "q": "¿Dónde puede encontrarse el polvo?",
+    "o": [
+      "En la superficie de cualquier mueble, pared o suelo.",
+      "En la superficie de cualquier objeto.",
+      "En suspensión en la atmósfera.",
+      "En todos los lugares mencionados anteriormente."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 21,
+    "q": "¿Qué tipo de polvo tiende a depositarse con mayor facilidad en el suelo?",
+    "o": [
+      "El polvo grueso.",
+      "El polvo mediano.",
+      "El polvo fino.",
+      "El polvo ultrafino o micropolvo."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 22,
+    "q": "La cristalización:",
+    "o": [
+      "Es el tratamiento idóneo para piedras porosas y calcáreas.",
+      "Se aplica con máquina de chorro de arena.",
+      "El método de aplicación es mediante fregona industrial.",
+      "Son correctas las respuestas a) y c)."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 23,
+    "q": "¿Qué tipo de mopa es recomendable para aplicar las emulsiones?",
+    "o": [
+      "Mopa de algodón usado.",
+      "Mopa con los flecos abiertos.",
+      "Mopa de fibra metálica.",
+      "Las opciones a) y b) son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 24,
+    "q": "Las emulsiones:",
+    "o": [
+      "Se deben aplicar en capas finas",
+      "Se ha de aplicar al menos dos capas.",
+      "Pueden ser procesadas por máquinas de alta velocidad.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 25,
+    "q": "Para la aplicación de la cristalización:",
+    "o": [
+      "Utilizaremos productos que contengan fluosilicatos.",
+      "Limitaremos la aplicación a fluosilicatos combinados con ceras.",
+      "La cristalización se logra mediante el uso de decapantes.",
+      "Ninguna de las opciones es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 26,
+    "q": "Para aplicar la primera capa de emulsiones de suelos:",
+    "o": [
+      "Se dejará una separación de medio palmo respecto al zócalo.",
+      "Se apartará un palmo del zócalo.",
+      "Se distanciará un palmo y medio del zócalo.",
+      "Cubrirá la totalidad de la superficie del suelo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 27,
+    "q": "El grado de agresividad de un disco abrasivo, viene determinado por:",
+    "o": [
+      "Su color.",
+      "Su densidad.",
+      "Su tamaño.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 28,
+    "q": "¿Cuál es la función de los discos abrasivos?",
+    "o": [
+      "Distribuir el producto.",
+      "Facilitar la acción química del producto a través de un movimiento mecánico.",
+      "Retirar la suciedad disuelta y dar brillo.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 29,
+    "q": "¿Cómo debe responder el tipo de pavimento según el lugar y la actividad de destino?",
+    "o": [
+      "Debe responder a medidas de seguridad (por ejemplo: ser ignífugo)",
+      "Debe responder a mayor confort.",
+      "Debe responder a la decoración y a la estética.",
+      "Debe responder a exigencias variadas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 30,
+    "q": "¿Qué características fundamentales debe tener el pavimento de una biblioteca?",
+    "o": [
+      "Estéticas.",
+      "De resistencia al tránsito.",
+      "De aislamiento térmico.",
+      "De aislamiento acústico."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 31,
+    "q": "De las siguientes características, ¿cuál es la que deben cumplir todos los pavimentos?",
+    "o": [
+      "Estético.",
+      "Antideslizante.",
+      "Confort.",
+      "Aislamiento acústico."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 32,
+    "q": "¿Cuál de las siguientes afirmaciones es cierta?",
+    "o": [
+      "Un suelo brillante es más seguro.",
+      "Un suelo brillante es más resbaladizo.",
+      "Un suelo brillante está más limpio.",
+      "Todo lo anterior puede ser falso."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 33,
+    "q": "¿Cómo se denomina a la baldosa de arcilla?",
+    "o": [
+      "De cemento.",
+      "Catalana.",
+      "De hormigón.",
+      "Andaluza."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 34,
+    "q": "¿Cuál de las siguientes afirmaciones sobre los suelos porosos no es cierta?",
+    "o": [
+      "Son suelos generalmente duros.",
+      "La suciedad de estos suelos es difícil de sacar.",
+      "Resistentes al desgaste.",
+      "Son calientes."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 35,
+    "q": "Todo lo que se expone de los suelos de madera es cierto, excepto que:",
+    "o": [
+      "Son suelos porosos.",
+      "Los limpiadores de estos suelos se dedican a su mantenimiento.",
+      "Presentan un buen aislamiento térmico",
+      "Una de las acciones de los limpiadores sobre los mismos es la aplicación de barnices."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 36,
+    "q": "La principal amenaza para la madera es:",
+    "o": [
+      "La grasa.",
+      "Los barnices.",
+      "Las pinturas.",
+      "El agua."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 37,
+    "q": "¿Cuál de estos suelos describirías como blando y liso?",
+    "o": [
+      "Madera de abedul.",
+      "De hormigón.",
+      "De PVC.",
+      "De gres"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 38,
+    "q": "¿Cuál de estos suelos se denomina de PVC?",
+    "o": [
+      "Sintasol.",
+      "Plaquetas.",
+      "Gres.",
+      "Ninguno de los anteriores."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 39,
+    "q": "¿Qué características tienen los suelos de goma?",
+    "o": [
+      "Son rugosos o porosos.",
+      "Son duros.",
+      "No acumulan bacterias.",
+      "Son malos aislantes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 40,
+    "q": "¿Cuál de los siguientes tipos de suelo es duro de forma homogénea, y liso?",
+    "o": [
+      "Suelo de granito.",
+      "Suelo de terrazo.",
+      "Suelo de mármol.",
+      "Suelo de travertino."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 41,
+    "q": "Las moquetas se consideran suelos del tipo:",
+    "o": [
+      "Porosos",
+      "Blandos y lisos.",
+      "Duros y lisos.",
+      "Textiles."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 42,
+    "q": "¿Qué otro material se asemeja al granito y podría ser confundido con él?",
+    "o": [
+      "Con gres.",
+      "Con terrazo.",
+      "Con mármol.",
+      "Con travertino."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 43,
+    "q": "¿En qué casos se pueden utilizar los sistemas de limpieza?",
+    "o": [
+      "Se pueden emplear cuando se les haya aplicado alguna emulsión a los suelos con antelación.",
+      "Se pueden emplear cuando sean suelos vitrificados y lisos que permitan que las herramientas se deslicen por ellos con facilidad.",
+      "Se pueden emplear cuando previamente los suelos hayan sido cristalizados.",
+      "Se puede emplear en todos los casos anteriores."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 44,
+    "q": "En general, para hacer uso de los sistemas de limpieza:",
+    "o": [
+      "Deben emplearse exclusivamente detergentes muy eficaces como los ácidos.",
+      "Tiene que evitarse todo tipo de acción mecánica personal.",
+      "Hay que aprender a manejar las herramientas de limpieza, a fin de adquirir la destreza suficiente y poder utilizarlas en el puesto de trabajo con soltura y eficacia.",
+      "Hay que poseer estudios superiores profesionales, ciclos superiores de formación profesional o equivalentes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 45,
+    "q": "Para evitar daños corporales, ¿qué posición del trabajador es la más idónea en el empleo de los sistemas de limpieza?",
+    "o": [
+      "Sentada.",
+      "De pie, con una cierta inclinación.",
+      "De pie, erguida.",
+      "Tendida."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 46,
+    "q": "La utilización de herramientas tradicionales en el trabajo de limpieza puede ocasionar daños corporales si no se adopta una posición espacial adecuada, siendo el más común de todos:",
+    "o": [
+      "Las cefaleas (dolores de cabeza).",
+      "Los dolores de espalda.",
+      "Los dolores de miembros superiores, especialmente lado derecho.",
+      "Los dolores de miembros inferiores, especialmente rodilla del lado derecho."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 47,
+    "q": "¿Qué barrido de exteriores de la forma tradicional es el más comúnmente usado hoy en día?",
+    "o": [
+      "Barrido de parques.",
+      "Barrido de calles.",
+      "Barrido de vestíbulos.",
+      "Barrido de plazas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 48,
+    "q": "Las escobas en interiores únicamente deben usarse, tras el barrido húmedo, para recoger:",
+    "o": [
+      "Los desperdicios sólidos que queden.",
+      "El polvo generado por otras prácticas.",
+      "Las manchas que deja el equipo de limpieza.",
+      "Nunca se deben usar las escobas en interiores."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 49,
+    "q": "¿Con qué utensilio debe realizarse el barrido tradicional en seco?",
+    "o": [
+      "Mopa.",
+      "Escoba.",
+      "Escobón.",
+      "Son ciertas las respuestas b) y c)."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 50,
+    "q": "La elección de un sistema u otro de barrido en seco de suelos,",
+    "o": [
+      "Depende de la herramienta que se emplee, la persona que lo realice y de la calidad exigida.",
+      "Depende de la calidad exigida, del lugar donde se deba realizar y de la naturaleza de la superficie que haya que limpiar.",
+      "Depende de la calidad exigida, del lugar donde se deba realizar y de la herramienta que se emplee.",
+      "Depende del lugar donde se deba realizar, la persona que lo realice y de la naturaleza de la superficie que haya que limpiar."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 51,
+    "q": "¿En qué espacios interiores se realiza actualmente el barrido en seco de suelos?",
+    "o": [
+      "En casas particulares.",
+      "En tiendas y comercios pequeños.",
+      "En talleres y almacenes.",
+      "En vestíbulos de terrazas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 52,
+    "q": "¿Qué escobón se emplea para el barrido en seco de superficies donde hubiera agua o grasa?",
+    "o": [
+      "El escobón de cerdas naturales.",
+      "El escobón de cerdas plásticas.",
+      "El escobón de mijo",
+      "El escobón de maíz"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 53,
+    "q": "La escoba de brazo o de barrendero se usa principalmente para limpiar:",
+    "o": [
+      "Aparcamientos.",
+      "Tiendas y comercios pequeños.",
+      "Talleres y almacenes.",
+      "La calle."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 54,
+    "q": "Cuál de las afirmaciones siguientes no es correcta respecto al método de barrido en seco:",
+    "o": [
+      "No barrer en bandas paralelas.",
+      "Para el adecuado barrido, se debe empujar la escoba hacia adelante de uno mismo.",
+      "Barrer en forma de \"pétalos de flores\"",
+      "Para el adecuado barrido, se debe desplazar la escoba a un lado mirando lo que se acaba de barrer."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 55,
+    "q": "¿Cuál de las siguientes afirmaciones no es un inconveniente del barrido en seco?",
+    "o": [
+      "Devuelve al ambiente gran cantidad de polvo fino que volverá a depositarse más o menos rápidamente sobre la superficie barrida o los muebles.",
+      "Es un sistema lento.",
+      "Obliga al operario a ventilar el lugar que debe limpiar antes y después de su trabajo y a respirar polvo.",
+      "Es muy eficaz."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 56,
+    "q": "¿Qué barridos dan un elevado rendimiento comparado con otro?",
+    "o": [
+      "El barrido en seco es más eficaz que el barrido húmedo.",
+      "El barrido húmedo es más eficaz que el barrido en seco.",
+      "Ambos barridos poseen iguales rendimientos.",
+      "Ambos barridos son poco eficaces, o su rendimiento es casi nulo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 57,
+    "q": "¿Qué método de barrido es intermedio entre el barrido y el fregado?",
+    "o": [
+      "El barrido plus.",
+      "El barrido en seco.",
+      "El barrido húmedo.",
+      "El barrido trans."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 58,
+    "q": "¿En qué tipo de suelos se recomienda el barrido húmedo?",
+    "o": [
+      "En los suelos de grandes oficinas y de centros comerciales.",
+      "En los suelos de hospitales y centros de enseñanza.",
+      "Los suelos de aeropuertos y pasillos de universidades.",
+      "En todos los anteriores es recomendable."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 59,
+    "q": "¿Qué método suele usarse para el barrido húmedo?",
+    "o": [
+      "Mopa húmeda.",
+      "Escoba con cerdas naturales húmedas.",
+      "Escobón con cerdas plásticas humedecidas.",
+      "Escoba con cerdas de mijo humedecidas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 60,
+    "q": "¿Cómo estará dividida la bañera dosificadora empleada en el barrido húmedo?",
+    "o": [
+      "En dos secciones, una para la solución desinfectante y otra para detergente.",
+      "En tres secciones: para el agua, el desinfectante y el detergente.",
+      "En dos secciones, una para la emulsión y otra para el cristalizador o cera.",
+      "No tendrá divisiones, encontrándose todo en el mismo lugar."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 61,
+    "q": "¿Con qué antelación se debe impregnar la mopa con producto atrapapolvo antes de su utilización con el fin de que resulte eficaz?",
+    "o": [
+      "1 minuto.",
+      "2 minutos.",
+      "5 minutos.",
+      "10 minutos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 62,
+    "q": "El barrido húmedo debe iniciarse recorriendo la estancia:",
+    "o": [
+      "En bandas paralelas.",
+      "En forma de \"pétalos de flores\"",
+      "En zigzag sin pasar dos veces por el mismo lugar.",
+      "En zigzag pasando dos veces por el mismo lugar."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 63,
+    "q": "Respecto a la mopa empleada en barridos húmedos, qué afirmación no es cierta:",
+    "o": [
+      "Si es desechable, se tira.",
+      "La mopa sucia se desprende con la mano, tirando de ella y apretando el botón del mecanismo.",
+      "Si la mopa no es desechable, se introduce en el saco de mopas sucias.",
+      "Las mopas no desechables se lavan en la lavadora para volver a utilizarlas en un próximo servicio."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 64,
+    "q": "¿Cuántos lavados dura una mopa para barridos húmedos?",
+    "o": [
+      "200.",
+      "350.",
+      "700.",
+      "1000."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 65,
+    "q": "¿ De estas opciones cual estaría considerada como zona crítica en un Hospital?",
+    "o": [
+      "Banco de Sangre.",
+      "Paritorio.",
+      "Sala de Curas.",
+      "A y B son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 66,
+    "q": "¿ Cuándo una enfermedad se transmite desde el suelo, ¿de qué tipo es?",
+    "o": [
+      "Por aire.",
+      "Directa por contacto.",
+      "Indirecta.",
+      "Por simbiosis."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 67,
+    "q": "¿ Qué factor o factores contribuyen a la contaminación del ambiente?",
+    "o": [
+      "El utilizar técnicas básicas de higiene por profesionales de la salud.",
+      "Aquellos revestimientos que son adecuados y de fácil limpieza.",
+      "El contacto de las manos de los profesionales con las superficies.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 68,
+    "q": "¿ En qué medida el servicio de limpieza contribuye a mantener la salud de los pacientes?",
+    "o": [
+      "En reducir la posibilidad de transmisión de infecciones provenientes de fuentes inanimadas.",
+      "En reducir la posibilidad de transmisión de infecciones que provengan del personal.",
+      "En reducir la posibilidad de transmisión de infecciones que provengan de otros pacientes.",
+      "En reducir la posibilidad de problemas nutricionales."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 69,
+    "q": "¿ Qué zona hospitalaria es considerada de bajo riesgo?",
+    "o": [
+      "Las cámaras mortuorias.",
+      "Los quirófanos.",
+      "El salón de actos.",
+      "La sala de cirugía menor en atención primaria."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 70,
+    "q": "De estas infecciones, ¿en cuál de ellas el reservorio es animal?",
+    "o": [
+      "Fiebre Q.",
+      "Disentería.",
+      "Tétanos.",
+      "Sarampión."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 71,
+    "q": "¿ A qué se refiere la contagiosidad?",
+    "o": [
+      "A la capacidad para multiplicarse el agente causal en los tejidos, dando o no lugar a la enfermedad.",
+      "A la capacidad de la gente para extenderse.",
+      "A la capacidad del agente causante para salir del huésped.",
+      "A la relación entre el parásito y el huésped."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 72,
+    "q": "¿ Qué afirmación no es correcta con respecto a los desinfectantes?",
+    "o": [
+      "No tienen capacidad para destruir todas las formas de resistencia de las bacterias.",
+      "Las personas deben evitar el contacto directo de los desinfectantes.",
+      "Éstos nunca presentan toxicidad.",
+      "Los procesos de desinfección de superficies se realiza con agentes químicos (desinfectantes)"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 73,
+    "q": "¿ Se denomina el medio libre de microorganismos patógenos, cómo?",
+    "o": [
+      "Aseado.",
+      "Higiénico.",
+      "Limpio.",
+      "Aséptico."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 74,
+    "q": "¿ El procedimiento físico y químico orientado a la eliminación de suciedades y residuos, se denomina?",
+    "o": [
+      "Esterilización.",
+      "Desinfección.",
+      "Limpieza.",
+      "Higiene."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 75,
+    "q": "¿ Cómo se definen las zonas críticas o de alto riesgo hospitalario?",
+    "o": [
+      "Aquellas zonas hospitalarias donde el tipo de asistencia, actividad o riesgo, la concentración de placas patógenas es alta y donde es necesaria una mayor incidencia en la limpieza.",
+      "Aquellas zonas hospitalarias que por el tipo de actividad están libres de la presencia de patógenos.",
+      "Aquellas zonas hospitalarias donde la concentración de placas patógenas es baja y es necesario realizar la limpieza diaria.",
+      "Todas las anteriores son zonas críticas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 76,
+    "q": "¿ La interacción agente/ huésped en la que existe beneficio para el agente o el huésped, pero sin perjuicio para el otro, se denomina?",
+    "o": [
+      "Infección.",
+      "Parasitismo.",
+      "Comensalismo.",
+      "Simbiosis."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 77,
+    "q": "¿ Cómo se define al sujeto sano susceptible?",
+    "o": [
+      "Sujeto enfermo que no manifiesta síntomas.",
+      "Todo sujeto sano incapaz de enfermar.",
+      "Primer eslabón de la cadena epidemiológica.",
+      "Todo sujeto sano capaz de enfermar."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 78,
+    "q": "¿ Cuál de los siguientes es un factor epidemiológico secundario?",
+    "o": [
+      "Edad.",
+      "Agente causal.",
+      "Fuente.",
+      "Reservorio."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 79,
+    "q": "¿ Cuál de estas zonas hospitalarias está considerada de medio riesgo?",
+    "o": [
+      "Capilla.",
+      "Sala de curas.",
+      "Banco de sangre.",
+      "Hemodinámica."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 80,
+    "q": "¿ Cuál de estos es un requisito a cumplir por un agente causal de una enfermedad infecciosa según los postulados de Koch?",
+    "o": [
+      "Se debe encontrar siempre el microorganismo en la enfermedad.",
+      "No será posible aislar y cultivar al microorganismo desde las lesiones",
+      "El microorganismo no dará lugar a respuesta inmune detectable en laboratorio.",
+      "Al inocular el microorganismo en un animal susceptible, no se producirá la enfermedad."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 81,
+    "q": "¿ Qué tipo de medio de limpieza es la temperatura",
+    "o": [
+      "Es un medio físico.",
+      "Es un medio biotecnológico.",
+      "Es un medio mecánico.",
+      "Es un medio químico."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 82,
+    "q": "¿ De estos, cuál de ellos es importante para el control de las infecciones en los hospitales?",
+    "o": [
+      "La desinfección.",
+      "La higiene.",
+      "La limpieza.",
+      "Todos son importantes."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 83,
+    "q": "La desinfección es un tipo de medio de limpieza,...",
+    "o": [
+      "Medio húmedo.",
+      "Medio mecánico.",
+      "Medio físico.",
+      "Medio químico."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 84,
+    "q": "¿ A la capacidad de la gente etiológico para extenderse, se le conoce como?",
+    "o": [
+      "Patogenicidad.",
+      "Virulencia.",
+      "Contagiosidad.",
+      "Infectividad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 85,
+    "q": "¿ De qué factor depende la duración de la contagiosidad?",
+    "o": [
+      "Del patógeno.",
+      "Del huésped.",
+      "Del tratamiento recibido.",
+      "Del factor extremo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 86,
+    "q": "¿ Dentro del reservorio humano. Qué tipo de portador es aquel que elimina gérmenes no patógenos?",
+    "o": [
+      "Portador sano.",
+      "Portador precoz.",
+      "Portador convaleciente.",
+      "Portador paradójico."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 87,
+    "q": "¿ Por término medio la limpieza general en la zona de lencería se hará?",
+    "o": [
+      "Cada 15 días.",
+      "Cada 3 meses.",
+      "Cada semana.",
+      "A diario al ser una zona muy sensible."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 88,
+    "q": "¿ Como método de desinfección para el tratamiento de la leche se utiliza?",
+    "o": [
+      "El hervido a 100 °C.",
+      "El autoclave.",
+      "La pasteurización.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 89,
+    "q": "¿ Cuál de estas afirmaciones es correcta?",
+    "o": [
+      "La limpieza es la eliminación parcial de los microorganismos de superficies animadas.",
+      "La limpieza es el retiro de suciedad visible con agua y jabón (o detergente).",
+      "La limpieza es la inclusión total de todos los microorganismos de superficies inanimadas.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 90,
+    "q": "¿ Al empapar la bayeta en una solución y luego fregar con ella, se le denomina como técnica de desinfección por?",
+    "o": [
+      "Aerosol.",
+      "Fumigación.",
+      "Loción.",
+      "Inmersión."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 91,
+    "q": "¿ La técnica de desinfección que emplea la forma de aerosol en gotas microscópicas (menores de 20 micras de diámetro), se conoce cómo?",
+    "o": [
+      "Brumas.",
+      "Fumigar.",
+      "Pulverizar.",
+      "Inmersión."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 92,
+    "q": "¿ Cuál de estos desinfectantes posee el nivel más bajo de desinfección?",
+    "o": [
+      "Alcohol de 70 °C.",
+      "Agua oxigenada.",
+      "Agua yodada.",
+      "Amonio cuaternario."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 93,
+    "q": "¿ Qué métodos de limpieza hospitalaria podemos decir que son correctos?",
+    "o": [
+      "Rutinaria y terminal.",
+      "De barrido.",
+      "De fregado.",
+      "De enjuagado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 94,
+    "q": "¿ Se conoce como desinfección al procedimiento de?",
+    "o": [
+      "Eliminación de bacterias y virus de superficies u objetos mediante el uso de productos químicos.",
+      "Eliminación en su totalidad a todas las formas de vida microbianas que pueda contener una superficie u objeto, incluyendo bacterias, esporas, hongos y virus.",
+      "Eliminación de partículas de grado III.",
+      "Ninguna es cierta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 95,
+    "q": "¿ De estas tareas de limpieza, cuál de ellas se haría en último lugar",
+    "o": [
+      "Mobiliario.",
+      "Ventanas y mamparas.",
+      "Suelos.",
+      "Paredes y techos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 96,
+    "q": "¿ La limpieza de habitaciones cuando el paciente es dado de alta, se conoce cómo?",
+    "o": [
+      "A fondo.",
+      "Diaria.",
+      "Terminal.",
+      "De arrastre."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 97,
+    "q": "¿ Qué elementos se limpiarán dos veces al día?",
+    "o": [
+      "Quirófanos.",
+      "Pasillos.",
+      "Paredes y techos.",
+      "Ventanas y mamparas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 98,
+    "q": "Excepto el material de uso desechable, ¿el material usado en la limpieza de los sanitarios y sus elementos, se limpiará?",
+    "o": [
+      "Cada 6 días.",
+      "Cada 3 días.",
+      "Cada final de jornada.",
+      "Cuando se pueda."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 99,
+    "q": "¿ Cómo se llama la técnica en la que sumergimos el material a desinfectar en agua a temperatura de ebullición?",
+    "o": [
+      "Pasteurización.",
+      "Hervido.",
+      "Esterilización por incineración.",
+      "Esterilización por calor."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 100,
+    "q": "¿ Cuál de estos es un método de desinfección?",
+    "o": [
+      "Métodos Transcopaticos.",
+      "Métodos Químicos.",
+      "Métodos Alcalolinoicos.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 101,
+    "q": "¿ En general para la limpieza del mobiliario, no se deberá?",
+    "o": [
+      "Eliminar el polvo.",
+      "Usar desinfectantes.",
+      "Usar productos específicos.",
+      "Periódicamente desinfectar los auriculares de los teléfonos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 102,
+    "q": "¿ En la desinfección se debe tener en cuenta?",
+    "o": [
+      "La zona desinfectar.",
+      "La dosificación del producto a usar.",
+      "La temperatura del agua.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 103,
+    "q": "¿ Cuál de estas afirmaciones es correcta?",
+    "o": [
+      "El suelo del cuarto de baño se fregará después de limpiar el techo.",
+      "El suelo del cuarto de baño se fregará después de limpiar las mamparas.",
+      "El suelo del cuarto de baño se fregará en último lugar.",
+      "El suelo del cuarto de baño se fregará después de limpiar las baldosas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 104,
+    "q": "¿ Cada cuánto tiempo y cómo, se realizará la limpieza del interior de cuadros eléctricos?",
+    "o": [
+      "Está prohibida la limpieza interior de los cuadros eléctricos.",
+      "Se debe realizar cada 15 días.",
+      "Se debe realizar siempre por la mañana para no encender las luces.",
+      "Se debe realizar al menos cada dos meses."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 105,
+    "q": "¿ En qué turno se realizará la tercera limpieza en un hospital?",
+    "o": [
+      "En el turno de noche.",
+      "En el turno de tarde.",
+      "En el turno de mañana.",
+      "En aquel horario que menos problemas pueda crear."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 106,
+    "q": "¿ Por norma general la limpieza y desinfección de la cama del paciente se realiza, cuando?",
+    "o": [
+      "A diario.",
+      "Semanalmente.",
+      "Cuando se traslada a zona quirúrgica.",
+      "Cuando lo estime oportuno la persona encargada de la limpieza."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 107,
+    "q": "¿ Cuál de estas funciones del parte de limpieza de las habitaciones no es diaria?",
+    "o": [
+      "La limpieza de las ventanas.",
+      "La limpieza de baños.",
+      "La limpieza del polvo al mobiliario.",
+      "La limpieza de suelos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 108,
+    "q": "En las habitaciones de los pacientes infecciosos,",
+    "o": [
+      "Nunca se usa la mascarilla.",
+      "Se requiere utilizar productos especiales.",
+      "Una vez desocupadas deberán estar en cuarentena.",
+      "Se limpiará con el material específico de estas áreas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 109,
+    "q": "En la cocina hospitalaria centralizada se deben mantener unas condiciones extremas de limpieza y sin riesgos para el paciente, ¿ Cuáles son esas actividades?",
+    "o": [
+      "Elaboración de platos fríos.",
+      "Lavado y pelado de verduras crudas.",
+      "Manipulación de pescado crudo.",
+      "Manipulación de carne cruda."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 110,
+    "q": "\"Marcha adelante\" es un concepto dentro del sistema de cocina hospitalaria centralizada que significa:",
+    "o": [
+      "Que las tareas se realizarán independientemente de un orden, en un sentido de avance aunque sea necesario realizarlo en otras áreas y siguiendo los caminos más cortos.",
+      "Se pretende que los alimentos regresen hacia atrás, en algún punto del proceso, para llevar a cabo un control de calidad de las actividades efectuadas hasta ese momento, aunque sea un camino más largo.",
+      "Que las tareas deben realizarse siempre en un orden, en un sentido de avance según áreas y siguiendo los caminos más cortos.",
+      "Nada de lo anterior es cierto."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 111,
+    "q": "En el programa de Seguridad Alimentaria NO está incluido qué aspecto de los siguientes:",
+    "o": [
+      "La formación de los manipuladores de alimentos.",
+      "Alergias alimentarias.",
+      "Trazabilidad de los alimentos.",
+      "Las buenas prácticas en la manipulación de alimentos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 112,
+    "q": "¿La desinfección en los procedimientos de limpieza y desinfección independientes se aplicará tras qué fase de forma independiente?",
+    "o": [
+      "Tras la fase de prelavado.",
+      "Tras la fase de lavado.",
+      "Tras la fase de enjuague intermedio.",
+      "Tras la fase de limpieza."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 113,
+    "q": "Cuando se menciona limpieza y desinfección combinada se:",
+    "o": [
+      "Empleará solo la acción detergente.",
+      "Empleará solo la acción desinfectante.",
+      "Emplearán a la vez la acción detergente y la acción desinfectante.",
+      "Empleará primero la acción detergente y posteriormente la acción desinfectante."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 114,
+    "q": "Para el lavado de la cubertería con agua caliente con detergente tendrá al menos una temperatura de:",
+    "o": [
+      "50 °C.",
+      "60º C.",
+      "80 °C.",
+      "90 °C."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 115,
+    "q": "En cocina, ¨ TIMBRES ¨ también denomina:",
+    "o": [
+      "Al silbato del Jefe de cocina.",
+      "A los lavavajillas.",
+      "A las cámaras frigoríficas.",
+      "A los armarios frigoríficos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 116,
+    "q": "Los suelos contaminados esta regulada bajo la normativa del régimen jurídico",
+    "o": [
+      "de la Ley 22/2011.",
+      "de la Ley 10/1998.",
+      "de la Ley 34/2007.",
+      "de la Ley 40/2011."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 117,
+    "q": "¿Cómo se denomina a la operación cuyo resultado principal sea que el residuo sirva a una finalidad útil al sustituir a otros materiales, que de otro modo se habrían utilizado para cumplir una función particular?",
+    "o": [
+      "Se denomina reciclado.",
+      "Se denomina valorización.",
+      "Se denomina tratamiento.",
+      "Se denomina reutilización."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 118,
+    "q": "Señala la opción incorrecta de las siguientes condiciones para que una sustancia u objeto pueda ser considerada como subproducto y no como residuo.",
+    "o": [
+      "Que el uso posterior cumpla todos los requisitos pertinentes relativos a los productos así como a la salud humana.",
+      "Que la sustancia u objeto se produzca como parte integrante de un proceso de producción.",
+      "Que se tenga la seguridad que la sustancia u objeto va a ser utilizada posteriormente.",
+      "Que sus características hayan sido alteradas por componentes químicos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 119,
+    "q": "¿En qué grupo podemos englobar a los producidos en la actividad asistencial y/o de investigación asociada, que conllevan algún riesgo potencial para los trabajadores expuestos o para el me-dio ambiente, siendo necesario observar medidas de prevención, tanto en su ges-tión intracentro como extracentro?",
+    "o": [
+      "En el grupo I.",
+      "En el grupo II.",
+      "En el grupo Ill.",
+      "En el grupo IV."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 120,
+    "q": "¿De qué color son los recipientes rígidos o semirrígidos para la recogida de los residuos citotóxicos?",
+    "o": [
+      "De color rojo.",
+      "De color amarillo.",
+      "De color azul.",
+      "De color negro."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 121,
+    "q": "¿Qué criterio no corresponde al transporte de residuos sanitarios?",
+    "o": [
+      "inocuidad.",
+      "Asepsia.",
+      "Seguridad.",
+      "Segregación."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 122,
+    "q": "Los fluidos corporales, sangre y hemoderivados en forma líquida se deberían recoger en:",
+    "o": [
+      "bolsas opacas.",
+      "bolsas resistentes a la rotura con pictograma de peligro biológico.",
+      "recipientes flexibles con pictograma \"Residuos de riesgo\".",
+      "recipientes rígidos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 123,
+    "q": "¿Qué opción es la incorrecta dentro de las características que se aconseja como norma general para el almacén final de residuos de los grupo III y IV?",
+    "o": [
+      "Dispondrá de arqueta de recogida para posibles derrames.",
+      "Se realizará limpieza necesaria.",
+      "Los envases se compactarán y triturarán para ser almacenados.",
+      "Se evitará la entrada a personal no autorizado."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 124,
+    "q": "¿Dónde se realizará la gestión diferenciada de los residuos sanitarios?",
+    "o": [
+      "Por la autoridad competente.",
+      "Dentro del centro productor.",
+      "En función de su producción.",
+      "Por los servicios municipales extracentro."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 125,
+    "q": "¿Dónde se recoge la Ordenación de Gestión de Residuos Sanitarios en el Servicio Canario de Salud?",
+    "o": [
+      "En la Ley 22/2011.",
+      "En la Ley 34/2007.",
+      "En el Decreto 104/2002.",
+      "En el Decreto 26/2010."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 126,
+    "q": "El tiempo transcurrido desde la recogida extracentro de los residuos sani-tarios hasta su depósito en las instalaciones destinadas a su tratamiento o eliminación en Canarias no podrá ser superior a:",
+    "o": [
+      "6 horas.",
+      "12 horas.",
+      "24 horas.",
+      "72 horas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 127,
+    "q": "En la Comunidad Autónoma Canaria asegurar la reco-gida, transporte y eliminación de los residuos de los grupos I, II y Ill una vez que han sido sometidos a tratamiento ¿a quién corresponde?",
+    "o": [
+      "A la Administración local.",
+      "A la Consejería competente en materia de sanidad.",
+      "Al Gobierno Canario.",
+      "Al Gobierno Central."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 128,
+    "q": "El periodo que el gestor debe guardar la documentación relativa al control y seguimiento de residuos peligrosos no podrá ser inferior a",
+    "o": [
+      "48 horas.",
+      "Tres días.",
+      "Tres años.",
+      "Cinco años"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 129,
+    "q": "La neutralización química tratará los tipos de residuos del Grupo",
+    "o": [
+      "I.",
+      "II.",
+      "III.",
+      "IV."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 130,
+    "q": "Señala la opción incorrecta dentro de los residuos sanitarios específicos o biorriesgo.",
+    "o": [
+      "Sangre y hemoderivados.",
+      "Residuos citotóxicos.",
+      "Residuos sanitarios infecciosos.",
+      "Agujas y material cortante y punzante."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 131,
+    "q": "Las sustancias y los preparados que pueden destruir tejidos vivos al entrar en contacto con ellos se designan como:",
+    "o": [
+      "H8 nocivo.",
+      "H8 corrosivo.",
+      "HS nocivo.",
+      "HS corrosivo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 132,
+    "q": "¿Con qué siglas se designan los residuos peligrosos cancerígenos?",
+    "o": [
+      "Con las siglas HS.",
+      "Con las siglas H6.",
+      "Con las siglas H7.",
+      "Con las siglas H8."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 133,
+    "q": "¿Qué residuo esta catalogado con la sigla H14?",
+    "o": [
+      "El residuo con la sigla H14 esta catalogado como sensibilizante.",
+      "El residuo con la sigla H14 esta catalogado como mutagénico.",
+      "El residuo con la sigla H14 esta catalogado como ecotóxico.",
+      "El residuo con la sigla H14 esta catalogado como corrosivo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 134,
+    "q": "¿Con qué siglas están catalogados los residuos peligrosos por ser irritantes?",
+    "o": [
+      "Los residuos peligrosos por ser irritantes se conocen con las siglas H1.",
+      "Los residuos peligrosos por ser irritantes se conocen con las siglas H2.",
+      "Los residuos peligrosos por ser irritantes se conocen con las siglas H3.",
+      "Los residuos peligrosos por ser irritantes se conocen con las siglas H4."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 135,
+    "q": "Un residuo deja de serlo por Orden del Ministerio",
+    "o": [
+      "de Agricultura y Pesca.",
+      "de Medio Ambiente, y Medio Rural y Marino.",
+      "del Interior.",
+      "de sostenibilidad ecológica e innovación."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 136,
+    "q": "Cualquier persona, física o jurídica, autorizada para realizar las actividades de gestión de los residuos, sea o no el productor de los mis-mos, incluyendo el tratamiento y la eliminación cuando se realicen en los centros sanitarios o fuera de ellos se denomina como:",
+    "o": [
+      "Negociante.",
+      "Gestor.",
+      "Agente.",
+      "Productor."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 137,
+    "q": "La gestión de residuos que se lleva a cabo en el interior del centro sanitario se denomina como",
+    "o": [
+      "Gestión extracentro.",
+      "Gestión intracentro.",
+      "Gestión extrahospitalaria.",
+      "Gestión intrahospitalaria."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 138,
+    "q": "El ámbito de aplicación del Decreto 104/2002 afecta o están incluidos los residuos",
+    "o": [
+      "de los grupos III y IV.",
+      "de los grupos II y III.",
+      "de los grupos II, III y IV.",
+      "de los grupos I, II, III y IV."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 139,
+    "q": "¿ Qué afirmación es correcta sobre los productos sanitarios que se usan en un centro?",
+    "o": [
+      "Se recomienda el uso de desinfectantes de nivel alto( amplio espectro ) para desinfectar instrumentos no críticos ni superficies.",
+      "Se recomienda el uso de aldehídos, para desinfección de superficies, dada su toxicidad.",
+      "Se usarán desinfectantes fenólicos en pediatría.",
+      "Cuando elijamos detergentes y desinfectantes se ha de tener en cuenta la compatibilidad con el material a desinfectar y las posibilidades de uso seguro."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 140,
+    "q": "¿ Qué productos podríamos incluir entre detergentes?",
+    "o": [
+      "Productos cuya finalidad principal es lavar.",
+      "Productos cuya finalidad principal es limpiar y mantener los objetos.",
+      "Productos cuya finalidad principal es desinfectar.",
+      "Todos están incluidos en la denominación de detergentes."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 141,
+    "q": "¿A que llamamos detergencia ?",
+    "o": [
+      "La propiedad de mojar.",
+      "La capacidad de romper una suciedad compacta.",
+      "La capacidad de disolver la suciedad.",
+      "El poder humectante de un producto."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 142,
+    "q": "¿Cómo se llama la parte activa de un detergente?",
+    "o": [
+      "Humectante",
+      "Tensioactivo.",
+      "Coadyuvante.",
+      "Carga."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 143,
+    "q": "¿Qué grupo liposoluble , constituye parte de un detergente aniónico?",
+    "o": [
+      "Base.",
+      "Proteína.",
+      "Sustancia inorgánica.",
+      "Ácido orgánico."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 144,
+    "q": "¿ Dónde estaría la lejía?",
+    "o": [
+      "Aldehídos.",
+      "Alcoholes.",
+      "Fenoles.",
+      "Compuestos halogenados."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 145,
+    "q": "Los desinfectantes que no eliminan las esporas bacterianas pero inactivan bacteria, hongos , virus y a tiempos y concentraciones altas micobacterias ¿de que nivel son?",
+    "o": [
+      "Crítico.",
+      "Intermedio.",
+      "Bajo .",
+      "Alto."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 146,
+    "q": "¿Cómo podríamos diluir a los aldehídos para su uso como desinfectantes?",
+    "o": [
+      "En agua fría.",
+      "En agua caliente.",
+      "Agua a temperatura ambiente .",
+      "Agua tibia."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 147,
+    "q": "¿Qué letra se usa para dar las indicaciones de peligro de las etiquetas de los productos?",
+    "o": [
+      "P.",
+      "R.",
+      "H.",
+      "S."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 148,
+    "q": "¿Cómo se denomina el documento elaborado por el fabricante de una sustancia química en la que se ofrece abundante información sobre sus riesgos ?",
+    "o": [
+      "Ficha de datos de seguridad.",
+      "Etiqueta.",
+      "Envase .",
+      "Prospecto."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 149,
+    "q": "¿Qué tipo de peligros pueden tener las sustancias comburentes?.",
+    "o": [
+      "Físicos.",
+      "Para el medio ambiente.",
+      "Químicos.",
+      "Para la salud."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 150,
+    "q": "¿Qué medida es la correcta para evitar la formación de cepas resistentes?",
+    "o": [
+      "Rotar el uso de desinfectantes con el de detergentes.",
+      "No usar desinfectantes.",
+      "Rotar el uso de desinfectantes diferentes.",
+      "No usar detergentes con tensioactivos aniónicos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 151,
+    "q": "Cuándo una sustancia o mezcla pueden producir cáncer o aumentan su incidencia, ¿cómo se denomina?",
+    "o": [
+      "Mutagénica.",
+      "Carcinogénica.",
+      "Tóxica.",
+      "Pirogénica."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 152,
+    "q": "Los detergentes que no se disocian en el agua, sin carga y apenas alteran la función de barrera cutánea son detergentes:",
+    "o": [
+      "Iónicos.",
+      "Anfóteros.",
+      "Catiónicos.",
+      "Aniónicos"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 153,
+    "q": "¿Qué detergentes son los que su PH es superior a 9?",
+    "o": [
+      "Anfóteros.",
+      "Neutros.",
+      "Alcalinos.",
+      "Ácidos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 154,
+    "q": "¿Qué grupo liposoluble forma parte de un detergente catiónico?",
+    "o": [
+      "Base.",
+      "Sustancia inorgánica.",
+      "Ácido orgánico.",
+      "Proteína."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 155,
+    "q": "¿ Cuáles son los detergentes más indicados para manchas de sangre?.",
+    "o": [
+      "Ácidos.",
+      "Básicos.",
+      "Neutros.",
+      "Ninguno de los anteriores."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 156,
+    "q": "¿Qué detergentes son los que el PH está comprendido entre los valores del 6 al 8?",
+    "o": [
+      "Anfóteros.",
+      "Alcalinos",
+      "Ácidos.",
+      "Neutros."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 157,
+    "q": "¿Qué función tienen los reforzantes en el detergente?",
+    "o": [
+      "Mejorar ciertas propiedades características de los componentes fundamentales.",
+      "Lograr tipo de presentación y concentración que se desea en un detergente o un limpiador.",
+      "Aportar propiedades extra a la acción específica de la limpieza.",
+      "Aportar propiedades particulares a las de los componentes fundamentales en la acción específica de la limpieza."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 158,
+    "q": "¿Cuál de las siguientes descripciones correspondería a un biocida?",
+    "o": [
+      "Desinfectantes que se destinan para aplicaciones en piel dañada.",
+      "Antisépticos para piel sana.",
+      "Productos destinados específicamente a la desinfección de productos sanitarios.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 159,
+    "q": "¿Qué datos contendrá la FDS sobre manipulación y almacenamiento del producto?",
+    "o": [
+      "Usos específicos finales .",
+      "Condiciones de almacenamiento seguro, incluidas posibles incompatibilidades.",
+      "Precauciones para una manipulación segura.",
+      "Todas las respuestas son correctas ."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 160,
+    "q": "¿Cuáles son las bayetas de un solo uso impregnadas de fábrica con algún producto específico?.",
+    "o": [
+      "Bayetas de tela sin tejer.",
+      "Bayetas de un sólo uso.",
+      "Bayetas rojas.",
+      "Bayetas preimpegnadas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 161,
+    "q": "¿De qué color será el paño que se usa para limpiar todo objeto o superficie que no sean ni sanitarios ni retrete?.",
+    "o": [
+      "Amarillo.",
+      "Rojo.",
+      "Verde.",
+      "Azúl."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 162,
+    "q": "Los paños de color rojo se usaran para limpiar:",
+    "o": [
+      "Sanitarios que no sean retretes.",
+      "Retretes.",
+      "Mobiliario de madera.",
+      "Mobiliario de metal."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 163,
+    "q": "Los nuevos métodos de limpieza sustituyen la tradicional fregona por:",
+    "o": [
+      "La gamuza.",
+      "La mopa de microfibras.",
+      "La mopa impregnada.",
+      "La bayeta ecológica."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 164,
+    "q": "La mopa impregnada es de fliselina impregnada con:",
+    "o": [
+      "Cera.",
+      "Vaselina.",
+      "Parafina.",
+      "Desinfectante."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 165,
+    "q": "La tela llamada no tejido Spunbond es la tela de:",
+    "o": [
+      "Fliselina.",
+      "Parafina.",
+      "Cera.",
+      "Tejido vegetal de nea."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 166,
+    "q": "La tela de fliselina tiene una composición de :",
+    "o": [
+      "Carbono.",
+      "Poliamida.",
+      "Polipropileno.",
+      "Policarbonato."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 167,
+    "q": "¿A que temperatura se funde la fliselina?",
+    "o": [
+      "A los 70 º.",
+      "A los 90º.",
+      "A los 110º.",
+      "A los 130º."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 168,
+    "q": "¿Cómo se llama la porción de esparto o de material de plástico, alambre , nilón (almohadilla), etc, que sirve para fregar?.",
+    "o": [
+      "Fregona.",
+      "Mopa.",
+      "Estropajo.",
+      "Gamuza"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 169,
+    "q": "El estropajo sirve para la limpieza manual de :",
+    "o": [
+      "Utensilios de cocina.",
+      "De vajilla.",
+      "De suelos y sanitarios.",
+      "De todo lo anterior."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 170,
+    "q": "La fregona es una herramienta para limpiar de forma húmeda:",
+    "o": [
+      "Los techos.",
+      "El suelo.",
+      "Las paredes.",
+      "Los muebles."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 171,
+    "q": "¿Qué fregona puede tener un escurridor con sistema de palanca?",
+    "o": [
+      "La de microfibras.",
+      "La viscosa.",
+      "La de esponja.",
+      "La polipropileno."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 172,
+    "q": "Es una bayeta que necesita humedecerse con agua o solución de detergente neutro:",
+    "o": [
+      "Bayeta multiuso.",
+      "Bayeta preimpegnada.",
+      "Bayeta de tela sin tejer.",
+      "Bayeta de celulosa."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 173,
+    "q": "¿Cómo se debe usar la gamuza sintética?.",
+    "o": [
+      "En seco .",
+      "Humedecida.",
+      "Ninguna es correcta .",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 174,
+    "q": "¿ Hasta cuanto tiempo disminuye el tiempo de fregado respecto de una fregona tradicional si usamos una mopa de microfibra?.",
+    "o": [
+      "Hasta el 6%.",
+      "Hasta el 33%.",
+      "Hasta el 66%.",
+      "Hasta el 50%."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 175,
+    "q": "¿A qué temperatura comienza a contraerse la fliselina?",
+    "o": [
+      "110º.",
+      "70º.",
+      "90º.",
+      "130º."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 176,
+    "q": "¿De qué color son usualmente los cubos pequeños para limpiar superficies diferentes al suelo y limpiar los paños después de cada habitación?.",
+    "o": [
+      "Rojo y verde.",
+      "Azul y rojo.",
+      "Amarillo y azul.",
+      "Verde y amarillo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 177,
+    "q": "¿ De qué tamaño de profundidad puede ser la bandeja para material de cuarto de baño del carro de limpieza?.",
+    "o": [
+      "15 cm.",
+      "20 cm.",
+      "10 cm.",
+      "25 cm."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 178,
+    "q": "Respecto al carro de limpieza para el sistema de doble cubo indica la respuesta que NO es correcta :",
+    "o": [
+      "Deberá ser ágil.",
+      "Con ruedas giratorias.",
+      "Con sistema de frenado.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 179,
+    "q": "¿Qué sistema del secado de mopa evita lesiones musculares y de articulaciones ?",
+    "o": [
+      "Cubos más altos .",
+      "Ruedas en el carro de limpieza profesional.",
+      "Prensa automática.",
+      "Mango de transporte."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 180,
+    "q": "La bayeta que una vez humedecida posee gran poder de absorción, se llama:",
+    "o": [
+      "Bayeta ecológica.",
+      "Bayeta impregnada.",
+      "Bayeta de tela sin tejer.",
+      "Bayeta de celulosa ."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 181,
+    "q": "Los cubos de basura se limpiarán:",
+    "o": [
+      "Antes y después de la jornada laboral.",
+      "Tres veces al día.",
+      "Cada día.",
+      "Cada semana."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 182,
+    "q": "El carro de transporte del cubo de basura debe limpiarse cada:",
+    "o": [
+      "Trimestre.",
+      "Mes.",
+      "Semana.",
+      "Día."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 183,
+    "q": "¿Cuándo se someterán los utensilios utilizados a una correcta limpieza, de forma que nos permita disponer de estos en perfecto estado al comenzar la jornada siguiente?",
+    "o": [
+      "En el mismo inicio de la jornada siguiente .",
+      "En el inicio de la jornada anterior.",
+      "Finalizada la jornada de trabajo.",
+      "No existe un protocolo claro de cuándo hacerlo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 184,
+    "q": "¿Cómo deberá estar siempre el uniforme del trabajador de limpieza ?",
+    "o": [
+      "Limpio, con arrugas a veces( durante la jornada) y sin roturas.",
+      "Limpio y planchado.",
+      "Limpio y sin roturas.",
+      "limpio , planchado y sin roturas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 185,
+    "q": "El aseo personal del trabajador debe ser:",
+    "o": [
+      "Diario.",
+      "Cada dos días.",
+      "Cada tres días.",
+      "Cada 4 días."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 186,
+    "q": "¿Qué zona del cuerpo del trabajador precisa una especial atención en el aseo, mediante lavado, ya que puede ser un vehículo de contaminación de microorganismos?",
+    "o": [
+      "Pies.",
+      "Manos.",
+      "Cara.",
+      "Tronco."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 187,
+    "q": "¿Cuándo no deben lavarse las manos?.",
+    "o": [
+      "Después de tocar material sucio ( basuras).",
+      "Después de cambiarse de ropa y antes de empezar a trabajar.",
+      "Comiendo, ya que se han lavado antes de comer.",
+      "Después de usar el WC."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 188,
+    "q": "Las manos deben lavarse en la jornada laboral:",
+    "o": [
+      "Antes de empezar a trabajar.",
+      "Al final de la jornada.",
+      "Siempre que lo creamos necesario.",
+      "En todas las ocasiones anteriores."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 189,
+    "q": "Además de lavarnos las manos , para protegernos en el trabajo de limpieza de las contaminaciones involuntarias usaremos:",
+    "o": [
+      "Cuidados en no tocar lo que no debemos .",
+      "Ungüentos que impidan que nos contaminemos .",
+      "Guantes.",
+      "Todo lo anterior es cierto."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 190,
+    "q": "En la tabla de almacenamiento con sus respectivos iconos , el signo 0 entre productos nos indica:",
+    "o": [
+      "Puede almacenarse junto.",
+      "No puede almacenarse junto.",
+      "Podrán almacenarse juntos , adoptando ciertas medidas.",
+      "Debe estar siempre vacío"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 191,
+    "q": "¿Qué productos de estos pueden estar cerca unos de otros ya que no son reactivos entre sí ?",
+    "o": [
+      "La lejía y el salfumán.",
+      "La lejía y el amoníaco.",
+      "La lejía , el salfumán y el amoníaco.",
+      "Todos son reactivos entre sí."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 192,
+    "q": "El almacenamiento de productos químicos se realizará de acuerdo con lo especificado en la normativa:",
+    "o": [
+      "Real Decreto 109/2010.",
+      "Ley 25/2009.",
+      "Real Decreto 202/2000.",
+      "Real Decreto 379/2001."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 193,
+    "q": "Los productos de limpieza pueden :",
+    "o": [
+      "Provocar incendios o explosiones.",
+      "Emitir gases peligrosos.",
+      "Ciertas las respuesta a )y b).",
+      "Normalmente son productos inocuos, y no deben existir precauciones en su almacenamiento."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 194,
+    "q": "¿ Qué cantidades de productos químicos de limpieza se guardarán en los lugares de trabajo?.",
+    "o": [
+      "Para un mes de trabajo.",
+      "Para una semana de trabajo.",
+      "Las que sean estrictamente necesarias para el desarrollo de la actividad diaria.",
+      "No se necesita tener control estricto de cantidades de productos químicos de limpieza"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 195,
+    "q": "¿ Cómo deben almacenarse las sustancias peligrosas empleadas en la limpieza?",
+    "o": [
+      "Separadas y teniendo en cuenta las incompatibilidades que existen entre ellas.",
+      "Agrupadas por distintos tipos de riesgo.",
+      "Obviando las incompatibilidades que existen entre ellas.",
+      "Separadas, agrupadas por el tipo de riesgo que pueden generar y respetando las incompatibilidades que existen entre ellas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 196,
+    "q": "¿ Hasta que punto puede ser importante el aseo personal del trabajador para el operario? .",
+    "o": [
+      "Necesario para hacer su tarea.",
+      "Necesario por estética de la empresa.",
+      "Será condición indispensable para la continuidad en el puesto de trabajo.",
+      "Necesario para poder cobrar."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 197,
+    "q": "¿Con cuánta frecuencia se debe establecer la limpieza de los cristales de un centro sanitario?",
+    "o": [
+      "Cada 3 meses como norma general.",
+      "La acordada por el grupo de trabajadores de cada turno que se encargan de un mismo servicio.",
+      "La indicada por la encargada de la limpieza de cada sector.",
+      "Se ajustará al protocolo establecido en cada centro sanitario."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 198,
+    "q": "¿Cómo es el procedimiento de limpieza de los cristales?",
+    "o": [
+      "Con rastrillo, agua y detergente neutro.",
+      "Con agua, jabón y papel de secado superabsorbente.",
+      "Con agua, rascador y detergente alcalino concentrado.",
+      "Cualquiera de los procedimientos anteriores es correcto."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 199,
+    "q": "¿Qué aporta el uso del rastrillo en la limpieza de los cristales?",
+    "o": [
+      "Nada, es un instrumento sustituible por cualquier otro.",
+      "Aumenta el tiempo de limpieza.",
+      "Mejora la eficacia.",
+      "Todas las anteriores opciones son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 200,
+    "q": "¿Las superficies más fáciles de limpiar son?",
+    "o": [
+      "Suelos.",
+      "Techos",
+      "Paredes",
+      "Cristales."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 201,
+    "q": "¿Cuál es la técnica correcta para limpiar los cristales?",
+    "o": [
+      "De abajo hacia arriba y procurando que sea en un horario en el que no les dé el sol.",
+      "De arriba hacia abajo y procurando que sea en un horario en el que no les dé el sol.",
+      "De abajo hacia arriba y procurando que sea en un horario en el que el sol les dé de forma directa.",
+      "De arriba hacia abajo y procurando que sea en un horario en el que el sol les dé de forma directa."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 202,
+    "q": "Señala cual de las siguientes opciones es la indicada para eliminar manchas difíciles y/o material adherido a los cristales:",
+    "o": [
+      "Solución desinfectante añadida al agua y jabón.",
+      "Una solución disolvente pura.",
+      "Detergente ácido y concentrado.",
+      "Rascador o rascavidrios."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 203,
+    "q": "Señala cual de las siguientes opciones es la indicada para eliminar los insectos que impactan en los cristales:",
+    "o": [
+      "Rascador o rascavidrios.",
+      "Alcohol de quemar.",
+      "Detergente ácido y concentrado.",
+      "La combinación de las tres opciones anteriores."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 204,
+    "q": "¿Cuál es el artilugio que se utiliza para limpiar los cristales que se encuentran muy altos?",
+    "o": [
+      "Escalera",
+      "Máquina de vapor de agua.",
+      "Tubo telescópico.",
+      "Esta tarea la realizan expertos en limpieza de altura."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 205,
+    "q": "Señala la opción correcta respecto a la limpieza de las ventanas grandes:",
+    "o": [
+      "Se deben lavar a lo largo del borde inferior con \"strip\" lavavidrios y procurando no tocar el marco.",
+      "Se finaliza el procedimiento colocando una gamuza en el extremo del tubo telescópico y se limpia a lo largo del borde y los rincones, dejando el borde inferior para secarlo por último con una esponja escurrida.",
+      "Se lavan a lo largo del borde inferior con \"strip\" lavavidrios y con una esponja escurrida y una gamuza en el extremo del tubo telescópico se limpia el marco.",
+      "Este procedimiento es el de la limpieza de ventanas pequeñas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 206,
+    "q": "En el caso de que las ventanas a limpiar estén situadas en un espacio interior, debajo del limpiacristales debemos colocar:",
+    "o": [
+      "Una cubeta.",
+      "Un estropajo.",
+      "Una toalla.",
+      "Una esponja."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 207,
+    "q": "¿Cuál es la periodicidad con la que se debe limpiar el polvo de las paredes no lavables?",
+    "o": [
+      "Una vez a la semana.",
+      "Cada 15 días.",
+      "Una vez al mes.",
+      "Cada 3 meses."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 208,
+    "q": "En cuanto al procedimiento para la limpieza de paredes no lavables (pintadas y empapeladas), señala la opción correcta:",
+    "o": [
+      "Se arrastra el polvo con un paño humedecido, las manchas se quitarán con un trapo seco y detergente neutro actuando con suavidad sobre la misma y las manchas de lápices, suelas de zapatos o de ruedas de carros o sillas de rueda se realizará igual, pero actuando con fuerza sobre la misma.",
+      "Para quitar el polvo se utilizará la mopa, producto captapolvo y se recogerá con aspiradora. Las manchas se retirarán con un trapo humedecido, detergente neutro y actuando con suavidad. Las manchas producidas por lápices y/o goma de ruedas se quitarán con goma o miga de pan.",
+      "El polvo ser retirará con una mopa y las manchas con goma o miga de pan, evitando utilizar cualquier producto químico o mecánico.",
+      "El polvo se retirará con un paño humedecido y detergente neutro, las manchas habituales con una mopa actuando suavemente y aquellas manchas producidas por goma de ruedas y/o lápices se retirarán con un trapo seco y detergente actuando también suavemente."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 209,
+    "q": "En cuanto a la limpieza de las paredes alicatadas, señala la opción correcta:",
+    "o": [
+      "Se realizará una vez al mes, con agua y detergente ácido concentrado para las zonas más sucias y levemente concentrado para las zonas más limpias.",
+      "Se realizará una vez al mes con los mismos materiales para limpiar los cristales.",
+      "Se realizará una vez a la semana con los mismos productos que para limpiar los cristales.",
+      "Se realizará una vez a la semana, con agua y detergente ácido concentrado para las zonas más sucias y levemente concentrado para las zonas más limpias."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 210,
+    "q": "En relación con el procedimiento de limpieza de una pared lavable, señala la opción correcta:",
+    "o": [
+      "Se limpiará con detergente amoniacal cuando la grasa sea la suciedad predominante. El procedimiento preciso de lavado incluye humedecerla de abajo hacia arriba, secando la goma del rastrillo cuantas veces sea preciso.",
+      "Se limpiará con detergente ácido cuando la grasa sea la suciedad predominante. El procedimiento preciso de lavado incluye humedecerla de arriba hacia abajo, secando la goma del rastrillo cuantas veces sea preciso.",
+      "Se limpiará con detergente amoniacal cuando la grasa sea la suciedad predominante. El procedimiento preciso de lavado incluye humedecerla de abajo hacia arriba, sin utilizar la goma del rastrillo en ningún caso.",
+      "Se limpiará con detergente neutro cuando las manchas difíciles predominen. El procedimiento preciso de lavado incluye humedecerla de arriba hacia abajo, secando la goma del rastrillo cuantas veces sea preciso."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 211,
+    "q": "Para eliminar suciedad causada por la cal o por el cemento se utilizará un detergente tipo:",
+    "o": [
+      "Básico",
+      "Ácido.",
+      "Neutro.",
+      "Alcalino"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 212,
+    "q": "Para la limpieza de paredes con grasa se utilizará un detergente alcalino en proporción no superior al:",
+    "o": [
+      "10%",
+      "25%",
+      "0,5%",
+      "2%"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 213,
+    "q": "En el caso de limpieza de techo y paredes, señala cuál de los criterios de calidad que siguen indican un trabajo bien hecho:",
+    "o": [
+      "Apenas restos de suciedad.",
+      "Bordes limpios y aparentemente húmedos.",
+      "Superficies, a ser posible, brillantes.",
+      "Ninguno de los anteriores criterios son indicativos de un trabajo bien hecho."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 214,
+    "q": "Las paredes deben limpiarse con detergente:",
+    "o": [
+      "Ácido.",
+      "Básico.",
+      "Neutro.",
+      "Con cualquiera de ellos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 215,
+    "q": "¿Cuándo se debe proceder a la limpieza de zócalos?",
+    "o": [
+      "Después de limpiar la pared en su totalidad.",
+      "Intercalando tramo de pared con su zócalo correspondiente.",
+      "Es indiferente.",
+      "Se empieza limpiando el zócalo y posteriormente se continua, de abajo hacia arriba, con el resto de la pared."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 216,
+    "q": "¿Cuáles son los instrumentos que se utilizan para la retirada de suciedad no adherida y adherida respectivamente, en un zócalo?",
+    "o": [
+      "Una esponja y un cepillo de cerdas duras.",
+      "Un estropajo y un cepillo de dientes.",
+      "Un rascador en ambos casos.",
+      "Una brocha y un estropajo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 217,
+    "q": "En relación con la limpieza del mobiliario, indica la opción correcta:",
+    "o": [
+      "Es una actividad sin importancia, se debe incidir en la recogida de basura y la limpieza de los suelos.",
+      "Tiene importancia a nivel estético y de salud de los individuos.",
+      "Nunca se realizará si hay objetos sobre las superficies a limpiar.",
+      "Es una tarea secundaria y por tanto postergable."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 218,
+    "q": "¿En qué medida puede afectar a la salud del individuo la ausencia de limpieza del mobiliario?",
+    "o": [
+      "La limpieza de mobiliario es una actividad de carácter estético, no tiene que ver con la salud.",
+      "Puede producir sintomatología digestiva, vómitos, diarreas y/o dolor abdominal.",
+      "Puede producir dolor de cabeza.",
+      "Puede producir patología respiratoria e irritación en la piel y los ojos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 219,
+    "q": "¿Cuál es el primer paso en lo que a la limpieza de mobiliario se refiere, independientemente del material del que se trate?",
+    "o": [
+      "Utilizar plumero o cepillo para quitar el polvo superficial.",
+      "Doblar la bayeta por primera vez, y utilizar una de sus partes.",
+      "Empapar las bayetas con abundante agua.",
+      "Diluir el detergente alcalino concentrado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 220,
+    "q": "El mobiliario que puede ser lavado es aquel fabricado a partir de:",
+    "o": [
+      "Madera.",
+      "Mármoles.",
+      "El mobiliario nunca es lavable.",
+      "Todas las opciones anteriores son incorrectas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 221,
+    "q": "Para limpiar el polvo del mobiliario, ¿cuántos dobleces se le realizará a la bayeta?",
+    "o": [
+      "Los que sean necesarios, mientras se emplee en limpio y convenientemente tratada.",
+      "Hasta que deje de aparecer suciedad impregnada en la bayeta cuando se pasa.",
+      "Un máximo de 4 o 6.",
+      "Hasta que sea imposible realizar alguno más."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 222,
+    "q": "¿Cuándo se debe hacer un nuevo doblez a la bayeta para limpiar el polvo?",
+    "o": [
+      "Con cada pasada.",
+      "A criterio del operario.",
+      "Cada vez que la parte utilizada se ensucie.",
+      "Cada dos pasadas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 223,
+    "q": "En relación con la limpieza del mobiliario e independientemente del tipo de material del que se trate, señala la opción incorrecta.",
+    "o": [
+      "Se debe hacer un uso adecuado de la bayeta aprovechándola totalmente en la limpieza de este.",
+      "La bayeta se empleará por dobleces, nunca abierta totalmente y de una vez.",
+      "Si la superficie no ha sido despejada de objetos, estos no deben ser levantados para limpiar el polvo que esté debajo, sino rodeados.",
+      "Se reflejará en el registro de tareas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 224,
+    "q": "¿En qué dirección se realiza la limpieza del mobiliario?",
+    "o": [
+      "Se comienza desde la parte baja del mobiliario hacia arriba.",
+      "Desde la parte central hacia arriba y posteriormente desde abajo hasta la parte central",
+      "Se parte desde la zona media y se limpia hacia abajo y posteriormente desde la zona central hacia arriba.",
+      "Se comenzará desde la parte alta y se continua hacia abajo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 225,
+    "q": "De las superficies enumeradas a continuación, señale la no lavable:",
+    "o": [
+      "Granito.",
+      "Madera de roble.",
+      "Mármol",
+      "Materiales sintéticos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 226,
+    "q": "¿Cuál es el procedimiento para limpiar por debajo de objetos pesados que no rayen las superficies?",
+    "o": [
+      "Se levantará el objeto con una mano, se pasará la bayeta y se dejará colocado en el mismo sitio.",
+      "No se moverán en ningún caso.",
+      "Se deslizarán hacia un lado, se limpiará el polvo y se colocará nuevamente en el mismo sitio por deslizamiento.",
+      "Entre dos personas, una mantiene el objeto y la otra limpia el polvo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 227,
+    "q": "¿Cuál es el procedimiento para limpiar por debajo de los objetos ligeros?",
+    "o": [
+      "Se desalojará todo el mobiliario, se limpiará el polvo y se volverán a colocar todos otra vez en el mismo sitio.",
+      "Solo se limpian las superficies del mobiliario que no tengan objetos en su superficie.",
+      "Se levantarán los objetos, se limpiará el polvo y se colocarán otra vez en el mismo sitio.",
+      "Se le solicita al personal del centro que deje los objetos guardados hasta que se proceda a la limpieza del mobiliario."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 228,
+    "q": "Además de agua, detergente neutro y bayeta ¿qué otro material puede ser necesario para limpiar el mobiliario lavable?",
+    "o": [
+      "Disolvente.",
+      "Detergente ácido.",
+      "Rascador.",
+      "Estropajo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 229,
+    "q": "¿Por qué es necesario doblar la bayeta las veces que sean necesarias para realizar la limpieza del mobiliario lavable?",
+    "o": [
+      "La bayeta solo debe doblarse 1 o 2 veces y después será desechada.",
+      "Cuanto menos doblemos la bayeta menos tardaremos en limpiar y obtendremos mejores resultados.",
+      "Porque de lo contrario la bayeta se ensuciará, con lo cual extenderemos la mancha en vez de quitarla, y tardaremos mucho en terminar.",
+      "En el mobiliario lavable no es necesario doblar la bayeta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 230,
+    "q": "En lo que se refiere al procedimiento habitual de limpieza de un mobiliario no lavable, señala la respuesta incorrecta:",
+    "o": [
+      "Lo primero que se debe hacer es colocarse los guantes",
+      "En segundo lugar debemos añadir a la bayeta el producto atrapapolvo para que se vaya impregnado.",
+      "Una vez finalizado el proceso se deberá guardar todo el material utilizado una vez limpio.",
+      "El primer paso consiste en poner el producto atrapapolvo en la bayeta para que se vaya impregnando y mientras tanto se procederá a la colocación de los guantes."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 231,
+    "q": "¿Cada cuánto tiempo se debe realizar la limpieza del mobiliario lavable o no lavable y de los equipos informáticos?",
+    "o": [
+      "Semanalmente",
+      "Días alternos.",
+      "El mobiliario de cualquier tipo diariamente y los equipos informáticos semanalmente, y a fondo trimestralmente.",
+      "Diariamente tanto para el mobiliario como para los equipos informáticos. Estos últimos se limpiarán a fondo trimestralmente."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 232,
+    "q": "¿Qué factores relacionados con el entorno debemos tener en cuenta al realizar la limpieza?",
+    "o": [
+      "La afluencia, el tiempo de construcción del edificio (nuevo o antiguo) y si el espacio fue diseñado para el uso que actualmente tiene.",
+      "Evitar el paso de personas cuando estemos limpiando y procurar dejar el mobiliario exactamente como lo encontramos.",
+      "Debemos procurar limpiar los espacios cuando no estén ocupados, así no tendremos que controlar el entorno.",
+      "Todas las opciones anteriores son correctas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 233,
+    "q": "Señala la opción correcta:",
+    "o": [
+      "Al limpiar un mueble tendremos en cuenta su volumen, si son móviles o no, y si están desalojados de objetos o no.",
+      "La limpieza a fondo de los baños se realiza semanalmente.",
+      "Cuando realicemos la limpieza en un centro con presencia de personas debemos tener en cuenta la seguridad y no estar preocupados por la imagen.",
+      "Las operaciones de limpieza pueden constituir un riesgo habitual para los usuarios y los limpiadores."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 234,
+    "q": "¿Con qué periodicidad se limpian las puertas y los marcos y se vacía el polvo de los radiadores?",
+    "o": [
+      "Diariamente.",
+      "Mensualmente.",
+      "Semanalmente.",
+      "Trimestralmente."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 235,
+    "q": "Señala la opción correcta:",
+    "o": [
+      "El lugar de trabajo de los limpiadores no se incluye en las áreas de limpieza habituales.",
+      "Cuando se esté limpiando se colocará algún tipo de obstáculo que lo indique.",
+      "Los utensilios de limpieza han de llevarse recogidos en los carros destinados a tal fin y en su sitio correspondiente.",
+      "Todas las opciones anteriores son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 236,
+    "q": "¿Cuándo se coloca el cartel del suelo mojado?",
+    "o": [
+      "Antes de comenzar la tarea.",
+      "Durante la tarea.",
+      "Una vez finalizada la tarea.",
+      "El personal de limpieza no está autorizado a señalizar las zonas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 237,
+    "q": "¿Qué disposiciones establece o regula El Real Decreto 485/1997?:",
+    "o": [
+      "La disposiciones mínimas en materia de señalización y de seguridad y salud en el trabajo.",
+      "Las disposiciones mínimas en materia de dotación de material contra incendios.",
+      "Las disposiciones mínimas en materia de prevención de accidentes laborales.",
+      "Las disposiciones mínimas en materia de riesgos de radiación."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 238,
+    "q": "¿Qué recursos se pueden emplear para efectuar la señalización seguridad y salud en el trabajo?",
+    "o": [
+      "Paneles.",
+      "Señales luminosas o acústicas.",
+      "Comunicaciones verbales, y/o gestuales.",
+      "Todas las opciones anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 239,
+    "q": "Con respecto a los tipos de señalización, indica la opción correcta:",
+    "o": [
+      "Una señal que obliga a un comportamiento determinado es una señal de tipo salvamento.",
+      "Una señal que proporciona otras informaciones distintas de las previstas en los párrafos b) a e) de la normativa (RD 485/1997) es una señal indicativa.",
+      "Una señal que es utilizada juntamente con otra señal de las contempladas en el párrafo g) de la normativa (RD 485/1997), como complementaria es de tipo advertencia.",
+      "Todas las anteriores opciones son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 240,
+    "q": "Señala la opción incorrecta respecto a las siguientes afirmaciones:",
+    "o": [
+      "La combinación de una forma geométrica, de colores y de un símbolo o pictograma, cuya visibilidad está asegurada por una iluminación de suficiente intensidad es una señal en forma de panel.",
+      "La señal que proporciona indicaciones relativas a las salidas de socorro, a los primeros auxilios o a los dispositivos de salvamento, se denomina señal de salvamento.",
+      "Las opciones a y b son correctas.",
+      "Las opciones a y b son incorrectas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 241,
+    "q": "¿Cómo se denomina el color atribuido a un símbolo de señalización relacionado con la seguridad y salud en el trabajo?",
+    "o": [
+      "Color predeterminado.",
+      "Color indicativo.",
+      "Color de seguridad.",
+      "Color de prohibición."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 242,
+    "q": "Según la normativa (Real Decreto 485/1997) un pictograma es lo mismo que:",
+    "o": [
+      "Un símbolo",
+      "Una señal.",
+      "Una alerta.",
+      "Una norma."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 243,
+    "q": "Señala la opción correcta:",
+    "o": [
+      "La señal acústica codificada, emitida y difundida por medio de un dispositivo apropiado, sin intervención de voz humana o sintética se denomina no verbal o gestual.",
+      "La señal emitida por medio de un dispositivo formado por materiales transparentes o translucidos, iluminados desde atrás o desde el interior, de tal manera que aparezca por sí misma como una superficie luminosa se denomina señal luminosa.",
+      "El hecho de dar un mensaje verbal predeterminado, en el que se utiliza voz humana o sintética se denomina señal sonora.",
+      "La señal en forma de movimiento o disposición de los brazos, donde las manos en forma codificada sirvan para guiar a las personas que estén realizando maniobras que constituyan un riesgo o peligro para los trabajadores se llama señal simbólica."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 244,
+    "q": "Con relación a los colores de seguridad, indique la opción correcta:",
+    "o": [
+      "Siempre se utilizan asociados a un símbolo o a una señalización de seguridad.",
+      "Se utilizan solos somo señal de seguridad.",
+      "Pueden emplearse solos o asociados a una señalización de seguridad.",
+      "Son simplemente un elemento estético"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 245,
+    "q": "Señale la opción incorrecta respecto a los criterios de señalización:",
+    "o": [
+      "Son una medida sustitutoria de las medidas técnicas y organizativas de protección colectiva.",
+      "Constituyen un recurso a utilizar cuando, mediante otras medidas, técnicas u organizativas, no se ha eliminado los riesgos o se han reducido adecuadamente.",
+      "Es un elemento facilitador para que los trabajadores puedan identificar y localizar los medios o instalaciones de seguridad.",
+      "Constituyen un elemento orientador para guiar a los trabajadores que realizan labores que entrañan peligrosidad."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 246,
+    "q": "Con relación a los colores de seguridad, señala la respuesta correcta:",
+    "o": [
+      "El color naranja indica prohibición.",
+      "El color rojo indica alarma, prohibición y material y equipos de lucha contra incendio.",
+      "El color verde indica advertencia.",
+      "El color azul indica verificación."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 247,
+    "q": "En un pictograma de advertencia y de prohibición ¿cuánta superficie debe ocupar el color correspondiente?:",
+    "o": [
+      "En el caso de la prohibición al menos el 50% de amarillo y en el caso de la advertencia al menos el 35% de rojo.",
+      "En el caso de la prohibición al menos el 35% de rojo y en el caso de la advertencia al menos el 50% de amarillo.",
+      "En el caso de la prohibición al menos el 50% de rojo y en el caso de la advertencia al menos el 35% de amarillo.",
+      "En el caso de la prohibición al menos el 35% de amarillo y en el caso de la advertencia el 50% de rojo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 248,
+    "q": "La capacidad de facilitar el mojado de la detergencia se denomina:",
+    "o": [
+      "Poder surfactante.",
+      "Poder humectante.",
+      "Poder de desadherencia.",
+      "Poder desengrasante."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 249,
+    "q": "¿Qué suelos tienen como tratamiento específico la cristalización",
+    "o": [
+      "Madera.",
+      "Granito.",
+      "Vinilo.",
+      "Piedras calcáreas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 250,
+    "q": "¿Dónde se utiliza la limpieza mediante el uso de maquinaria?",
+    "o": [
+      "En los rincones donde se acumula la suciedad a donde no llega el cepillo o la fregona.",
+      "En los espacios pequeños con muchos obstáculos para que sea más rápida.",
+      "En los pasillos y zonas de grandes dimensiones con pocos obstáculos.",
+      "En las cristaleras a donde no se alcanza con los medios convencionales."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 251,
+    "q": "¿A qué temperatura se deben lavar los textiles a máquina y con detergente?",
+    "o": [
+      "En frío.",
+      "A 40º C",
+      "A 60º C con prelavado.",
+      "A 90 - 95º C."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 252,
+    "q": "¿Qué procedimientos y con qué frecuencia se ponen en marcha para la limpieza de almacenes?",
+    "o": [
+      "La desinfección semanalmente, la desinsectación mensualmente y la desratización cada 6 meses.",
+      "La desinfección, la desinsectación y la desratización mensualmente.",
+      "Se realizan los tres procedimientos cuantas veces sean necesarios.",
+      "La desinfección se realiza semanalmente y la desinsectación y desratización se realizará si se detectan insectos y/o ratas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 253,
+    "q": "Qué señal tiene forma rectangular o cuadrada, fondo verde y pictograma blanco?",
+    "o": [
+      "La de lucha contra incendios.",
+      "La de pronto socorro.",
+      "La de primeros auxilios o salvamento.",
+      "La de prevención de riesgos laborales."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 254,
+    "q": "¿Cuánta superficie debe ocupar el color azul en una señal de obligación y el verde en una de salvamento o socorro?",
+    "o": [
+      "El 25% en ambos casos.",
+      "El 35% en el primer caso y el 50% en el segundo.",
+      "El 50% en ambos casos.",
+      "El 25% en el primer caso y el 35% en el segundo"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 255,
+    "q": "¿Qué símbolo se utiliza para las indicaciones relacionadas con el riesgo de radiación?",
+    "o": [
+      "Un rayo.",
+      "Un trébol.",
+      "El mismo que cuando se advierte de riesgo biológico.",
+      "Un reloj."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 256,
+    "q": "En la limpieza de marmitas y rustideras fijas ¿qué no es correcto?",
+    "o": [
+      "Deben quedar una vez limpios en perfecto estado para su próxima utilización.",
+      "Deben ser fregados y limpiados cada vez que se han utilizado.",
+      "No requiere de un secado posterior a su enjuague de limpieza.",
+      "Para su limpieza usar agua con detergente antigrasa, con abundante agua clara para el enjuague."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 257,
+    "q": "¿Cuántas veces deben limpiarse los filtros de las campanas extractoras?",
+    "o": [
+      "1 vez al día.",
+      "2 veces al día.",
+      "1 vez a la semana o antes.",
+      "1 vez al mes o antes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 258,
+    "q": "Las cámaras de los almacenes frigoríficos, ¿Cuántas veces serán desinfectadas?",
+    "o": [
+      "Una al día.",
+      "Al inicio y al final de la jornada laboral.",
+      "Tantas como lo haga posible el almacenamiento de los productos alimenticios y siempre que queden vacías.",
+      "Tantas como lo haga posible el almacenamiento de los productos alimenticios, aunque en su interior queden algunos alimentos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 259,
+    "q": "Como requisito previo a su implantación dentro del sistema APPCC de cocinas y comedores públicos el establecimiento de:",
+    "o": [
+      "Un programa de Seguridad Alimentaria.",
+      "Un programa de higiene en cocinas.",
+      "Un programa de control de plagas.",
+      "Son correctas a) y b)"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 260,
+    "q": "Indica la opción que no estaría incluida dentro del programa de higiene en cocinas:",
+    "o": [
+      "Control de plagas.",
+      "Control de agua.",
+      "Trazabilidad de alimentos.",
+      "Formación continua en materia de higiene."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 261,
+    "q": "Haciendo referencia a la Cocina Hospitalaria Centralizada, ¿Cuál de las siguientes afirmaciones es falsa?",
+    "o": [
+      "Debe existir un alejamiento y aislamiento de los locales de cocina de cualquier fuente de contaminación.",
+      "No es necesario que existan espacios para la circulación del equipamiento móvil, solo el imprescindible y muy estrechos, para evitar contaminación cruzada.",
+      "Uso exclusivo de los locales para el fin establecido.",
+      "Debe haber el espacio suficiente para la actividad a realizar."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 262,
+    "q": "La ventilación de la Cocina Hospitalaria Centralizada, ¿Para qué no sirve?",
+    "o": [
+      "Para la regeneración del aire, pasándolo de sucio a limpio.",
+      "Para la eliminación de vapores generados por el cocinado.",
+      "Para la regeneración del aire, pasándolo de limpio a sucio.",
+      "Para la evacuación de humos producidos en la actividad propia de la cocina."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 263,
+    "q": "¿Cuál de las siguientes afirmaciones expuestas de las instalaciones de la Cocina Hospitalaria Centralizada es falsa?",
+    "o": [
+      "Los focos o luces no se fijarán al techo para evitar la acumulación de polvo y suciedad.",
+      "Las tuberías y conductos de aire no estarán a la vista.",
+      "La iluminación puede ser natural o artificial.",
+      "Los suelos serán antideslizantes."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 264,
+    "q": "Los servicios higiénicos tendrán acceso directo a zona:",
+    "o": [
+      "De cocinado o elaboración.",
+      "De emplatado.",
+      "De manipulación.",
+      "No tendrán acceso directo a ninguna de las anteriores zonas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 265,
+    "q": "Los servicios higiénicos utilizados por el personal en la cocina hospitalaria requerirán una limpieza y desinfección mínima:",
+    "o": [
+      "Diaria.",
+      "Dos veces al día.",
+      "Tres veces al día.",
+      "Semanal."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 266,
+    "q": "¿Cuántas veces como mínimo deberán limpiarse los cubos de basura o contenedores de desechos situados en las cocinas?",
+    "o": [
+      "Todos los días.",
+      "Dos veces al día.",
+      "Tres veces al día.",
+      "Semanalmente."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 267,
+    "q": "En los procedimientos de limpieza y desinfección independientes ¿Cuál es la última fase que se realiza?",
+    "o": [
+      "La fase de lavado.",
+      "La fase de limpieza.",
+      "La fase de enjuague intermedio.",
+      "La fase de enjuague final."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 268,
+    "q": "¿Qué se utilizará para la limpieza del mobiliario lavable?",
+    "o": [
+      "Solución limpiadora y bayeta.",
+      "Producto captapolvo y bayeta.",
+      "Agua, detergente neutro y bayeta (a veces estropajo).",
+      "Guantes y producto captapolvo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 269,
+    "q": "¿Qué se utilizará para la limpieza del mobiliario no lavable?",
+    "o": [
+      "Solución limpiadora y bayeta.",
+      "Guantes, agua y detergente alcalino muy concentrado.",
+      "Producto captapolvo y bayeta impregnada del anterior producto.",
+      "Agua, detergente acido muy diluido y estropajo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 270,
+    "q": "Dentro del material necesario para la limpieza del mobiliario lavable y no lavable ¿cuántas bayetas se requieren?",
+    "o": [
+      "1.",
+      "2.",
+      "3.",
+      "10."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 271,
+    "q": "¿A qué tratamiento se someterán los carros de las bandejas?",
+    "o": [
+      "Limpieza automatizada con detergente.",
+      "Productos desincrustantes y con poder bactericida.",
+      "Agua y detergente acido.",
+      "Desinfección química."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 272,
+    "q": "¿Con qué frecuencia se limpiarán los pomos de las puertas y otros elementos que son tocados por pacientes, familiares o personal a menudo?",
+    "o": [
+      "Semanalmente.",
+      "Cada dos o 3 días.",
+      "Diariamente.",
+      "Cada 6 horas aproximadamente."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 273,
+    "q": "Los guantes de un solo uso, ¿ En qué zona del hospital se deben emplear siempre?",
+    "o": [
+      "En los pasillos del hospital.",
+      "En las salas de descanso del personal sanitario.",
+      "En las habitaciones normales de planta.",
+      "En las habitaciones con pacientes en aislamiento de contacto"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 274,
+    "q": "Antes de iniciar la limpieza general ¿qué es lo primero que se debe hacer?",
+    "o": [
+      "Se debe hacer la recogida de bandejas de comida.",
+      "Se debe hacer la recogida de ropa sucia.",
+      "Se debe hacer la recogida de la materia orgánica (sangre y otros fluidos).",
+      "Se debe barrer en seco el suelo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 275,
+    "q": "Hay ciertos productos de limpieza que no se deben mezclar. De los siguientes ¿cuáles serían?",
+    "o": [
+      "Agua y detergente.",
+      "Agua y jabón.",
+      "Detergente y desinfectante.",
+      "Lejía (hipoclorito sódico) y aldehídos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 276,
+    "q": "En la realización de habitaciones ¿cuáles tendrían prioridad con respecto a las demás?",
+    "o": [
+      "Se harán primero las habitaciones de enfermos respiratorios.",
+      "Se harán primero las habitaciones de enfermos crónicos.",
+      "Se harán primero las habitaciones de enfermos con traumatismos.",
+      "Se harán primero las habitaciones de enfermos inmunodeprimidos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 277,
+    "q": "En habitaciones de enfermos en aislamiento o/y en zonas de alto riesgo ¿En qué zona de la misma se empleará material de limpieza de más de un uso?",
+    "o": [
+      "En superficie del mobiliario",
+      "En general, para las superficies de la habitación, menos el suelo.",
+      "En el suelo.",
+      "En ninguna, todo el material debe ser de un solo uso."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 278,
+    "q": "¿Cuáles serán las últimas habitaciones en realizarse la limpieza?",
+    "o": [
+      "La habitación de enfermos inmunodeprimidos.",
+      "La habitación de enfermos en aislamiento.",
+      "La habitación de enfermos crónicos.",
+      "La habitación de enfermos respiratorios."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 279,
+    "q": "En los procedimientos de limpieza ¿cómo se evita diseminar los microorganismos?",
+    "o": [
+      "Limpiando primero las áreas más contaminadas no cambiando las soluciones y utensilios de limpieza.",
+      "Limpiando primero las áreas más contaminadas cambiando las soluciones y utensilios de limpieza frecuentemente.",
+      "Limpiando primero las áreas menos contaminadas no cambiando las soluciones y utensilios de limpieza.",
+      "Limpiando primero las áreas menos contaminadas cambiando las soluciones y utensilios de limpieza frecuentemente."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 280,
+    "q": "Para la desinfección de superficies no metálicas en habitación con paciente en aislamiento se empleará:",
+    "o": [
+      "Alcohol en dilución al 70 %.",
+      "Lejia en dilución 1:10.",
+      "Derivados fenólicos sin diluir.",
+      "Ninguno de los anteriores."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 281,
+    "q": "Zona sucia en el área quirúrgica es la que comprende:",
+    "o": [
+      "El pasillo limpio.",
+      "Los locales anejos al quirófano.",
+      "Las salas de operaciones.",
+      "El área de lavado quirúrgico."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 282,
+    "q": "¿Cuánto tiempo ha de transcurrir generalmente para la limpieza de la habitación de aislamiento tras el alta de un paciente con tuberculosis ingresado en ella?",
+    "o": [
+      "45 minutos.",
+      "1 hora.",
+      "2 horas.",
+      "Se realizará la limpieza de la habitación al día siguiente."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 283,
+    "q": "Para el inicio de la programación quirúrgica diaria ¿Con cuánto tiempo de antelación se tendrá que haber acabado la limpieza del quirófano?",
+    "o": [
+      "Con 6 horas de antelación.",
+      "Con 2 horas de antelación.",
+      "Con 1 hora de antelación.",
+      "Con 30 minutos de antelación."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 284,
+    "q": "¿Cómo se limpia el suelo entre intervenciones quirúrgicas?",
+    "o": [
+      "Se hará barrido húmedo.",
+      "Se fregará con sistema de doble cubo.",
+      "En primer lugar a) y en segundo b).",
+      "Entre intervenciones quirúrgicas no se limpia el suelo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 285,
+    "q": "Tras finalizar la jornada quirúrgica al final del día ¿Cómo será la limpieza de quirófano?",
+    "o": [
+      "Igual que al inicio de la jornada quirúrgica.",
+      "Igual que entre intervenciones quirúrgicas.",
+      "En profundidad, moviendo todas las estructuras del quirófano.",
+      "Se deja la limpieza para el día siguiente antes de comenzar la jornada quirúrgica."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 286,
+    "q": "¿Cada cuánto tiempo se realiza la limpieza de la sala de curas?",
+    "o": [
+      "Una vez al día y cuando sea necesario, dentro del horario de funcionamiento del centro.",
+      "Dos veces al día y cuando sea necesario dentro del horario de funcionamiento del centro",
+      "Tres veces al día y cuando sea necesario, dentro del horario de funcionamiento del centro.",
+      "Semanalmente."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 287,
+    "q": "¿Cómo se efectuará la limpieza a nivel hospitalario?",
+    "o": [
+      "Con equipo EPI que se asigne aunque no sea el apropiado del todo, y máximo silencio.",
+      "Con equipo EPI apropiado, máximo silencio y respetando escrupulosamente el horario asignado.",
+      "Evitando gritos, aunque se puede hablar normalmente, con equipo EPI apropiado y respetando escrupulosamente el horario asignado.",
+      "Con un ajuste al horario, aunque no sea exactamente el asignado, con equipo EPI que se asignen aunque no sea del todo el apropiado y máximo silencio."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 288,
+    "q": "¿Cuál es la medida a tener en cuenta que afecta directamente al personal de limpieza?",
+    "o": [
+      "El material de limpieza utilizado tiene que ser inespecífico en cada caso.",
+      "La limpieza se realizará siempre en seco.",
+      "La recogida de residuos no debe coincidir con la distribución de comida, ni con la distribución de ropa limpia.",
+      "Realizar higiene de manos frecuente."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 289,
+    "q": "Los vertederos en los hospitales se limpiarán:",
+    "o": [
+      "Haciendo correr el agua cada 3 días durante 20 minutos.",
+      "Haciendo correr el agua con un detergente, echar un desinfectante que no sea lejía, y dejándola actuar durante 20 minutos.",
+      "Haciendo correr el agua acompañada de un detergente; una vez limpio se aplicará lejía (disolución 1:10) dejándola actuar durante 20 minutos.",
+      "Nada de lo anterior es cierto."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 290,
+    "q": "Señale la opción incorrecta según la práctica del limpiador debido a un manejo inapropiado de materiales y/o productos de limpieza:",
+    "o": [
+      "Siempre que se pueda se debe fumigar y/o utilizar sprays.",
+      "Hay que llevar siempre en el carro de la limpieza los envases originales tanto de detergentes como de desinfectantes.",
+      "Hay que dosificar el producto según las pautas establecidas.",
+      "No se recomienda el uso de aspiradores de vacío y si se utilizan, deben contar con filtros exhaustivos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 291,
+    "q": "En el caso que se empleen aspiradores, se recomienda el uso de...",
+    "o": [
+      "Aspiradores manuales.",
+      "Aspiradores de agua.",
+      "Aspiradores eléctricos.",
+      "Aspiradores de argón."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 292,
+    "q": "Las sillas de ruedas, camillas, grúas y accesorios diversos tales como bombas de perfusión, etc. ¿Dónde se almacenarán?",
+    "o": [
+      "En la zona de equipamientos y aparatos.",
+      "En la zona de trabajo administrativo.",
+      "En la zona del supervisor de planta.",
+      "En la zona de información."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 293,
+    "q": "Todo lo siguiente excepto una opción se guardará en el almacén de lencería ¿Cuál es?",
+    "o": [
+      "Productos de limpieza.",
+      "Ropa general de uso en hospital.",
+      "Sábanas de la cama del paciente.",
+      "Pijama del paciente."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 294,
+    "q": "¿A qué se denomina la zona de \"sucio\" de hospitalización?",
+    "o": [
+      "La zona de papeleras.",
+      "El vertedero.",
+      "La pocilla de desagüe.",
+      "La zona de contenedores."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 295,
+    "q": "¿Qué productos de estos no son reactivos entre si ?",
+    "o": [
+      "la lejía y el salfumán.",
+      "la lejía y el agua.",
+      "la lejía y el amoníaco.",
+      "La lejía , el amoníaco y el salfumán"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 296,
+    "q": "El lavado de manos es necesario:",
+    "o": [
+      "Antes de comenzar la jornada laboral.",
+      "Cuando acabemos la jornada laboral y siempre lo veamos necesario.",
+      "a y b son ciertas.",
+      "Según las zonas de trabajo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 297,
+    "q": "¿ Son peligrosos los productos de limpieza?",
+    "o": [
+      "Pueden causar explosiones.",
+      "a y c son ciertas.",
+      "Pueden emitir gases peligrosos.",
+      "No hay problemas al almacenarlos juntos , no pasa nada"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 298,
+    "q": "El lavado de manos es imprescindible para:",
+    "o": [
+      "Evitar contagiarnos de cualquier microorganismo",
+      "a y c son correctas.",
+      "Evitar transportar cualquier microorganismo.",
+      "No es imprescindible."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 299,
+    "q": "El carro de transporte del cubo de basura , ¿ cada cuanto debe limpiarse?",
+    "o": [
+      "Cada dos días.",
+      "Diario",
+      "Cuando lo veamos con suciedad incrustada.",
+      "Cada mes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 300,
+    "q": "¿Por qué es importante el lavado de manos ?",
+    "o": [
+      "Para no ensuciar otras superficies.",
+      "Es la forma más eficaz y sencilla para evitar la propagación de las infecciones que se trasmiten a través del contacto.",
+      "No es tan importante.",
+      "Siempre no hace falta."
+    ],
+    "a": 1
+  }
+]

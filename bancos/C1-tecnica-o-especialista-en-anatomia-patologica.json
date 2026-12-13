@@ -1,0 +1,3302 @@
+[
+  {
+    "numero": 1,
+    "q": "De conformidad con el artículo 50 de la Ley Orgánica 1/2018, de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias, corresponde al Gobierno de Canarias, (señale la afirmación falsa):",
+    "o": [
+      "La dirección política de la Comunidad Autónoma de Canarias y de su Administración.",
+      "Las funciones ejecutivas administrativas y legislativas, de conformidad con lo que establece el presente Estatuto y las leyes.",
+      "La planificación de la política económica de la Comunidad Autónoma de Canarias y su coordinación con las políticas insulares, teniendo en cuenta las necesidades de cada isla y el interés general.",
+      "La interposición de recursos de inconstitucionalidad y cuantas facultades le atribuya la Ley Orgánica del Tribunal Constitucional."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 2,
+    "q": "De acuerdo con la Ley Orgánica 1/2018, de 5 de noviembre, de reforma del Estatuto de Autonomía de Canarias, una ley del Parlamento de Canarias, a iniciativa de sus miembros regulará el régimen electoral, si es aprobada por la mayoría de:",
+    "o": [
+      "Tres quintos.",
+      "Dos tercios.",
+      "Absoluta.",
+      "Simple."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 3,
+    "q": "Señale la proposición correcta:",
+    "o": [
+      "Los Estatutos de Autonomía no pueden ser modificados sino con autorización del Senado.",
+      "La reforma de los Estatutos de Autonomía requiere la aprobación del Gobierno Central del proyecto de reforma.",
+      "La reforma de los Estatutos de Autonomía exige en todo caso su aprobación por las Cortes Generales mediante Ley Orgánica.",
+      "La reforma de los Estatutos de Autonomía está sujeta a los mismos procedimientos que la revisión constitucional."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 4,
+    "q": "El Estatuto de Autónoma de Canarias dedica a los derechos, deberes y principios rectores:",
+    "o": [
+      "El Título I.",
+      "El Título V.",
+      "El Título III.",
+      "El Titulo IV."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 5,
+    "q": "El Estatuto de Autonomía de Canarias consta de:",
+    "o": [
+      "202 artículos, 8 Títulos, 6 Disposiciones Adicionales, 2 Transitorias y 1 disposición final.",
+      "202 artículos, 1 Preámbulo, 8 Títulos, 6 Disposiciones Adicionales, 2 Transitorias y 1 disposición final.",
+      "200 artículos, 1 Preámbulo, 8 Títulos, 6 Disposiciones Adicionales, 2 Transitorias y 1 disposición final.",
+      "202 artículos, 1 Preámbulo, 8 Títulos, 6 Disposiciones Adicionales, 2 Transitorias, 1 derogatoria y 1 disposición final."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 6,
+    "q": "El Estatuto de Autonomía de Canarias entró en vigor:",
+    "o": [
+      "Al día siguiente de su publicación en el Boletín Oficial del Estado.",
+      "El mismo día de su publicación en el Boletín Oficial del Estado.",
+      "Al día siguiente de su publicación en el Boletín Oficial de Canarias.",
+      "El mismo día de su publicación en el Boletín Oficial de Canarias."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 7,
+    "q": "Señale la proposición incorrecta",
+    "o": [
+      "Los diputados estarán sujetos a mandato imperativo.",
+      "El número de diputados no será inferior a cincuenta ni superior a setenta y cinco.",
+      "Los miembros del Parlamento serán inviolables por los votos y opiniones que emitan en el ejercicio de su cargo.",
+      "El Parlamento funcionará en pleno y en comisiones."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 8,
+    "q": "¿En qué artículo del Estatuto de Autonomía de Canarias se recogen los derechos en el ámbito de la salud?:",
+    "o": [
+      "Artículo 16.",
+      "Artículo 19.",
+      "Artículo 37.",
+      "Artículo 43."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 9,
+    "q": "Señale la respuesta incorrecta en relación al Estatuto de Autonomía de Canarias",
+    "o": [
+      "Los derechos reconocidos en el presente Estatuto no se podrán extender a otras personas.",
+      "Los poderes públicos canarios reconocerán, de acuerdo con la ley, el derecho de las personas a su identidad de género y garantizarán la no discriminación por este motivo o por su orientación sexual.",
+      "Los poderes públicos canarios garantizarán la igualdad efectiva entre mujeres y hombres en el ámbito público y privado, y velarán por la conciliación de la vida familiar y profesional.",
+      "El Parlamento de Canarias tiene su sede en la ciudad de Santa Cruz de Tenerife."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 10,
+    "q": "¿Qué artículo de la Constitución Española configura el soporte básico en que se asienta la Ley de Prevención de Riesgos Laborales?",
+    "o": [
+      "Artículo 40.2",
+      "Artículo 43.1",
+      "Artículo 42.1",
+      "Artículo 41.2"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 11,
+    "q": "En relación al artículo 40.2 de la Constitución Española, señala la afirmación correcta:",
+    "o": [
+      "Encomienda a los poderes públicos velar por la seguridad e higiene en el trabajo.",
+      "Este mandato conlleva la necesidad de desarrollar una política de protección de la salud de los trabajadores.",
+      "Encuentra en la Ley de Prevención de Riesgos Laborales su pilar fundamental.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 12,
+    "q": "Señala cuál es una de las principales novedades de la Ley 31/1995 de Prevención de Riesgos Laborales:",
+    "o": [
+      "Solamente posee carácter de legislación laboral.",
+      "Se aplicará también en el ámbito de las Administraciones públicas.",
+      "No constituye norma básica del régimen estatutario de los funcionarios públicos.",
+      "Solamente se aplicará en el ámbito de las Administraciones privadas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 13,
+    "q": "Señala qué capítulo de la Ley 31/1995 de Prevención de Riesgos Laborales regula el conjunto de derechos y obligaciones:",
+    "o": [
+      "Capítulo I.",
+      "Capítulo V.",
+      "Capítulo III.",
+      "Capítulo II."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 14,
+    "q": "Señala qué capítulo de la Ley 31/1995 de Prevención de Riesgos Laborales regula los derechos de consulta y participación de los trabajadores:",
+    "o": [
+      "Capítulo V.",
+      "Capítulo I.",
+      "Capítulo II.",
+      "Capítulo IV."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 15,
+    "q": "En relación a los derechos de consulta y participación de los trabajadores, según la Ley 31/1995 de Prevención de Riesgos Laborales, señala la respuesta INCORRECTA:",
+    "o": [
+      "La Ley atribuye a los Delegados de Prevención el ejercicio de las funciones especializadas en materia de prevención de riesgos en el trabajo.",
+      "Dichos derechos tienen que ver con las cuestiones que afectan a la seguridad y salud en el trabajo.",
+      "Junto a ello, el Comité de Seguridad y Salud, se configura como el órgano de encuentro entre representantes y empresario.",
+      "Todas son incorrectas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 16,
+    "q": "Señale qué artículos comprenden el Capítulo III de Derechos y Obligaciones de la Ley 31/1995 de Prevención de Riesgos Laborales:",
+    "o": [
+      "Del artículo 14 al artículo 29.",
+      "Del artículo 13 al artículo 29.",
+      "Del artículo 14 al artículo 28.",
+      "Del artículo 31 al artículo 40."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 17,
+    "q": "Señale qué artículos comprenden el Capítulo V de derechos de consulta y participación de los trabajadores de la Ley 31/1995 de Prevención de Riesgos Laborales:",
+    "o": [
+      "Del artículo 14 al artículo 29.",
+      "Del artículo 13 al artículo 29.",
+      "Del artículo 31 al artículo 40.",
+      "Del artículo 33 al artículo 40."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 18,
+    "q": "En relación con el artículo 14. Derecho a la protección frente a los riesgos laborales, de la Ley 31/1995 de Prevención de Riesgos Laborales. Señale la opción INCORRECTA:",
+    "o": [
+      "Los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud en el trabajo.",
+      "En cumplimiento del deber de protección, el empresario deberá garantizar la seguridad y la salud de los trabajadores a su servicio en todos los aspectos relacionados con el trabajo.",
+      "El coste de las medidas relativas a la seguridad y la salud en el trabajo deberá recaer sobre los trabajadores en algunos supuestos.",
+      "El empresario deberá cumplir las obligaciones establecidas en la normativa sobre prevención de riesgos laborales"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 19,
+    "q": "¿Qué son las infecciones nosocomiales? Señale la respuesta CORRECTA.",
+    "o": [
+      "Las que los enfermos adquieren en el propio domicilio.",
+      "Las que los enfermos adquieren en el propio hospital o centro asistencial.",
+      "Las que están en periodo de incubación al ingreso y se manifiestan en las primeras 72 horas.",
+      "Ninguna de las respuestas es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 20,
+    "q": "Los residuos sanitarios son clasificados por el Decreto 104/2002, de 26 de julio, de Ordenación de la Gestión de Residuos Sanitarios (BOC núm. 109 de 14/08/2002) en cinco grupos. ¿A qué grupo se corresponden los residuos sanitarios especiales?. Señale la respuesta CORRECTA.",
+    "o": [
+      "Grupo III.",
+      "Grupo IV.",
+      "Grupo V. a.",
+      "Grupo V. b."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 21,
+    "q": "El período transcurrido desde la recogida extracentro de los residuos sanitarios de los grupos III y IV hasta su depósito en las instalaciones destinadas a su tratamiento o eliminación en Canarias, no será superior a:",
+    "o": [
+      "12 horas.",
+      "24 horas.",
+      "48 horas.",
+      "72 horas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 22,
+    "q": "Atendiendo al Decreto 104/2002, de 26 de julio, de Ordenación de la Gestión de Residuos Sanitarios (BOC núm. 109 de 14/08/2002), la retirada de los residuos para su posterior almacenamiento intermedio o final, se realizará con una frecuencia mínima:",
+    "o": [
+      "Cada 12 horas.",
+      "Cada 24 horas.",
+      "Cada 48 horas.",
+      "Cada 72 horas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 23,
+    "q": "¿A qué se debe el mayor número de muertes relacionadas con infecciones nosocomiales?. Señale la respuesta CORRECTA.",
+    "o": [
+      "Bacteriemias por cándidas.",
+      "Tuberculosis.",
+      "Neumonías.",
+      "Heridas quirúrgicas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 24,
+    "q": "Señale la respuesta CORRECTA en relación con las infecciones nosocomiales.",
+    "o": [
+      "Son causa de elevada morbi-mortalidad.",
+      "Producen un aumento de las estancias hospitalarias.",
+      "Suponen un gran coste para el sistema sanitario.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 25,
+    "q": "Señale la respuesta CORRECTA en relación al tipo de higiene de las manos que tiene como objetivo eliminar la suciedad, materia orgánica y flora transitoria.",
+    "o": [
+      "Lavado de manos higiénico.",
+      "Lavado antiséptico de manos.",
+      "Antisepsia de manos por frotación.",
+      "Lavado de manos quirúrgico."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 26,
+    "q": "Señale la respuesta CORRECTA en relación a la higiene de las manos.",
+    "o": [
+      "El uso de soluciones alcohólicas por frotación se considera de primera elección, siempre y cuando no se aprecie suciedad visible en las manos.",
+      "El lavado de manos tradicional se considera de primera elección frente al resto de tipos de higiene de las manos.",
+      "El hecho de utilizar guantes reemplaza la necesidad de lavarse las manos.",
+      "El lavado de manos quirúrgico tiene una duración de 1 a 2 minutos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 27,
+    "q": "Entre los principales elementos de la cadena epidemiológica se encuentra: Señale la respuesta INCORRECTA.",
+    "o": [
+      "El agente causal.",
+      "La fuente de infección.",
+      "El medio ambiente.",
+      "El estado emocional del huésped."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 28,
+    "q": "¿Qué artículo de la Constitución reconoce expresamente el derecho de todos los ciudadanos a la protección de la salud?:",
+    "o": [
+      "El artículo 41.",
+      "El artículo 42.",
+      "El artículo 43.",
+      "El artículo 44."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 29,
+    "q": "De las siguientes afirmaciones, señalar cuál de ellas es falsa:",
+    "o": [
+      "Los poderes públicos mantendrán un régimen público de Seguridad Social para todos los ciudadanos.",
+      "El Estado tiene competencia exclusiva sobre la legislación básica y régimen económico de la Seguridad Social",
+      "El Estado tiene competencia exclusiva sobre la legislación en Sanidad.",
+      "El respeto a la Ley y a los derechos de los demás son fundamentos del orden político y de la paz social"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 30,
+    "q": "El artículo 1.1 de la Constitución define la libertad, la justicia, la igualdad y el pluralismo político como:",
+    "o": [
+      "Valores superiores del ordenamiento jurídico",
+      "Principios de los que emana la soberanía nacional",
+      "Principios superiores del ordenamiento jurídico",
+      "Principios generales del ordenamiento jurídico"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 31,
+    "q": "El catálogo de prestaciones del Sistema Nacional de Salud tiene por objeto:",
+    "o": [
+      "Garantizar las condiciones básicas y comunes para una atención integral, continuada y en el nivel adecuado de atención.",
+      "Garantizar la calidad de las prestaciones básicas y comunes para una atención integral, continuada y en el nivel adecuado de atención.",
+      "Garantizar las condiciones básicas y comunes para una atención basada en los principios de igualdad, equidad, notoriedad y relevancia en el nivel adecuado de atención.",
+      "Todas las respuestas son correctas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 32,
+    "q": "¿Cuándo fue aprobada la Ley General de Sanidad?:",
+    "o": [
+      "Por la Ley 14/1986, de 25 de abril.",
+      "Por la Ley 14/1989, de 12 de mayo.",
+      "Por la Ley 14/1986, de 12 de mayo.",
+      "Por la Ley 14/1989, de 25 de abril."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 33,
+    "q": "El Título I de la Constitución, en su Capítulo II, contiene:",
+    "o": [
+      "Dos Secciones, respectivamente tituladas \"De los derechos fundamentales y de las libertades públicas\" y \"De los derechos y deberes de los ciudadanos\"",
+      "Dos Secciones, respectivamente tituladas \"De los españoles y los extranjeros\" y \"De los derechos y deberes de los ciudadanos\"",
+      "Tres Secciones, respectivamente tituladas \"De los españoles y los extranjeros\", \"De los derechos y libertades\" y \"De los deberes de los ciudadanos",
+      "Un solo artículo, que proclama la igualdad de todos ante la ley"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 34,
+    "q": "En el art. 43 de la Constitución Española se dispone:",
+    "o": [
+      "Los poderes públicos mantendrán un régimen público de Seguridad Social para todos los ciudadanos, que garantice la asistencia y prestaciones sociales suficientes ante situaciones de necesidad, especialmente en caso de desempleo. La asistencia y prestaciones complementarias serán libres",
+      "Los poderes públicos aseguran la protección social, económica y jurídica de la familia",
+      "Compete a los poderes públicos organizar y tutelar la salud pública a través de medidas preventivas y de las prestaciones y servicios necesarios",
+      "Se reconoce el derecho a la propiedad privada y a la herencia"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 35,
+    "q": "Entre los derechos fundamentales proclamados en la Sección 1ª Capítulo 2º Título 1º de la Constitución, se incluyen:",
+    "o": [
+      "El derecho a la igualdad, el derecho al trabajo y el derecho a la libertad",
+      "El derecho a contraer matrimonio con plena igualdad jurídica, el derecho a sindicarse libremente y el derecho a la educación",
+      "El derecho a la tutela judicial efectiva, el derecho a sindicarse libremente y el derecho de petición",
+      "El derecho a la educación, el derecho a sindicarse libremente y el derecho al trabajo"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 36,
+    "q": "¿Quiénes deberán de informar a los usuarios de los servicios del sistema sanitario público o vinculados a él, de sus derechos y deberes?:",
+    "o": [
+      "Las Leyes.",
+      "Los Poderes Públicos.",
+      "La Ley General de Sanidad.",
+      "El Sistema Nacional de Salud."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 37,
+    "q": "¿El óxido de etileno es un método de esterilización?",
+    "o": [
+      "Físico",
+      "Químico",
+      "De calor sin presión",
+      "Radiación"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 38,
+    "q": "De los siguientes métodos de esterilización, ¿cuál utiliza calor húmedo?",
+    "o": [
+      "Radiaciones gamma",
+      "Autoclave",
+      "Incineración",
+      "Baño María"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 39,
+    "q": "Uno de los inconvenientes que presenta la utilización de óxido de etileno es que:",
+    "o": [
+      "Puede producir intoxicaciones agudas (tóxicos)",
+      "Existen sospechas que puede ser cancerígeno.",
+      "Puede tener efectos teratógeno y provocar abortos",
+      "Todas las opciones anteriores son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 40,
+    "q": "¿qué cualidades no debe tener un detergente para que se le considere un buen agente de limpieza en el medio sanitario?",
+    "o": [
+      "Tener alta capacidad para formar espuma",
+      "Tener capacidad para disolver la suciedad de tipo lipoide",
+      "Debe de ser biodegradable",
+      "Promover la limpieza con agentes emulsionantes."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 41,
+    "q": "Los productos químicos que se usan para la desinfección de la piel, heridas y cavidades del organismo se denominan:",
+    "o": [
+      "Desinfectantes",
+      "Antisépticos",
+      "Esteroides",
+      "Todas las preguntas anteriores son incorrectas"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 42,
+    "q": "La esterilización del material puede conseguirse por varios métodos. Indicar el que no lo es:",
+    "o": [
+      "Calor húmedo",
+      "Procedimientos químicos",
+      "Radiación en caliente",
+      "Métodos mecánicos"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 43,
+    "q": "¿Qué sistema nos permite esterilizar mayor gama de materiales?",
+    "o": [
+      "Hornos de calor seco",
+      "Filtros de membrana",
+      "Autoclaves",
+      "Soluciones biocidas"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 44,
+    "q": "La principal vía de entrada del Formaldehído en el organismo es la:",
+    "o": [
+      "Vía inhalatoria.",
+      "Absorción cutánea.",
+      "La ingestión accidental.",
+      "Percutánea."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 45,
+    "q": "Señale la respuesta INCORRECTA. Al almacenar productos químicos:",
+    "o": [
+      "Es imprescindible consultar y cumplir las indicaciones de la tabla de incompatibilidades.",
+      "Aumentar al máximo posible las existencias.",
+      "Reducir al máximo posible las existencias.",
+      "Disponer de estanterías resistentes metálicas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 46,
+    "q": "¿Cuál es el valor límite ambiental de formaldehido permitido en una exposición profesional de corta duración?",
+    "o": [
+      "0,37 mg/m3.",
+      "0,45 mg/m3.",
+      "0,54 mg/m3.",
+      "0,74 mg/m3."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 47,
+    "q": "Ante un vertido en el almacén de reactivos, ¿qué NO haríamos?",
+    "o": [
+      "Interrumpir el paso de personas por el área del vertido.",
+      "Recoger los cristales, si los hubiera, con pinzas.",
+      "Utilizar el sistema habitual de limpieza en el laboratorio.",
+      "Apagar toda fuente de ignición de la habitación donde se produjo el vertido."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 48,
+    "q": "Las fichas de seguridad de un agente químico son:",
+    "o": [
+      "Certificaciones de la conformidad del proceso y del producto obtenido.",
+      "Evaluaciones acreditadas de la no peligrosidad del producto utilizado.",
+      "Instrucciones escritas que deben acompañar a los productos químicos.",
+      "Información sobre el productor que debe guardar el empresario."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 49,
+    "q": "Según el reglamento (CE) número 1272/2008 sobre clasificación, etiquetado y envasado de sustancias y mezclas (CLP), señale la respuesta correcta :",
+    "o": [
+      "La etiqueta debe contener los siguientes elementos: Cantidad nominal de la sustancia o mezcla. Nombre químico o identificador del producto. Nombre, dirección y teléfono del proveedor o proveedores. Pictogramas de peligro, palabras de advertencia, indicaciones de peligro y consejos de prudencia. Información suplementaria si procede.",
+      "La etiqueta no es una herramienta para comunicar información sobre los peligros y uso seguro de las mezclas",
+      "Se aplica solo a productos químicos industriales.",
+      "No obliga a los proveedores a clasificar los productos químicos previo a su comercialización ."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 50,
+    "q": "¿Cuál de las siguientes acciones es INCORRECTA respecto a la exposicion al formaldehído?:",
+    "o": [
+      "Limitar las cantidades del agente mutágeno en el lugar de trabajo.",
+      "Reducir al máximo la exposición abriendo puertas y ventanas.",
+      "Diseñar.los procesos de trabajo para reducir al mínimo la formación de agentes cancerígenos.",
+      "Limitar al menor número posible los trabajadores expuestos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 51,
+    "q": "El Técnico Superior de Anatomía Patológica y Citodiagnóstico ¿tiene responsabilidad legal derivada de una incorrecta manipulación de sustancias químicas que puedan producir daños a compañeros de trabajo, instalaciones o medio ambiente?:",
+    "o": [
+      "No, solamente la responsabilidad legal es con pacientes.",
+      "Si, pero solo en lo que se refiere al medio ambiente.",
+      "No tiene ninguna responsabilidad legal.",
+      "Si, siempre."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 52,
+    "q": "Es motivo de rechazo.",
+    "o": [
+      "Una muestra mal rotulada.",
+      "Una muestra derramada.",
+      "Un volante no cumplimentado.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 53,
+    "q": "El transporte de muestras al laboratorio debe hacerse:",
+    "o": [
+      "En un periodo de tiempo apropiado a la naturaleza de la petición.",
+      "De una manera que asegure la seguridad para el personal que la transporta y para el público en general.",
+      "Dentro de un rango de temperatura especificado (en el manual de toma de muestras) y con los conservadores adecuados.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 54,
+    "q": "Los documentos escritos que describen la secuencia específica de operaciones y métodos que deben aplicarse en el laboratorio para una finalidad determinada, estableciendo cómo, quién, y cuándo debe realizar una actividad allí prevista se denominan:",
+    "o": [
+      "Procedimientos normalizados de trabajo (PNTs).",
+      "Indicadores de calidad.",
+      "Procesos operativos.",
+      "Todas las respuestas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 55,
+    "q": "La acción tomada para eliminar las causas de una no conformidad, de un defecto o cualquier otra situación indeseable existente, para impedir su repetición, se denomina:",
+    "o": [
+      "Acción de mejora.",
+      "Incidencia.",
+      "Indicador de calidad.",
+      "Acción correctiva."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 56,
+    "q": "Las muestras recibidas en el laboratorio de Anatomía Patológica se revisan, comprobando que cumplen las normas de:",
+    "o": [
+      "Obtención, recogida, conservación, transporte e identificación unívoca coincidiendo con los correspondientes volantes de solicitud.",
+      "Recogida, conservación, transporte e identificación unívoca coincidiendo con los correspondientes volantes de solicitud.",
+      "Conservación, transporte e identificación unívoca coincidiendo con los correspondientes volantes de solicitud.",
+      "Recogida, transporte e identificación unívoca coincidiendo con los correspondientes volantes de solicitud."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 57,
+    "q": "No es un requisito para realizar una autopsia clínica:",
+    "o": [
+      "Certificado de muerte cierta",
+      "Autorización de estudio necrópsico o consentimiento informado",
+      "Resumen de la historia clínica",
+      "Documento de la declaración de voluntades anticipadas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 58,
+    "q": "Según la normativa de protección de datos personales, los datos utilizados por el responsable de un tratamiento de datos deben ser:",
+    "o": [
+      "Inmediatos y si fuera necesario actualizados.",
+      "Aproximados y no necesariamente actualizados.",
+      "Exactos y, si fuera necesario actualizados.",
+      "Sensatos y no necesariamente actualizados."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 59,
+    "q": "Señala la respuesta INCORRECTA:",
+    "o": [
+      "El manual de calidad debe incluir una descripción del campo de aplicación del sistema de gestión de la calidad.",
+      "El laboratorio debe controlar los documentos requeridos por el sistema de gestión de la calidad y debe asegurarse de que se impide la utilización no prevista de cualquier documentación obsoleta.",
+      "Sólo podrán tener acceso al manual de calidad el director del laboratorio y el director de la calidad.",
+      "Todos los documentos son revisados y aprobados por el personal autorizado antes de su emisión."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 60,
+    "q": "En un control externo de calidad, ¿cuándo nuestro resultado se considera satisfactorio?:",
+    "o": [
+      "Cuando es similar al resto de los laboratorios.",
+      "Cuando está dentro del valor de normalidad suministrado por los organismos que lo realizan.",
+      "Cuando coincide con nuestro valor de normalidad.",
+      "Cuando el índice de desviación es menor de 2 con respecto al resto de laboratorios asociados al control."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 61,
+    "q": "La Norma UNE-EN ISO/IEC 17025 se trata de:",
+    "o": [
+      "Un sistema de acreditación de calidad destinado a cualquier organización.",
+      "Un estándar que establece los requerimientos para la competencia de laboratorios de ensayo y/o calibración.",
+      "Un sistema de certificación de calidad de los laboratorios médicos.",
+      "Todos ellos son aplicables."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 62,
+    "q": "Cuando un equipo que deba estar calibrado salga del laboratorio para actividades de mantenimiento:",
+    "o": [
+      "Siempre debe volver a calibrarse antes de ser utilizado de nuevo",
+      "Puede volver a utilizarse si la calibración previa a la salida era correcta",
+      "Un equipo que deba estar calibrado nunca puede salir del laboratorio",
+      "La salida del laboratorio nunca influye en el estado de calibración de un equipo"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 63,
+    "q": "Los métodos analíticos deben ser:",
+    "o": [
+      "Precisos e inexactos.",
+      "Inexactos e imprecisos.",
+      "Precisos y exactos.",
+      "Imprecisos y exactos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 64,
+    "q": "La relación entre la calidad obtenida y los recursos y costes empleados se llama:",
+    "o": [
+      "Garantía de calidad",
+      "Eficacia",
+      "Efectividad",
+      "Eficiencia"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 65,
+    "q": "En un control externo de calidad, ¿cómo se valoran los resultados?:",
+    "o": [
+      "Con la gráfica de control de Levy-Jennings.",
+      "Con el algoritmo de Bull.",
+      "Con el índice de desviación.",
+      "Con cualquiera de ellos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 66,
+    "q": "En un laboratorio se realizará una identificación interna propia del laboratorio:",
+    "o": [
+      "Siempre",
+      "Sólo con las muestras particulares",
+      "Sólo con algunas muestras",
+      "Unas veces sí y otras no"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 67,
+    "q": "Todos los procedimientos realizados por un laboratorio para la evaluación continua de su trabajo, se denomina:",
+    "o": [
+      "Control externo de calidad",
+      "Control interno de calidad",
+      "Control de variables externas",
+      "Control de veracidad"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 68,
+    "q": "¿Cuál de los siguientes materiales NO es objeto de estudio en el Servicio de Anatomía Patológica?",
+    "o": [
+      "Extensiones citológica",
+      "Citopunciones",
+      "Intraoperatorias",
+      "Heces"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 69,
+    "q": "Tras la llegada al Servicio de Anatomía Patológica de una muestra intraoperatoria, el proceso a seguir será:",
+    "o": [
+      "Ver el estudio solicitado y fijar la pieza si no tuviese fijador. Avisar al patólogo, comprobar de datos, registrar y cortar tal como indica el protocolo de muestra intraoperatoria.",
+      "La fijación ha de ser lo más precoz posible, avisar al patólogo siguiendo con el procedimientos de rutina habitual.",
+      "Recepción, avisar al patólogo, registro, congelación de la muestra para cortar en el criostato, teñir una hematoxilina rápida y el resto de material fijarlo para proceso en parafina.",
+      "Si el material viene en fresco y es poco colocarlo en liquido fijador, si es una pieza grande avisar al Patólogo para que la abra, reseccione o corte y luego fijarla normalmente, seguido registrar, cortar en criostato y teñir según protocolo de manera rápida, con eficacia y calidad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 70,
+    "q": "¿Qué unidades de competencia NO pertenecen al Técnico/a Especialista de Anatomía Patológica en las áreas de laboratorio general?",
+    "o": [
+      "Organizar y gestionar el área de trabajo",
+      "Realizar necropsias",
+      "Procesar las biopsias clínicas",
+      "El archivo de informes"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 71,
+    "q": "Cuál de las siguientes afirmaciones sobre la biopsia diagnóstica NO es correcta:",
+    "o": [
+      "Un objetivo es concretar el diagnóstico histopatológico de una enfermedad.",
+      "Suele contener la totalidad de la lesión.",
+      "Son de pequeño tamaño.",
+      "Permite realizar técnicas moleculares."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 72,
+    "q": "Se denomina impronta:",
+    "o": [
+      "A la lámina de tejido de pequeño calibre preparada sobre un portaobjetos, que ha sido seccionada previamente mediante un microtomo.",
+      "A la sección obtenida de un tejido mediante cortes en un criostato y extendida sobre un portaobjetos en forma de capa unicelular, que permite su observación microscópica.",
+      "Al conjunto de células sanguíneas extendidas sobre un portaobjetos en forma de capa unicelular, que permite su observación microscópica.",
+      "A la capa unicelular obtenida sobre un portaobjetos por contacto directo de este con la superficie de sección de un órgano."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 73,
+    "q": "En relación a la coloración de una muestra señale lo correcto:",
+    "o": [
+      "No es necesario quitar la parafina antes de la coloración",
+      "Los tiempos de coloración son iguales para todas las tinciones.",
+      "Cuando una estructura se tiñe con un tono semejante al colorante utilizado se denomina metacromasia",
+      "Un mordiente es una sustancia que se utiliza para aumentar la captación selectiva de un determinado colorante."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 74,
+    "q": "Cómo debe llegar la muestra para estudio intraoperatorio al Servicio de Anatomía Patológica?",
+    "o": [
+      "Fijada en formol al 10%",
+      "Fijada en alcohol 96%",
+      "En fresco",
+      "La fijación no influye para el estudio intraoperatorio."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 75,
+    "q": "Señale la respuesta correcta acerca de la recepción de una muestra de grandes dimensiones y su tratamiento:",
+    "o": [
+      "Para órganos sólidos se realizarán cortes seriados de las piezas separando e incluyendo cada sección obtenida en un recipiente independiente.",
+      "Las visceras huecas nunca se podran abrir.",
+      "En las lesiones quísticas es aconsejable extraer por punción su contenido para estudio citológico y/o bioquímico y reemplazarlo por formol.",
+      "En las piezas de gran tamaño es siempre aconsejable fijarlas mediante calor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 76,
+    "q": "Las dimensiones de las mesas de autopsias son:",
+    "o": [
+      "2,10 m. de longitud x 0,75 m. de anchura",
+      "2 m. de longitud x 1 m. de anchura",
+      "2,5 m. de longitud x 1 m. de anchura",
+      "2,5 m. de longitud x 0,76 de anchura"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 77,
+    "q": "En la autopsia judicial:",
+    "o": [
+      "Quien ordena la práctica de la autopsia judicial es el juez",
+      "No se ordena siempre que exista una muerte violenta",
+      "Siempre que tenga un interés docente y científico",
+      "Quien ordena la práctica de la autopsia judicial es el facultativo."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 78,
+    "q": "La rigidez cadavérica, desaparece:",
+    "o": [
+      "Entre las 36 y 48 horas.",
+      "Entre las 8 y 12 horas.",
+      "Entre las 12 y 24 horas.",
+      "Cuando comienzan las livideces."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 79,
+    "q": "En la autopsia, un signo relativo a la causa de la muerte es:",
+    "o": [
+      "La rigidez cadavérica.",
+      "Las livideces.",
+      "El enfriamiento del cadáver.",
+      "Las lesiones traumáticas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 80,
+    "q": "¿Qué tipos de autopsias se realizan?",
+    "o": [
+      "Fetal",
+      "Clínica",
+      "Médico legal",
+      "Todas las respuestas anteriores son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 81,
+    "q": "Del siguiente instrumental, en la sala de autopsias debemos tener:",
+    "o": [
+      "Bisturí con hojas desechables",
+      "Costotomo y enterotomo",
+      "Tijeras (coronarias, romas)",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 82,
+    "q": "Cuál de las siguientes afirmaciones sobre las autopsias es correcta:",
+    "o": [
+      "La regulación legal de las autopsias clínicas y las judiciales es la misma.",
+      "La autopsia médico-legal es la realizada por el médico anatomo-patólogo.",
+      "No se necesita autorización para realizar la autopsia clínica.",
+      "La autopsia médico-legal es realizada por orden judicial."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 83,
+    "q": "Con el enunciado \"Se hace un corte único desde el borde inferior del mentón, descendiendo por la línea media del cuello, tórax y abdomen, rodeando el ombligo por la parte izquierda\". ¿A qué técnica de autopsia se refiere?",
+    "o": [
+      "Técnica de Virchow.",
+      "Técnica de Leutelle- Mata.",
+      "Incisión en T",
+      "Técnica de Gohn."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 84,
+    "q": "¿A qué llamamos aclaramiento de los cortes tras la coloración?",
+    "o": [
+      "Al paso de éstos a agua retirando así el exceso de colorante.",
+      "A la utilización de reactivos reductores que disminuyen el exceso de colorante.",
+      "A la utilización de un líquido anhidro de alta refringencia que substituya al agente deshidratante.",
+      "A la limpieza de la preparación de restos de medio de montaje."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 85,
+    "q": "Cuáles de estos reactivos podríamos usar como agentes aclarantes?",
+    "o": [
+      "Xileno (Dimetil-Benceno)",
+      "Benceno",
+      "Tolueno (Metil-Benceno)",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 86,
+    "q": "En la realización de cortes en el criostato para IFD, hemos de saber que la temperatura aproximada de la cámara fría tiene que estar en:",
+    "o": [
+      "-5 °C",
+      "0°C",
+      "- 20°C",
+      "-80°C"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 87,
+    "q": "Posteriormente a la fijación y deshidratación y antes de su inclusión en parafina, una muestra recibe un tratamiento de aclaramiento. ¿En qué consiste este proceso?",
+    "o": [
+      "El empleo de métodos de transparentar el tejido",
+      "El empleo de agentes deshidratantes",
+      "substituir al agente deshidratante por una solución miscible en el medio de inclusión",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 88,
+    "q": "Acabamos una inmunofluorescencia y el facultativo no puede verla hasta el día siguiente. ¿Cómo almacenaremos las preparaciones preferentemente?",
+    "o": [
+      "En nevera a 0%C",
+      "Refrigeradas a 4º C. sin presencia.de luz:",
+      "En congeládor a -20°C",
+      "A temperatura ambiente preservadas de la luz"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 89,
+    "q": "Técnicas de corte en el criotomo. Pasos a seguir:",
+    "o": [
+      "Congelación, generalmente en un medio de congelación (O.C.T) cortar las secciones y adherirlas por contacto al portaobjetos",
+      "Fijación quimica, posterior congelación y adherirlas al portaobjetos",
+      "Corte de las secciones en fresco, posteriormente congelarlas y adHerirlas",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 90,
+    "q": "En caso de que fuera necesario realizar cortes superiores a 20 micras, ¿cuál de los siguientes sería el método de inclusión a realizar?",
+    "o": [
+      "Celoidina",
+      "Gelatina",
+      "Resina Epoxi",
+      "Parafina"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 91,
+    "q": "El criostato o criotomo:",
+    "o": [
+      "Es un aparato que permite obtener cortes en congelación de un grosor mínimo de 12 micras",
+      "Es un aparato que permite obtener cortes por congelación",
+      "Se utiliza exclusivamente para demostrar la actividad enzimática",
+      "Se utiliza para el estudio de piezas quirúrgicas fijadas"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 92,
+    "q": "Para que se utilizan los baños sucesivos de alcohol en concentraciones crecientes:",
+    "o": [
+      "Hidratación.",
+      "Descalcificación.",
+      "Deshidratación.",
+      "Decoloración"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 93,
+    "q": "La formalina o formol comercial viene en solución madre del 35 al 40%, tras lo cual lo rebajamos con agua en proporción del:",
+    "o": [
+      "4,8%",
+      "5%",
+      "15%",
+      "10%"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 94,
+    "q": "Como regla general para la preparación de las lacas de hematoxilina se debe tener en cuenta que:",
+    "o": [
+      "Los componentes de la fórmula hay que disolverlos en agua caliente.",
+      "Los componentes de la fórmula una vez disueltos hay que filtrarlos",
+      "Los componentes se pueden añadir aleatoriamente.",
+      "Los componentes hay que añadirlos en el orden establecido y estar disueltos antes de añadir el siguiente."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 95,
+    "q": "¿Qué se define como punto de plasticidad en parafina?:",
+    "o": [
+      "Se refiere al punto de fusión de la parafina.",
+      "La temperatura a que puede ocurrir una deformación permanente sin fracturas.",
+      "Dureza que puede adquirir la parafina dependiendo del punto de fusión.",
+      "Grado de oxidación debido a las cadenas de carburos saturados de cadenas largas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 96,
+    "q": "La deshidratación se realiza con:",
+    "o": [
+      "Baños sucesivos de alcohol etílico de graduación creciente",
+      "Tres baños de xileno",
+      "Baños de alcohol de graduación decreciente",
+      "Baños de éter"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 97,
+    "q": "La normalidad es:",
+    "o": [
+      "Número de moles de soluto disueltos en un kilo de disolvente",
+      "Número de equivalentes gramo soluto presentes en un litro de disolución",
+      "Número de equivalentes gramo de disolvente por kilogramo de soluto",
+      "Ninguna es cierta"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 98,
+    "q": "El proceso de deshidratación no tiene en cuenta:",
+    "o": [
+      "El grado de los alcoholes",
+      "El volumen",
+      "El tiempo",
+      "La velocidad"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 99,
+    "q": "¿Cuál el fijador más utilizado en para microscopia electrónica?",
+    "o": [
+      "Glutaraldheido",
+      "Polietilenglicol",
+      "Líquido de bouin",
+      "Acetona"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 100,
+    "q": "¿Cual es una característica de la fijación de tejidos?",
+    "o": [
+      "Prevenir la autolisis",
+      "Preparar el tejido para el procesado posterior",
+      "Preparar al tejido para la tinción posterior",
+      "Todas son ciertas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 101,
+    "q": "¿Cuál de los siguientes es una mezcla fijadora química?",
+    "o": [
+      "Congelantes",
+      "Carnoy",
+      "etanol",
+      "tetróxido de osmio"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 102,
+    "q": "¿Cuáles son los dos métodos de fijación tisular?",
+    "o": [
+      "Físicos y químicos.",
+      "Físicos y moleculares",
+      "Moleculares y químicos",
+      "Ninguno de ellos"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 103,
+    "q": "¿Cual es falsa sobre la fijación tisular para técnicas inmunohistoquímicas?",
+    "o": [
+      "Un exceso de fijador reduce la inmunoreactividad del tejido.",
+      "La fijación no es un punto importante para el resultado final de esta técnica",
+      "En muestras de gran volumen la solución fijadora proporciona resultados variables en cuanto a positividad inmunohistoquimica",
+      "En cuanto a positividad inmunohistoquimica las zonas mejor fijadas se teñirán mejor que las más profundas, peor fijadas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 104,
+    "q": "¿Cuál de los siguientes es un fijador por método físico?",
+    "o": [
+      "Congelación",
+      "Glutraraldehido",
+      "Tetróxido de osmio",
+      "Acetona"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 105,
+    "q": "¿Qué técnica usaría la fijación por congelación?",
+    "o": [
+      "Técnicas de inmunoflorescencia en biopsias de piel y riñón",
+      "Técnicas de Giemsa en biopsias de ganglios",
+      "Técnicas de reticulina en biopsias de hígado",
+      "Técnica de PAS en biopsias de colón"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 106,
+    "q": "¿Qué inconvenientes tiene la acetona?",
+    "o": [
+      "Provoca concentración tisular",
+      "Tiene acción rápida y puede endurecer los tejidos si la fijación es mayor de dos horas",
+      "A temperaturas mayores de -40º disuelve las grasas",
+      "Todos son inconvenientes"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 107,
+    "q": "¿Cómo se define el proceso de descalcificación?",
+    "o": [
+      "El proceso que elimina sales cálcicas insolubles, conservando la estructura y la afinidad tintorial",
+      "Técnica que se realiza sobre material metálico y mineralizado",
+      "La capacidad que tienen algunas estructuras de eliminar elementos no cálcicos",
+      "Método para destruir tejidos óseos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 108,
+    "q": "¿Qué cualidades debe tener un buen descalcificante?",
+    "o": [
+      "Que produzca una eliminación completa de los depósitos de calcio",
+      "Que no origine artefactos sobre tejidos tratados",
+      "Que no interfiera en el procedimiento de tinción",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 109,
+    "q": "¿cuál es falsa en relación al ácido etilendiaminotetraacético (EDTA)?",
+    "o": [
+      "Es un decalcificante de acción rápida",
+      "Es un agente quelante",
+      "Causa poco daño tisular",
+      "Adecuado para para técnicas moleculares"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 110,
+    "q": "¿Cuál es un decalcificante de ácidos fuertes?",
+    "o": [
+      "Formalina",
+      "Ácido nítrico",
+      "Solución acuosa de ácido fórmico",
+      "Ninguno de ellos"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 111,
+    "q": "¿Cuál es un decalcificante de ácidos débiles?",
+    "o": [
+      "Ácido fórmico",
+      "Ácido nítrico",
+      "Ácido tricloroacético",
+      "Ninguno de ellos"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 112,
+    "q": "¿Que métodos hay para el control el tiempo de decalcificación?",
+    "o": [
+      "Métodos físicos",
+      "Métodos radiológicos",
+      "Métodos químicos",
+      "Todos son correctos"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 113,
+    "q": "¿Cual es cierta sobre los agentes decalcificantes?",
+    "o": [
+      "Hay dos grupos principales de agentes descalcificantes: los ácidos y los quelantes de calcio",
+      "Hay dos grupos de ácidos: los fuertes y los débiles.",
+      "Los agentes quelantes son aquellas sustancias orgánicas que pueden unirse covalentemente a iones metálicos",
+      "Todas son ciertas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 114,
+    "q": "¿Cuál es la respuesta correcta en relación a la decalcificación?",
+    "o": [
+      "La decalcificación química, puede acelerarse con el empleo de ultrasonidos",
+      "La decalcificación electrolítica no existe",
+      "La decalcificación química mediante ultrasonido enlentece el proceso",
+      "La decalcificación electrolítica no utiliza corriente eléctrica y no produce ionización."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 115,
+    "q": "¿Que se consigue con la deshidratación?",
+    "o": [
+      "Una aclaración",
+      "Un endurecimiento",
+      "Una sustitución por un solvente",
+      "Una disminución de tejido"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 116,
+    "q": "¿En qué consiste el aclaramiento?",
+    "o": [
+      "realizar baños sucesivos de agua destilada",
+      "un proceso por el que se sustituye un deshidratante por una sustancia miscible con el medio de inclusión",
+      "un proceso que consiste en la deshidratación",
+      "un proceso que consiste en congelar el tejido"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 117,
+    "q": "¿Cuál es la respuesta correcta sobre la infiltración en parafina?",
+    "o": [
+      "La muestra se coloca en parafina en estado líquido lo cual se consigue calentando la parafina por encima de su punto de fusión",
+      "La muestra se coloca en parafina en estado líquido lo cual se consigue congelando la parafina",
+      "La muestra se coloca en parafina en estado sólido",
+      "No se utiliza la infiltración en parafina"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 118,
+    "q": "¿Cuál es el medio de inclusión más usado para muestras estudiadas en microscopio óptico?",
+    "o": [
+      "Parafina",
+      "Resinas acrílicas",
+      "Alcohol absoluto",
+      "Ninguno de ellos"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 119,
+    "q": "Que inclusión es la más adecuada para las nuestras estudiadas en microscopia electrónica?",
+    "o": [
+      "Inclusión con resina",
+      "Inclusión con celoidina",
+      "Inclusión con parafina",
+      "Inclusión con cementos"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 120,
+    "q": "¿Cómo se llaman los líquidos que eliminan el alcohol?",
+    "o": [
+      "Alcoholizantes",
+      "Deshidratantes",
+      "Líquidos intermedios",
+      "Desbridantes"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 121,
+    "q": "¿Cómo se obtiene la mejor parafina?",
+    "o": [
+      "Usándola justo después hervirla una vez",
+      "Usándola después de congelarla",
+      "Calentándola y enfriándola sucesivamente antes de su uso",
+      "Ninguna es cierta"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 122,
+    "q": "¿Para qué se incluyen las muestras en parafina?",
+    "o": [
+      "Para facilitar la deshidratación",
+      "Para conservar los órganos",
+      "Para dar consistencia y homogeneidad a la muestra",
+      "Para facilitar la decalcificación del tejido"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 123,
+    "q": "¿Cuál es correcta sobre la realización de los bloque?",
+    "o": [
+      "Es el último proceso de la inclusión",
+      "Consiste en la obtención de un bloque sólido de tejido más el medio de inclusión",
+      "Se realiza mediante enfriamiento lento a 10-15ºC",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 124,
+    "q": "¿Cómo debe orientarse una estructura quística en el bloque?",
+    "o": [
+      "Debe ser incluida con un ligero ángulo en relación con el borde de la cuchilla",
+      "Debe ser incluida con la superficie de corte hacia abajo, para que la cuchilla corte a través de todas las capas de la pared del quiste",
+      "Debe ser lo más vertical posible",
+      "Ninguna es correcta"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 125,
+    "q": "¿Cómo debe ser la orientación correcta de una biopsia de piel?",
+    "o": [
+      "Debe ser incluida en sentido perpendicular a su superficie para conseguir un plano de corte correcto",
+      "Debe ser incluida en su extremo par que se hagan cortes transversales a su luz",
+      "Debe ser incluida en sentido tangencial a la superficie",
+      "Debe ser incluida de forma horizontal"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 126,
+    "q": "¿Cómo debe ser la orientación de una estructura tubular?",
+    "o": [
+      "Debe ser incluida lo más vertical posible",
+      "Debe ser incluida lo más horizontal posible",
+      "Debe ser incluida con la superficie de corte hacia abajo",
+      "Debe ser incluida con la superficie de corte inclinada"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 127,
+    "q": "¿Cuál es la respuesta correcta sobre las muestras grandes y sólidas?",
+    "o": [
+      "Deben ser incluidos con un ligero ángulo en relación al borde de la cuchilla",
+      "la cuchilla debe comenzar el corte con menos resistencia, para reducir la posibilidad de desplazar el tejido fuera del bloque",
+      "son muestras de piezas quirúrgicas",
+      "todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 128,
+    "q": "¿Cómo debe ser la orientación de una muestra de múltiples fragmento?",
+    "o": [
+      "Se deben orientar perpendicular al corte",
+      "Se deben orientar paralelo al corte",
+      "Se deben orientar oblicuo al corte",
+      "Se deben orientar todos colocados sobre un mismo plano"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 129,
+    "q": "¿A qué se puede deber que una muestra se agriete y se desencaje del bloque?",
+    "o": [
+      "Una deshidratación incorrecta",
+      "Una hidratación incorrecta",
+      "Una utilización de la parafina incorrecta",
+      "Todas pueden ser causa"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 130,
+    "q": "¿Cuál es la técnica adecuada para la desecación de muestras para estudio ultraesctrucutral en microscopio de barrido?",
+    "o": [
+      "secado en estufa a 148º durante 10 minutos",
+      "secado en estufa a 158º durante 10 minutos",
+      "secado a 110º durante 30 minutos",
+      "secado mediante punto crítico"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 131,
+    "q": "¿Cuál es un componente de un micrótomo?",
+    "o": [
+      "Portabloques",
+      "Portacuchillas",
+      "Mecanismo de avance del portabloque sobre la cuchilla",
+      "Todos son componentes"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 132,
+    "q": "¿Cuál de estas respuesta es falsa para una adecuada técnica de corte de bloque de parafina?",
+    "o": [
+      "Se deben usar cuchillas afiladas de alta calidad para cortar",
+      "Las secciones finales de cada bloque se cortan con cuidado con un giro uniforme y lento",
+      "Las secciones de más de un bloque se pueden poner simultáneamente, mezcladas en el baño de agua.",
+      "El agua del baño de flotación se mantiene limpia, se sustituye periódicamente."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 133,
+    "q": "¿Cuál no es un tipo de micrótomo?",
+    "o": [
+      "Micrótomo de ventilación",
+      "Micrótomo de rotación",
+      "Micrótomo de deslizamiento",
+      "Micrótomo de congelación"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 134,
+    "q": "El micrótomo de Minot, ¿de qué tipo es?",
+    "o": [
+      "De rotación",
+      "De deslizamiento",
+      "De congelación",
+      "De oscilación"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 135,
+    "q": "¿Cuál puede ser la causa de tener cortes con espesor irregular en diferentes puntos?",
+    "o": [
+      "Dientes muy usados",
+      "Vibraciones en partes del micrótomo",
+      "Juego en las correderas",
+      "Vibraciones en las cuchillas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 136,
+    "q": "¿Cuál es un componente del criostato?",
+    "o": [
+      "Tiene un micrótomo , situado en un refrigerador con tapa en la parte superior",
+      "Tiene una manilla que se mueve desde fuera, que maneja la realización del corte",
+      "Tiene la cuchilla y el elemento de avance dentro de la cámara fría",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 137,
+    "q": "¿Cuál es verdadera sobre el ultramicrotomo?",
+    "o": [
+      "Para cortes semifinos se emplean cuchillas de vidrio y para ultras finos se utiliza la cuchilla de diamante.",
+      "Se utilizan cuchillas de plástico",
+      "Se utilizan cuchillas congeladas",
+      "Ninguna es cierta"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 138,
+    "q": "En el ultramicrotomo ¿Cuál es cierta?",
+    "o": [
+      "La cuchilla es móvil",
+      "La cuchilla es fija",
+      "El portabloques está fijo",
+      "El avance del bloque es fijo"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 139,
+    "q": "¿Cuál es cierta sobre el microscopio óptico?",
+    "o": [
+      "En un microscopio óptico podemos distinguir entre el sistema óptico y el sistema mecánico.",
+      "El sistema óptico incluye el conjunto de lentes y elementos de manipulación de la luz necesarios para generar una imagen aumentada.",
+      "El sistema mecánico proporciona el soporte estructural a los componentes del sistema óptico.",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 140,
+    "q": "¿Cuál de las siguientes pertenece al sistema óptico del microscopio?",
+    "o": [
+      "Soporte",
+      "Condensador",
+      "Cabezal",
+      "Tornillo de enfoque"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 141,
+    "q": "¿Cuál es cierta en el sistema mecánico del microscopio óptico?",
+    "o": [
+      "El revólver es la parte del microscopio donde están montados los objetivos",
+      "Incluye un ocular",
+      "Incluye un foco",
+      "Tiene un varios objetivos"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 142,
+    "q": "¿Cuál de los siguientes microscopios es de tipo de microscopio electrónico?",
+    "o": [
+      "Microscopio de campo oscuro",
+      "Microscopio de luz polarizada o petrográfico",
+      "Microscopio de contraste de fases",
+      "Microscopio de transmisión"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 143,
+    "q": "¿Cuál de las siguientes es falsa sobre el uso del microscopio?",
+    "o": [
+      "El porta que se va a estudiar se coloca en la platina con el cubreobjeto hacia abajo, puesto del revés",
+      "Se enfoque el porta mirando a través del ocular",
+      "Los tornillos de macromicrométrico y de micrométrico ayudan al enfoque",
+      "Se van cambiado a objetivos de mayor aumento"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 144,
+    "q": "¿Cuál de las siguientes son reglas generales del usos del microscopio?",
+    "o": [
+      "Colocar en primera instancia el objetivo de menor aumento para lograr un enfoque correcto",
+      "Se enfoca el porta mirando a través del ocular y lentamente se mueve el tornillo macrométrico.",
+      "Cuando se cambie al objetivo de mayor aumento, se debe enfocar girando lentamente el tornillo micrométrico",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 145,
+    "q": "¿Cual es cierta sobre el microscopio electrónico?",
+    "o": [
+      "En el microscopio electrónico la muestra no es iluminada con luz sino que se utilizan electrones",
+      "La ventaja principal de este tipo de microscopio es que puede obtenerse un nivel de aumento muy superior",
+      "Los dos tipos de microscopio electrónicos principales son el microscopio electrónico de barrido y el microscopio electrónico de transmisión.",
+      "todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 146,
+    "q": "¿Cual es falsa sobre el microscopio electrónico?",
+    "o": [
+      "microscopio electrónico de transmisión utiliza los electrones que atraviesan la muestra.",
+      "electrones son conducidos hacia la muestra mediante las lentes electromagnéticas",
+      "la muestra a estudiar en un microscopio electrónico de transmisión debe estar cortada muy gruesa",
+      "Esta técnica de microscopía es muy útil para visualizar los detalles internos de una muestra"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 147,
+    "q": "¿Cuál es cierta sobre los fundamentos generales de la coloración?",
+    "o": [
+      "La coloración radica en la propiedad que poseen todos los tejidos para incorporar y fijar sustancias coloreadas",
+      "La coloración se basa en la afinidad particular de ciertos tejidos o formaciones celulares por una sustancia colorante determinada.",
+      "Todo estudio cuidadoso de un tejido o de una lesión pide la ejecución de varias coloraciones diferentes.",
+      "Todas son ciertas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 148,
+    "q": "¿Cuál es un colorante artificial?",
+    "o": [
+      "Anilina",
+      "Hematoxilina",
+      "Carmín",
+      "Orceína"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 149,
+    "q": "¿Cuál es falsa sobre los colorantes ácidos?",
+    "o": [
+      "Son moléculas ácidas que tiñen estructuras básicas",
+      "Son moléculas básicas que tiñen estructuras indiferentes",
+      "Dentro de este grupo están la eosina",
+      "Tiñen estructuras como el citoplasma"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 150,
+    "q": "¿Cuál es la coloración más usada para las muestras citológicas?",
+    "o": [
+      "Reticulina",
+      "Pas diastasa",
+      "Hematoxilina-eosina",
+      "Papanicolaou"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 151,
+    "q": "¿Cuál es falsa sobre la hematoxilina?",
+    "o": [
+      "Es un producto natural",
+      "Tiñe principalmente los núcleos de las células",
+      "Tiñe principalmente los citoplasma de las células",
+      "Suele ser denominada como un colorante básico."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 152,
+    "q": "¿Cuál es cierta sobre la eosina?",
+    "o": [
+      "Es un colorante azul",
+      "Colorea componentes y orgánulos citoplasmáticos, colágeno y fibras musculares, pero no los núcleos",
+      "Tiene carácter básico",
+      "Es soluble en el agua"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 153,
+    "q": "¿Cuál es cierta sobre la hematoxilina-esosina?",
+    "o": [
+      "Es uno de los método de tinción más utilizado en biopsias",
+      "Tinción de hematoxilina, que por ser catiónica o básica, tiñe estructuras ácidas (basófilas) en tonos azul y púrpura ,como por ejemplo los núcleos celulares",
+      "Eosina que tiñe componentes básicos (acidófilos), como por ejemplo estructuras citoplasmáticas y sustancias intercelulares; en tonos de color rosa.",
+      "Todas son ciertas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 154,
+    "q": "¿Cuál puede ser una causa de una tinción inadecuada de hematoxilina- eosina?",
+    "o": [
+      "la mala fijación tisular",
+      "exceso o defecto de oxidación de la hemateína",
+      "el empleo de una hematoxilina vieja",
+      "todas son ciertas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 155,
+    "q": "¿Cómo se tiñen las fibras colágenas?",
+    "o": [
+      "Con hematoxilina-eosina presentando una coloración rosa",
+      "Con hematoxilina presentando una coloración negra",
+      "Con eosina presentando una coloración violeta",
+      "Con hematoxilina-eosina presentando una coloración verde"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 156,
+    "q": "¿Cuál es la técnica más usada para teñir fibras elásticas?",
+    "o": [
+      "Papanicolau",
+      "Hematoxilina- Eosina",
+      "Orceína",
+      "Azul-Alcian"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 157,
+    "q": "¿Cuál es correcta sobre La tinción de Tricrómico de Masson?",
+    "o": [
+      "Es una técnica de coloración especial que permite visualizar las fibras de colágeno",
+      "Se emplean tres colorantes",
+      "La fibras de colágeno se tiñen de azul",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 158,
+    "q": "¿Cuál es cierta sobre la técnica de Van Gieson?",
+    "o": [
+      "Es útil para teñir tejido conectivo",
+      "Esencial para teñir mucina",
+      "Es específica para teñir glucógeno",
+      "Especial para teñir pigmento hemosiderínico"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 159,
+    "q": "Sobre la Tinción de Tricrómico Mallory cual es cierta?",
+    "o": [
+      "Se basa en tres tinciones diferentes que permiten teñir dos partes básicas del tejido conectivo: músculo y fibras de colágeno",
+      "Se basa en cinco tinciones que permiten teñir dos partes básicas del tejido conectivo: músculo y fibras de colágeno",
+      "Se basa en tres tinciones diferentes, pero no permite teñir dos partes básicas del tejido conectivo: músculo y fibras de colágeno",
+      "Se basa en tres tinciones diferentes, pero no es útil para biopsias"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 160,
+    "q": "¿Cuál es cierta sobre la tinción de Gomori?",
+    "o": [
+      "Técnica de Impregnación argéntica que se utiliza para poner de manifiesto a las fibras reticulares",
+      "Específica para la tinción de epitelios",
+      "No se puede utilizar en muestras incluidas en parafina",
+      "No es un técnica de impresión argéntica"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 161,
+    "q": "¿Cuál es verdadera sobre las técnicas de impregnación argéntica?",
+    "o": [
+      "Se basan en la precipitación de plata",
+      "Marcan las fibras reticulares",
+      "También utilizadas para el tejido nervioso",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 162,
+    "q": "¿Cuáles son los fijadores más utilizados en las técnicas de impregnación argéntica?",
+    "o": [
+      "Formol y líquido de bouin",
+      "Liquido de carnoy",
+      "Acetona",
+      "Alcohol"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 163,
+    "q": "¿Cuál es falsa sobre la tinción de plata metenamida?",
+    "o": [
+      "Tipo de tinción argéntica que incorpora metenamida",
+      "Es útil para teñir hongos",
+      "Produce una coloración negra",
+      "No se puede utilizar en muestras de citología"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 164,
+    "q": "¿ Que técnica de utiliza par demostrar el glucógeno ?.",
+    "o": [
+      "Giemsa.",
+      "Rojo Congo.",
+      "Carmín de Best",
+      "Azul de Toluidina"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 165,
+    "q": "Los fijadores utilizados en el método de Carmín de Best.",
+    "o": [
+      "Bouin alcohólico o normal",
+      "Carnoy",
+      "Alcohol de 80%",
+      "Todos son utilizados"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 166,
+    "q": "La mejor técnica para la detección de amiloide es :",
+    "o": [
+      "Tioflavina B",
+      "Tioflavina T",
+      "Rojo Congo",
+      "Método Lillie"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 167,
+    "q": "En el método de Tioflavina T el amiloide aparece de color :",
+    "o": [
+      "Verde amarillento o amarillo, dependiendo del filtro que se utilice.",
+      "Azul",
+      "Rojo",
+      "Rosa pálido"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 168,
+    "q": "De los siguientes tejidos cual es rico en Glucógeno :",
+    "o": [
+      "Hígado",
+      "Corazón",
+      "Músculo- esquelético",
+      "Todos son ricos en glucógeno"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 169,
+    "q": "No es un reactivo del método Oil -Red",
+    "o": [
+      "Propilenglicol 10%",
+      "Hematoxilina de Harris",
+      "Ácido diluido",
+      "Acetona"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 170,
+    "q": "El azul de Toluidina es :",
+    "o": [
+      "Ortocromático",
+      "Metacromático",
+      "Básico",
+      "Neutro"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 171,
+    "q": "El azul Alcián tiñe :",
+    "o": [
+      "Polisacáridos básicos",
+      "Polisacáridos neutros",
+      "Polisacáridos ácidos",
+      "Proteínas"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 172,
+    "q": "Señala la respuesta incorrecta en relación con el amiloide :",
+    "o": [
+      "Es una sustancia que esta presente en el organismo humano",
+      "Es insoluble en agua , alcohol, éter, y ácidos fuertes",
+      "En la coloración con hematoxilina eosina aparece de color rosado, acelular , amorfo y homogéneo",
+      "es indistinguible de la hialina, aunque se fracciona mas fácilmente al paso de la cuchilla del microtomo"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 173,
+    "q": "Los Polisacáridos se dividen en:",
+    "o": [
+      "Simples y complejos",
+      "Neutros y ácidos",
+      "Sulfatados y no sulfatados",
+      "Ninguna es correcta"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 174,
+    "q": "Son polisacáridos complejos:",
+    "o": [
+      "Mucolípidos",
+      "Mucopolisacáridos",
+      "Mucoproteínas",
+      "Todos lo son"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 175,
+    "q": "Para la tinción de hidratos de carbono.",
+    "o": [
+      "Se utiliza la Técnica de Schiff",
+      "Se utiliza una reacción colorimétrica utilizando el PAS",
+      "La coloración se torna en rojo al contacto con los grupos aldehídos",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 176,
+    "q": "Un resultado del material PAS positivo da una coloración:",
+    "o": [
+      "Azul",
+      "Rojo purpura",
+      "Verde",
+      "Bermellón"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 177,
+    "q": "La estabilidad del reactivo de schiff :",
+    "o": [
+      "Es muy importante",
+      "Esta directamente influida por el intercambio de iones sulfito a sulfato del gas del ácido sulfuroso del reactivo de schiff",
+      "El pH de la reacción es inversamente proporcional a la temperatura",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 178,
+    "q": "La tincion de de hidratos de carbono azul alcian / PAS",
+    "o": [
+      "Sirve para identificar mucinas neutras y ácidas en secciones de tejido",
+      "Se utilizan para el diagnostico de adenocarcinomas",
+      "El azula alcian es un colorante básico, soluble en agua y de color azul debido al cobre",
+      "todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 179,
+    "q": "Los Hidratos de Carbono:",
+    "o": [
+      "Son moléculas orgánicas",
+      "Están compuestos por C H O",
+      "Se dividen en monosacáridos y polisacáridos",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 180,
+    "q": "Las bases de purinas son :",
+    "o": [
+      "A y G",
+      "T y A",
+      "T y C",
+      "A y T"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 181,
+    "q": "La información genética se encuentra en el :",
+    "o": [
+      "ADN",
+      "ARN",
+      "Plasmidos",
+      "Encimas de restricción"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 182,
+    "q": "La técnica que permite distinguir el ARN del ADN es :",
+    "o": [
+      "Reacción de Feulgen",
+      "Verde metilo-pironina",
+      "Reacción de cromafin",
+      "Reacción de PAS"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 183,
+    "q": "Son pigmentos exógenos :",
+    "o": [
+      "Polvos",
+      "Minerales",
+      "Tatuajes",
+      "Todos lo son"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 184,
+    "q": "La bilirrubina ( señala la falsa ):",
+    "o": [
+      "Es un pigmento de color amarillo a pardo que se oxida en biliverdina, pigmento verde",
+      "Es un producto de degradación de la hemoglobina",
+      "Contiene hierro",
+      "Todas son correctas"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 185,
+    "q": "Es una técnica para detectar iones férricos :",
+    "o": [
+      "Método de azul Turnbull",
+      "Método de Tirmann-Smertzer",
+      "Técnica de azul de Perls",
+      "Todos lo son"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 186,
+    "q": "En la técnica de la reacción de Rodanina los resultados son :",
+    "o": [
+      "Núcleos azules",
+      "HB y eritrocitos rojos",
+      "Las opciones a y b son correctas",
+      "las opciones a y b son falsas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 187,
+    "q": "Son métodos para determinar melanina:",
+    "o": [
+      "Técnica de blanqueamiento de la melanina",
+      "Técnica del PAS",
+      "Técnica de Schmorl",
+      "Todos los métodos"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 188,
+    "q": "Las bacterias Gram positivas con la tincion de Gram tiñen su pared de color :",
+    "o": [
+      "Violeta",
+      "Rojo",
+      "Verde",
+      "Azul"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 189,
+    "q": "Para teñir los Hongos en los cortes histologicos se utiliza la coloración de :",
+    "o": [
+      "Orceína acética",
+      "Plata metanamina",
+      "Hematoxilina férrica",
+      "Tinción de perls"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 190,
+    "q": "Cual de las siguientes tecnicas es útil para el diagnostico de las células hepáticas en la hepatitis B",
+    "o": [
+      "Orceína de Shikata",
+      "PAS",
+      "Hierro coloidal",
+      "Von Kossa"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 191,
+    "q": "La técnica de orceína de Shikata se utiliza para :",
+    "o": [
+      "La demostración de partículas virales",
+      "La coloración de las fibras elásticas",
+      "La demostración de micobacterias",
+      "La coloración de la sustancia amiloide"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 192,
+    "q": "Señala el enunciado correcto en relación con la morfología de las espiroquetas :",
+    "o": [
+      "Son esféricas",
+      "Son alargadas",
+      "Están enrolladas",
+      "Todas son correctas"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 193,
+    "q": "Si al teñir una bacteria con la tinción de Gram , esta aparece de color rojo, se puede decir que la bacteria es :",
+    "o": [
+      "Gram +",
+      "Gram -",
+      "AAR",
+      "Bacilo"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 194,
+    "q": "Las bacterias que producen la tuberculosis son micobacterias y se tiñen con la técnica de :",
+    "o": [
+      "Gram",
+      "Giemsa",
+      "Verde malaquita",
+      "Zielh-Neelsen"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 195,
+    "q": "La tinción de Warthin-Starry:",
+    "o": [
+      "Es un método de tinción basado en nitrato de plata",
+      "Sirve para la identificación de espiroquetas",
+      "Sirve para la identificación de Helicobacter pylori",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 196,
+    "q": "Cual de las siguientes tipos celulares pertenecen al sistema inmunitario.",
+    "o": [
+      "Macrófagos",
+      "Macrófagos y granulocitos",
+      "Granulocitos y lisozimas",
+      "Macrófagos y Hematíes"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 197,
+    "q": "La peroxidasa y la fosfatasa alcalina.",
+    "o": [
+      "Son sustratos y utilizados en inmunohistoquímica",
+      "Son las enzimas mas utilizadas en inmunohistoquímica",
+      "Son antígenos",
+      "Son inmunoglobulinas"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 198,
+    "q": "Qué células del sistema sanguíneo son procesadas en el hígado.",
+    "o": [
+      "Linfocitos B",
+      "Linfocitos T",
+      "Macrófagos",
+      "Hematíes"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 199,
+    "q": "Cuantos tipos de linfocitos T pueden existir.",
+    "o": [
+      "Más de 100",
+      "Al menos cuatro",
+      "Solo un tipo",
+      "Más de cincuenta tipos diferentes"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 200,
+    "q": "El sustrato aminoetilcarbazol utilizado en técnica de inmunohistoquímica da un color.",
+    "o": [
+      "Rojo",
+      "Amarillo",
+      "Pardo",
+      "Azul"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 201,
+    "q": "Cual de las siguientes inmunoglobulinas es responsable de las alergias ?",
+    "o": [
+      "Las ig G",
+      "Las ig A",
+      "Las ig E",
+      "Las ig D"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 202,
+    "q": "El anticuerpo CD68 ¿ que células /antígeno detecta ?",
+    "o": [
+      "Macrófagos",
+      "Células de Schwann",
+      "Citoqueratinas",
+      "Melanocito"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 203,
+    "q": "En la técnica de PAP para anticuerpos policlonales el fijador utilizado es :",
+    "o": [
+      "No necesita",
+      "Cualquiera",
+      "Formalina al 10%",
+      "Dicromato potásico"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 204,
+    "q": "Los extendidos citológicos generalmente se tiñen con.",
+    "o": [
+      "Papanicolau",
+      "Giemsa",
+      "Diff-Quik",
+      "PAS"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 205,
+    "q": "Las células de citología exfoliativa NO se obtienen",
+    "o": [
+      "Mediante instrumental forzado",
+      "Biopsia",
+      "Aprovechando células que se desprenden en los fluidos corporales",
+      "Mediante lavado"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 206,
+    "q": "La PAAF",
+    "o": [
+      "Estudia células que se obtiene mediante punción con aguja fina y aspiración forzada",
+      "Da un diagnostico rápido",
+      "Se realiza mediante control simple por palpación o por control radiológico",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 207,
+    "q": "El territorio orgánico que se estudia con mas frecuencia mediante citologia exfoliativa es.",
+    "o": [
+      "Aparato genital",
+      "Ojo",
+      "Corazón",
+      "Cerebro"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 208,
+    "q": "Las muestras procedentes de punción se deben fijar en :",
+    "o": [
+      "Citospray",
+      "Etanol al 96%",
+      "Alcohol etílico",
+      "Alcohol metílico"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 209,
+    "q": "Las muestras procedentes de punción se tiñen con :",
+    "o": [
+      "Papanicolau",
+      "Hematoxilina",
+      "Eosina",
+      "Gram"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 210,
+    "q": "Los materiales líquidos como orina , esputos , aspirados, deben :",
+    "o": [
+      "Enviarse en fresco",
+      "Procesarse en pocas horas",
+      "Si no fuera posible su procesamiento rápido, se fijan en etanol de 50% , siendo el volumen del fijador igual o ligeramente superior al del liquido de estudio",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 211,
+    "q": "Las células de citología exfoliativa se pueden obtener por :",
+    "o": [
+      "Frotamiento o raspado",
+      "Aprovechando líquidos que transportan los elementos descamados de forma espontanea",
+      "Mediante punción",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 212,
+    "q": "Señala la respuesta incorrecta sobre las muestra procedentes de pulmón.",
+    "o": [
+      "Estas muestras se fijan en alcohol absoluto",
+      "Se tiñen con Papanicolau",
+      "Se tiñen con hematoxilina-eosina",
+      "Se deja secar al aire para teñirlas con May-Grünwald-Giemsa o Diff-Quick"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 213,
+    "q": "En que patología no esta recomendado la PAAF",
+    "o": [
+      "Enfermedad fibroquistica de la mama",
+      "Apendicitis",
+      "Casos de bocio",
+      "Tiroiditis"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 214,
+    "q": "El protocolo de preparación de las muestras citológicas para microscopia comprende 3 fases sucesivas.",
+    "o": [
+      "Fijación , extensión y tinción",
+      "Extensión , fijación y tinción",
+      "Secado , extensión y tinción",
+      "Extensión , secado y tinción"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 215,
+    "q": "La PAAF de pulmón no es :",
+    "o": [
+      "Método de diagnóstico adecuado",
+      "prueba inocua",
+      "Indicada para diagnóstico de masas mediastínicas",
+      "Prueba de confirmación de diagnóstico de lesión"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 216,
+    "q": "Cual es el fijador citológico tradicional.",
+    "o": [
+      "Alcohol de 96%",
+      "Citospray",
+      "Metanol",
+      "Etanol diluído"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 217,
+    "q": "Cuales son las ventajas de la PAAF testicular.",
+    "o": [
+      "Permitir el diagnóstico de malignidad y la indicación de tratamiento quirúrgico inmediato",
+      "Permitir la subclasificación de la neoplasia",
+      "Permitir el diagnóstico de lesiones inflamatorias",
+      "Todas las anteriores son ventajas de la PAAF"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 218,
+    "q": "Para el estudio de los líquidos se utiliza una de las siguientes técnicas.",
+    "o": [
+      "La filtración sobre Filtro millipore",
+      "La filtración sobre policarbonato de Nucleopore",
+      "Centrifugacion y examen del sedimento",
+      "Todas se utilizan"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 219,
+    "q": "La coloración de Papanicolau utiliza como colorante nuclear",
+    "o": [
+      "Hematoxilina",
+      "Eosina",
+      "Verde de malaquita",
+      "Safranina"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 220,
+    "q": "Qué tipo de aguja se utiliza en la PAAF de pulmón.",
+    "o": [
+      "Camelo",
+      "Spinal Leedle calibre 25G y 9cm de longitud",
+      "Aguja gruesa de 40G",
+      "Ninguna de las anteriores"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 221,
+    "q": "El material para el estudio citológico del aparato digestivo, se puede obtener por :",
+    "o": [
+      "Vómitos",
+      "Sonda nasogástrica",
+      "Cepillado con fibroscopio",
+      "Todas son correctas"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 222,
+    "q": "La obtención de muestra por broncoscopio se obtiene por.",
+    "o": [
+      "Aspirado bronquial",
+      "Lavado bronquial",
+      "Cepillado bronquial",
+      "Por cualquiera de los métodos anteriores"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 223,
+    "q": "Señala el enunciado correcto respecto a las muestras de esputo",
+    "o": [
+      "Es un material de origen bronco-alveolar constituido por moco, que incluyo elementos celulares",
+      "Se obtiene mediante expectoración voluntaria",
+      "Se obtiene mediante expectoración inducida por inhalación de soluciones en aerosol durante 15-30 minutos",
+      "Todas las opciones son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 224,
+    "q": "Uno de los siguientes enunciados es Incorrecto. Indícalo",
+    "o": [
+      "Las muestras de esputo se remiten rápidamente al laboratorio",
+      "Las muestras de esputo deben de fijarse en metanol",
+      "Para el procesado adecuado, en primer lugar se realiza un estudio macroscópico para seleccionar las zonas de mayor interés",
+      "Se realiza la técnica de Saccomano"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 225,
+    "q": "Las jeringas o tubos que contienen las muestras de derrames de cavidades orgánicas se pueden enviar .",
+    "o": [
+      "Sin sustancia prefijadora si se van a realiza a partir de las 72 horas",
+      "Con sustancia prefijadora si se van a realizar rápidamente",
+      "Sin sustancia prefijadora si se van a realizar rápidamente",
+      "Ninguna es cierta"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 226,
+    "q": "Señala el enunciado correcto.",
+    "o": [
+      "Las células para ser estudiadas al microscopio serán extendidas sobre portas mediante cito centrifugación o sistema de filtrado",
+      "Los extendidos citológicos son teñidos y montados antes de ser estudiados al microscopio",
+      "Se utilizan técnicas de tinción como Giemsa",
+      "Todos son enunciados correctos"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 227,
+    "q": "Son complicaciones de la PAAF.",
+    "o": [
+      "Reacción vagal",
+      "Hematoma",
+      "Neumotorax",
+      "Todas son complicaciones"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 228,
+    "q": "Las tinciones que mas habitualmente se utilizan cuando se realiza una PAAF son",
+    "o": [
+      "Diff-Quik",
+      "H-E",
+      "Papanicolau",
+      "Todas se utilizan"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 229,
+    "q": "La coloración de rutina más empleada en material citopatológico es:",
+    "o": [
+      "Tinción de Perl.",
+      "Papanicolaou.",
+      "Giemsa",
+      "Gram."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 230,
+    "q": "La coloración de Papanicolaou utiliza como colorante citoplasmático:",
+    "o": [
+      "Hematoxilina.",
+      "Lugol.",
+      "Diversas mezclas de eosina, naranja G, verde luz..",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 231,
+    "q": "Señala la respuesta correcta en relación con la coloración de May-Grümwald-Giemsa:",
+    "o": [
+      "Esta coloración también se denomina Panóptico de Panppenheim.",
+      "Se utiliza sobre material secado al aire, en citologías por punción aspiración.",
+      "Consiste en una combinación de dos colorantes sucesivas de M.G.G. que utilizan diferentes variantes de azul de metileno.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 232,
+    "q": "Con la tinción de M.G.G se resaltan detalles como:",
+    "o": [
+      "Vacuolas.",
+      "Gránulos o mucina.",
+      "Colágeno.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 233,
+    "q": "Señala la respuesta correcta sobre la coloración de Diff-Quik:",
+    "o": [
+      "Es una tinción que requiere más tiempo que la M.G.G.",
+      "Es una tinción rápida que consta de tres soluciones.",
+      "Es imprescindible secarla.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 234,
+    "q": "Las tinciones que más habitualmente se utilizan cuando se realiza una PAAF son:",
+    "o": [
+      "Diff-Quik.",
+      "H-E.",
+      "Papanicolaou.",
+      "Todas se utilizan."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 235,
+    "q": "La coloración de Papanicolaou utiliza como colorante nuclear:",
+    "o": [
+      "Hematoxilina.",
+      "Eosina.",
+      "Verde de malaquita.",
+      "Safranina."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 236,
+    "q": "Tipos de colorantes según su origen:",
+    "o": [
+      "Naturales y artificiales.",
+      "Básicos y ácidos.",
+      "Neutros.",
+      "Indiferentes."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 237,
+    "q": "El diagnóstico morfológico basado en los caracteres microscópicos de células y componentes extracelulares, desprendidos de los órganos espontáneamente u obtenidos por procedimientos no invasivos se denomina:",
+    "o": [
+      "Citopatología.",
+      "Citodiagnóstico.",
+      "Citología.",
+      "Citoquímica celular."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 238,
+    "q": "No es un objetivo del citodiagnóstico:",
+    "o": [
+      "Colaboración en el diagnóstico y tipificación de neoplasias malignas.",
+      "Diagnóstico específico de algunas lesiones benignas.",
+      "Elección de pacientes de alto riesgo.",
+      "Contaje de anticuerpos sanguíneos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 239,
+    "q": "Al líquido interno del núcleo se le denomina:",
+    "o": [
+      "Sarcoplasma.",
+      "Líquido osmótico.",
+      "Nucleoplasma.",
+      "Ninguna de las anteriores es correcto."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 240,
+    "q": "¿Qué parte del núcleo celular está formado fundamentalmente por ARN, y su función es la síntesis de ribosomas?",
+    "o": [
+      "Nucleoplasma.",
+      "Cromatina.",
+      "Nucleolo.",
+      "Cromátida."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 241,
+    "q": "¿Cómo se denomina al conjunto de filamentos largos formados por ADN que se enrolla alrededor de proteínas (histidina) y que contiene la información genética de la célula?",
+    "o": [
+      "ADN.",
+      "ARN.",
+      "Cromatina.",
+      "Cromosoma."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 242,
+    "q": "De los siguientes, uno No es un órgano subcelular:",
+    "o": [
+      "Retículo endoplásmico.",
+      "Aparato de Golgi.",
+      "Cromatina.",
+      "Ribosomas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 243,
+    "q": "Son agentes inflamatorios:",
+    "o": [
+      "Agentes vivos: bacterias, virus, parásitos.",
+      "Agentes físicos: radiaciones, frío, calor...",
+      "Agentes químicos: irritantes, venenos, toxinas...",
+      "Todos son agentes inflamatorios."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 244,
+    "q": "Son signos de inflamación:",
+    "o": [
+      "Enrojecimiento.",
+      "Edema.",
+      "Dolor.",
+      "Todos lo son."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 245,
+    "q": "La triple toma de Wied es un método de obtención de material citológico para:",
+    "o": [
+      "Citología respiratoria.",
+      "Citología de derrames.",
+      "Citología ginecológica.",
+      "Citología urinaria."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 246,
+    "q": "La citología cérvico-vaginal ofrece datos sobre:",
+    "o": [
+      "La situación hormonal de la mujer.",
+      "Patología infecciosa.",
+      "Lesiones preneoplásicas.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 247,
+    "q": "¿Qué sistema se utiliza para obtener de la citología una información útil?",
+    "o": [
+      "Sistema Bethesda.",
+      "Sistema de Tzank.",
+      "Sistema de Brayli.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 248,
+    "q": "Si la muestra se toma de la cara lateral de la vagina servirá para:",
+    "o": [
+      "Estudio de infección cérvico-vaginal.",
+      "Estudio de la situación hormonal.",
+      "Estudio de las lesiones preneoplásicas.",
+      "Estudio de posible embarazos ectópicos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 249,
+    "q": "El epitelio endocervical se trata de un:",
+    "o": [
+      "Epitelio cilíndrico que ocupa el interior del cuello uterino.",
+      "Las células tienen citoplasmas claros, microlobulados, con núcleo en posición basal y a veces con cilios.",
+      "En la citología aparecen aisladas o en placas.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 250,
+    "q": "El epitelio escamoso normal:",
+    "o": [
+      "Recubre el interior del cuello uterino.",
+      "Recubre la vagina y el ectocérvix.",
+      "Aparece en los 10-12 primeros días del ciclo.",
+      "Aparece en los días menstruales."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 251,
+    "q": "Las células del endometrio:",
+    "o": [
+      "Aparecen en la citología en los 10-12 primeros días del ciclo.",
+      "Aparecen en los días menstruales.",
+      "Aparecen en la menopausia.",
+      "Aparecen en la infancia."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 252,
+    "q": "¿Cómo se muestran en la citología las células del endometrio?",
+    "o": [
+      "Presentan una imagen denominada Cuerpos de Creóla.",
+      "Presentan una morfología denominada \"rueda de carro\".",
+      "No se muestran en la citología.",
+      "Se muestran como células muy aisladas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 253,
+    "q": "Son índices de actividad progesterónica:",
+    "o": [
+      "Índice de cariopicnosis.",
+      "Índice de eosinofilia.",
+      "Índice de plegadura.",
+      "Todas son falsas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 254,
+    "q": "¿Cuál de los siguientes índices celulares de evaluación hormonal responden a la actividad estrogénica?",
+    "o": [
+      "Índice cariopicnótico.",
+      "Índice de plegadura.",
+      "Índice de agrupamiento.",
+      "Ninguno de los anteriores es cierto."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 255,
+    "q": "El índice de agrupamiento:",
+    "o": [
+      "Es un índice de actividad progesterónica.",
+      "Es un índice de actividad estrogénica.",
+      "Es un índice de maduración.",
+      "Es un índice de actividad testosterónica."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 256,
+    "q": "El índice de agrupamiento es el:",
+    "o": [
+      "Porcentaje de células de un frotis que muestran un núcleo picnótico.",
+      "Porcentaje de células que presentan pliegues citoplasmáticos.",
+      "Porcentaje de grupos de células de más de cuatro células cada uno.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 257,
+    "q": "El índice de maduración:",
+    "o": [
+      "Se expresa como un valor absoluto.",
+      "Establece el porcentaje de los tres tipos de células del epitelio escamoso.",
+      "Es la proporción entre las células maduras eosinófilas y las células maduras cianófilas.",
+      "Es la relación entre el número de células intermedias y el total de células."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 258,
+    "q": "La citología del embarazo presenta un patrón con:",
+    "o": [
+      "Abundantes células escamosas intermedias que presentan gran acúmulo de glucógeno.",
+      "No existe un patrón citológico.",
+      "Epitelio sin actividad estrogénica.",
+      "Abundantes células del endometrio."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 259,
+    "q": "Una recién nacida va a presentar un patrón hormonal:",
+    "o": [
+      "Frotis constituido por células basales y parabasales.",
+      "Atrófico.",
+      "Similar al de la mujer embarazada.",
+      "Alto porcentaje de células B (intermedias)."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 260,
+    "q": "Si se realiza una citología a una mujer embarazada con rotura de bolsa, el patrón citológico será:",
+    "o": [
+      "Abundantes células escamosas intermedias del feto.",
+      "Células del vérmix caseoso junto a células anucleadas del epitelio de revestimiento del feto.",
+      "No existe un patrón citológico.",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 261,
+    "q": "Cuando una paciente presenta patología inflamatoria cervicovaginal, en una citología se observará:",
+    "o": [
+      "Presencia de células inflamatorias (leucocitos polimorfonucleares e histiocitos).",
+      "Cambios inflamatorios en las células epiteliales.",
+      "Cambios especiales en las células epiteliales normales (metaplasia, hiperqueratosis, paraqueratosis,..)",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 262,
+    "q": "Se pueden observar histiocitos en citologías de pacientes con:",
+    "o": [
+      "Menstruación.",
+      "Menopausia.",
+      "Infección.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 263,
+    "q": "Las células \"de clue\" son típicas de la infección por:",
+    "o": [
+      "Candida albicans.",
+      "Actinomyces.",
+      "Clamydias.",
+      "Gardnerella."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 264,
+    "q": "¿Cuál es la infección fúngica más frecuente en embarazadas?",
+    "o": [
+      "Candida glabrata.",
+      "Candida albicans.",
+      "Candida vaginales.",
+      "Candida aureus."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 265,
+    "q": "¿Cuál es el parásito más frecuente en patología cervicovaginal?",
+    "o": [
+      "Clamydia.",
+      "Trichomonas.",
+      "Candida.",
+      "Actinomyces."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 266,
+    "q": "Las anormalidades epiteliales incluyen:",
+    "o": [
+      "Células escamosas atípicas.",
+      "Lesiones escamosas de bajo y alto grado.",
+      "Células glandulares atípicas.",
+      "Todas son anormalidades epiteliales."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 267,
+    "q": "¿Cuál de las siguientes infecciones puede producir alteraciones precancerosas?",
+    "o": [
+      "La infección por HPV.",
+      "La infección por Candida albicans.",
+      "La infección por trichomonas.",
+      "La infección por criptococcus."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 268,
+    "q": "El coilocito es:",
+    "o": [
+      "Una célula escamosa madura con gran cavidad perinuclear.",
+      "Una célula basal o parabasal vacuolada.",
+      "Un histiocito reactivo.",
+      "Ninguna de las anteriores es cierta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 269,
+    "q": "Las muestras de citología exfoliativa tienen por objeto identificar:",
+    "o": [
+      "Células del cuerpo humano desprendidas de la epidermis.",
+      "Células de los epitelios que revisten estructuras orgánicas abiertas al exterior.",
+      "Células del mesotelio que tapizan las cavidades corporales.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 270,
+    "q": "Las células de citología exfoliativa se pueden obtener por:",
+    "o": [
+      "Frotamiento o raspado.",
+      "Aprovechando líquidos que transportan los elementos descamados de forma espontánea.",
+      "Mediante punción.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 271,
+    "q": "El Pneumocystis carinii es un protozoo que se diagnostica en:",
+    "o": [
+      "Citología ginecológica.",
+      "Citología respiratoria.",
+      "Citología de derrames.",
+      "Citología urinaria."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 272,
+    "q": "En el lavado bronquial aparecen:",
+    "o": [
+      "Células cilíndricas y caliciformes.",
+      "Macrófagos y células inflamatorias.",
+      "Células escamosas.",
+      "Células bronquiales."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 273,
+    "q": "El material para el estudio del aparato digestivo, se puede obtener por:",
+    "o": [
+      "Vómitos.",
+      "Sonda nasogástrica",
+      "Cepillado con fibroscopio.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 274,
+    "q": "Una de las siguientes NO es una célula del estómago:",
+    "o": [
+      "Células de Langerhans.",
+      "Células principales.",
+      "Células parietales.",
+      "Células argentafines."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 275,
+    "q": "La toma de muestra del líquido sinovial se denomina:",
+    "o": [
+      "Toracocentesis.",
+      "Paracocentesis.",
+      "Artrocentesis.",
+      "Paracentesis."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 276,
+    "q": "La citología del raspado de la piel se denomina:",
+    "o": [
+      "Test de células epiteliales.",
+      "Test de Tzank.",
+      "Test de Raim.",
+      "Test de Apgar."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 277,
+    "q": "¿En qué patología no está recomendada la PAAF?",
+    "o": [
+      "Enfermedad fibroquística de la mama.",
+      "Apendicitis.",
+      "Casos de bocio.",
+      "Tiroiditis."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 278,
+    "q": "¿Por cuántos lóbulos de tejido glandular están formadas las mamas?",
+    "o": [
+      "15 a 20.",
+      "10 a 15.",
+      "5 a 10.",
+      "20 a 25."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 279,
+    "q": "Señale, de entre los siguientes, cuáles son tumores benignos:",
+    "o": [
+      "Hamartomas.",
+      "Papiloma intraductal.",
+      "Adenoma de pezón.",
+      "Todos constituyen tumores benignos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 280,
+    "q": "Una modificación de la célula folicular del tiroides es la:",
+    "o": [
+      "Célula Langerhans.",
+      "Célula Hürthle.",
+      "Célula parafolicular.",
+      "Célula C."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 281,
+    "q": "Las lesiones benignas del tiroides presentan una citología típica; señala qué citología de las siguientes es correcta:",
+    "o": [
+      "Bocio coloide o nodular: abundante coloide, placas de células foliculares pequeñas, macrófagos, metaplasma oncocítico.",
+      "Tiroiditis linfocítica crónica (Hashimoto): mezcla diagnóstica de células linfoides polimorfas y células foliculares grandes con frecuente cambio oncocítico.",
+      "Tiroiditis subaguda (De Quervain): fondo inflamatorio mixto, granulomas epitelioides, células gigantes, degeneración gránulo-vacuolar.",
+      "Todas las citologías anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 282,
+    "q": "La zona medular del ganglio linfático contiene:",
+    "o": [
+      "Linfocitos.",
+      "Histiocitos mononucleares.",
+      "Inmunoblastos.",
+      "Todas las células anteriores se encuentran en la zona medular del ganglio linfático."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 283,
+    "q": "En la enfermedad de Hodgkin, ¿qué célula se observa en las muestras de PAAF?.",
+    "o": [
+      "Célula de Hürthle.",
+      "Célula de Langerhans.",
+      "Célula de Reed-Sternberg.",
+      "Célula cerebriforme."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 284,
+    "q": "Las sialoadenitis agudas bacterianas suelen afectar:",
+    "o": [
+      "Glándula salival sublingual.",
+      "Glándulas salivales mayores.",
+      "Todas las glándulas.",
+      "Glándula parótida."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 285,
+    "q": "¿Cuáles son las ventajas de la PAAF testicular?",
+    "o": [
+      "Permitir el diagnóstico de malignidad y la indicación de tratamiento quirúrgico inmediato",
+      "Permitir la subclasificación de la neoplasia.",
+      "Permitir el diagnóstico de las lesiones inflamatorias",
+      "Todas las anteriores son ventajas de la PAAF."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 286,
+    "q": "La Inmunocitoquímica:",
+    "o": [
+      "Se compone de un conjunto de técnicas diseñadas para identificar Ag mediante el empleo de anticuerpos.",
+      "Se emplea sobre cultivos celulares.",
+      "La herramienta fundamental es el anticuerpo.",
+      "Todas son ciertas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 287,
+    "q": "En la inmunocitoquímica, ¿qué inmunoglobulina es la que más se utiliza?.",
+    "o": [
+      "Ig M.",
+      "Ig E.",
+      "Ig G.",
+      "Ig A."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 288,
+    "q": "La citometría de flujo es:",
+    "o": [
+      "Una técnica de análisis de los componentes estructurales de las células mediante fenómenos ópticos.",
+      "Una técnica de análisis mediante lentes ópticas.",
+      "Una técnica de análisis mediante fenómenos fotoquímicos",
+      "Todas son ciertas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 289,
+    "q": "Es una ventaja de la Citometría de flujo frente al microscopio de fluorescencia:",
+    "o": [
+      "Posibilidad de empleo de múltiples marcajes.",
+      "Posibilidad de analizar un alto número de partículas.",
+      "Gran sensibilidad y objetividad.",
+      "Todas son ciertas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 290,
+    "q": "Son componentes de un citómetro de flujo:",
+    "o": [
+      "Sistema de pipeteo y análisis.",
+      "Sistema óptico.",
+      "Sistema electrónico.",
+      "Todos son componentes."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 291,
+    "q": "En genética molecular se conoce como sonda a:",
+    "o": [
+      "Un fragmento de ADN o ARN.",
+      "Un fragmento de tejido.",
+      "Un isotopo radiactivo.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 292,
+    "q": "Para el estudio molecular los bloques de parafina se cortan habitualmente a:",
+    "o": [
+      "3 - 4 micras.",
+      "2 - 3 micras.",
+      "5 - 7 micras.",
+      "4 micras."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 293,
+    "q": "Las técnicas de Inmunofluorescencia se realizan casi siempre sobre tejido:",
+    "o": [
+      "Fijados en formol al 10%.",
+      "Fijados en Bouin.",
+      "Congelado.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 294,
+    "q": "La fotografía en el Servicio de Anatomía Patológica tiene un papel importante, pues con él se consigue:",
+    "o": [
+      "Perpetuar las imágenes con carácter didáctico.",
+      "La transmisión de información de importancia diagnóstica.",
+      "En el caso de la fotografía en microscopía electrónica es necesaria para el diagnóstico.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 295,
+    "q": "En la fotografía macroscópica las imágenes pertenecen a:",
+    "o": [
+      "Biopsias y órganos completos.",
+      "Cadáveres.",
+      "Muestras de tejidos.",
+      "Todo lo anterior."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 296,
+    "q": "En la fotografía macroscópica se utiliza un equipo fotográfico compuesto por:",
+    "o": [
+      "Tablero donde se coloca la muestra.",
+      "Regla para identificar el tamaño de la muestra.",
+      "Columna donde se sustenta.",
+      "Por todo lo anterior está compuesto el equipo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 297,
+    "q": "¿De qué color es la base del tablero en la fotografía macroscópica?.",
+    "o": [
+      "Roja.",
+      "Verde.",
+      "Amarillo.",
+      "Azul."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 298,
+    "q": "En microscopía electrónica la imagen que se obtiene:",
+    "o": [
+      "Presenta muy buena resolución.",
+      "Tiene poco contraste y falta luminosidad.",
+      "Es mediante un microscopio triocular.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 299,
+    "q": "En microscopía electrónica se visualizan imágenes pertenecientes a:",
+    "o": [
+      "Biopsias.",
+      "Citologías.",
+      "Ultraestructuras.",
+      "Organos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 300,
+    "q": "En microscopía electrónica el fijador ideal es:",
+    "o": [
+      "Metacrilato.",
+      "Epoxirresina.",
+      "Glutaraldehído.",
+      "B-5."
+    ],
+    "a": 2
+  }
+]

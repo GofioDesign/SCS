@@ -1,0 +1,3302 @@
+[
+  {
+    "numero": 1,
+    "q": "Los textiles pueden ser dependiendo de su origen:",
+    "o": [
+      "Naturales.",
+      "Sintéticos.",
+      "Artificiales.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 2,
+    "q": "Las fibras naturales vegetales están formadas de celulosa. Las tres más importantes en la industria textil son:",
+    "o": [
+      "Algodón, lino y esparto.",
+      "Algodón, celulosa y lino.",
+      "Celulosa, lino y cáñamo.",
+      "Cáñamo, lino y esparto."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 3,
+    "q": "Las fibras textiles sintéticas han sido creadas completamente de forma:",
+    "o": [
+      "Artificial utilizando diferentes derivados del petróleo.",
+      "Manual utilizando diferentes derivados del petróleo.",
+      "Artificial utilizando diferentes derivados de la gasolina.",
+      "Manual utilizando diferentes derivados de la gasolina."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 4,
+    "q": "Cuando hay restos de detergente en una calandra, ¿qué procedimiento se utiliza para limpiarla?",
+    "o": [
+      "Frotando los rulos con agua.",
+      "Pasándole la manta limpiadora.",
+      "Raspando los rulos con una espátula.",
+      "Se pasa una sábana húmeda."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 5,
+    "q": "En el lugar en que se ha usado, la ropa sucia debe ser depositada:",
+    "o": [
+      "Directamente en un carro contenedor metálico.",
+      "Directamente en un carro contenedor plástico.",
+      "Primeramente, en bolsas o sacos que se colocarán en carros específicos.",
+      "Ninguna de las anteriores."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 6,
+    "q": "Al realizar el cambio de ropa de una cama esta se depositará:",
+    "o": [
+      "A los pies de la cama, en el suelo hasta finalizar la colocación de la ropa limpia.",
+      "Salimos de la habitación y la colocamos en la bolsa o saco del carro contenedor.",
+      "En la bolsa o saco del carro contenedor que estará cerca de la cama del paciente.",
+      "No es relevante. Lo importante es que no contamine la ropa limpia."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 7,
+    "q": "La ropa sucia de zonas o unidades de aislamiento de pacientes con procesos infectocontagiosos se depositará:",
+    "o": [
+      "En bolsas o sacos impermeables normalizados.",
+      "En contenedores metálicos, que se sellarán herméticamente antes de salir de la habitación.",
+      "En una bolsa de basura común, pues posteriormente se desechará.",
+      "A y B son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 8,
+    "q": "Para evitar riesgos de accidente laboral en la lavandería y mejorar la calidad y eficacia del proceso de lavado, el personal sanitario, en el momento de la recogida de ropa sucia deberá:",
+    "o": [
+      "La ropa se remite sin clasificar a la lavandería, donde existen códigos de color normalizados para el tratamiento de la ropa sucia.",
+      "Separar todo aquel material que no sea textil recuperable mediante el proceso de lavado, así como instrumental, cuñas, botellas, etc.",
+      "Separar todo aquel material no textil recuperable mediante el proceso de lavado, así como instrumental, cuñas, botellas, etc., salvo en las zonas o unidades de aislamiento de pacientes con procesos infectocontagiosos.",
+      "No es posible la separación de materiales no textiles o instrumental, porque se debe agilizar el trabajo del personal de enfermería."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 9,
+    "q": "¿Es necesario identificar (pegatinas, sellos, números, etc.) las bolsas o sacos que se remiten a la lavandería?",
+    "o": [
+      "Sí, con el nombre del servicio o unidad de procedencia.",
+      "Sí, cada bolsa se etiquetará con el nombre del paciente.",
+      "No, es suficiente con que se coloque en el saco o bolsa normalizado.",
+      "Sí, se debe identificar con el nombre del personal sanitario responsable del llenado de las bolsas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 10,
+    "q": "La ropa sucia:",
+    "o": [
+      "Se almacenará en un local de la planta o servicio destinado exclusivamente para ello hasta su recogida mensual.",
+      "Debe permanecer almacenada el menor tiempo posible.",
+      "Se manipula y clasifica en el local de la planta o servicio antes de enviar a la lavandería.",
+      "El celador de cada planta o servicio la lleva en carros hasta la lavandería durante la noche."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 11,
+    "q": "La ropa se puede contaminar:",
+    "o": [
+      "Porque se producen corrientes de aire en su manipulación con la consiguiente diseminación de bacterias.",
+      "Al vaciar los carros contaminados de la lavadora.",
+      "Al no haberse tomado las medidas técnicas-arquitectónicas preventivas.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 12,
+    "q": "El personal destinado al tratamiento de la ropa sucia:",
+    "o": [
+      "Pueden deambular en uniforme de trabajo, en locales de zonas comunes, tales como comedor, cafetería, sala de estar, etc.",
+      "Debe estar separado del personal que se ocupa de la manipulación de la ropa limpia.",
+      "Únicamente debe estar separado del personal que se ocupa de la manipulación de la ropa limpia en los vestuarios, que deberán ser distintos para cada caso.",
+      "Como se someterá a reconocimiento previo y periódico por los servicios de medicina preventiva, servicios médicos de empresa, mutuas u otros no estarán obligados a seguir instrucciones de cómo protegerse a sí mismo y a otros."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 13,
+    "q": "¿Qué debe asegurar el lavado de la ropa sucia?",
+    "o": [
+      "Que quede bonita.",
+      "Una correcta desinfección de la ropa para poder suministrarla bacteriológicamente limpia.",
+      "Que no se pierda.",
+      "Que quede suave."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 14,
+    "q": "Las bolsas o sacos de ropa sucia, deben:",
+    "o": [
+      "Dejarse abiertos para que se ventilen.",
+      "Cerrarse correctamente.",
+      "La ropa sucia no debe depositarse en bolsas o sacos.",
+      "B y C son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 15,
+    "q": "Para evitar la contaminación ambiental, la ropa sucia:",
+    "o": [
+      "Se debe agitar para que se airee.",
+      "Se debe mover lo más posible.",
+      "No se debe agitar, ni airear.",
+      "No se debe manipular."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 16,
+    "q": "¿Por dónde pasa la ropa en el túnel de lavado?",
+    "o": [
+      "Entra por la zona sucia y sale por la zona limpia.",
+      "Entra por la zona limpia y sale por la zona sucia.",
+      "Entra y sale por la zona sucia.",
+      "Entra y sale por la zona limpia."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 17,
+    "q": "Las ropas limpias y sucias deben transportarse:",
+    "o": [
+      "En un circuito, siempre que estén claramente diferenciados los sacos de ropa, sin que se haga necesario evitar el cruzamiento de ropa.",
+      "En dos circuitos diferentes: uno de ropa sucia y otro de ropa limpia, que no deben cruzarse, deben ser independientes y estar claramente diferenciados tanto en las rutas, como en los medios que lo forman.",
+      "En un mismo vehículo, amontonadas.",
+      "B y C son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 18,
+    "q": "Las posibles causas por las cuales la ropa limpia puede ser fuente de infección pueden ser:",
+    "o": [
+      "Lavado incorrecto o manipulación incorrecta (ejemplo manos sucias).",
+      "Falta de protección o transporte incorrecto.",
+      "Almacenado incorrecto.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 19,
+    "q": "Las sábanas se planchan en:",
+    "o": [
+      "Perchas.",
+      "La plegadora de toallas.",
+      "La calandra.",
+      "La camandra."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 20,
+    "q": "En el protocolo del centro para el proceso de la ropa limpia se especifica el modo en que se realiza:",
+    "o": [
+      "Manipulación y almacenamiento.",
+      "Manipulación, transporte y almacenamiento.",
+      "Manipulación.",
+      "Manipulación y transporte."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 21,
+    "q": "Para la manipulación de la ropa limpia:",
+    "o": [
+      "Se comprobará que la ropa esté bien seca y su manipulación se realizará siempre con las manos bien limpias.",
+      "No importa que la ropa esté mojada si se llevan guantes.",
+      "Se puede dejar en el suelo o superficies sucias, ya que está empaquetada.",
+      "A y B son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 22,
+    "q": "En los locales de lavado, las máquinas de lavar se instalarán de tal forma que la carga de ropa sucia pueda hacerse:",
+    "o": [
+      "Por la zona limpia y sale por la zona sucia.",
+      "Por la zona sucia y la descarga por la zona limpia.",
+      "Hay máquinas en la zona sucia y máquinas en la zona limpia, no es relevante por dónde se hace la carga para lavado, ya que cada una está ubicada en su zona.",
+      "Se hace por la zona limpia."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 23,
+    "q": "El lavado es el proceso de regeneración (limpieza) de los textiles que efectuamos en la lavandería, por tratamiento con tensoactivos acompañado de un:",
+    "o": [
+      "Fuerte remojado y posterior secado y planchado.",
+      "Fuerte planchado.",
+      "Fuerte remojado y posterior secado y centrifugado.",
+      "Fuerte secado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 24,
+    "q": "El lavado de la ropa delicada deberá efectuarse:",
+    "o": [
+      "Sin centrifugado.",
+      "A temperaturas que garanticen la destrucción eficaz de los microorganismos.",
+      "A 20 grados centígrados.",
+      "No puede haber ropa delicada en un centro sanitario."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 25,
+    "q": "En las calandras, se debe colocar la ropa, durante 15-20 segundos, a:",
+    "o": [
+      "160-180 grados centígrados, como mínimo.",
+      "100 grados centígrados.",
+      "60-80 grados centígrados.",
+      "Las calandras se utilizan para el doblado de la ropa."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 26,
+    "q": "Para reducir los niveles de contaminación microbiana de la ropa, se requiere un:",
+    "o": [
+      "Secado adecuado.",
+      "Secado y planchado adecuado.",
+      "Cardado y secado adecuado.",
+      "Centrifugado adecuado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 27,
+    "q": "Además del servicio de lavandería en un centro puede establecer criterios para la limpieza de la ropa el servicio de:",
+    "o": [
+      "Traumatología.",
+      "Medicina preventiva.",
+      "Cardiología.",
+      "Los criterios solo pueden ser establecidos por la lavandería."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 28,
+    "q": "Hay que separar al personal destinado al tratamiento de la ropa sucia, de aquel que se ocupa de la manipulación de la ropa limpia:",
+    "o": [
+      "Nunca en ningún caso.",
+      "Solo en el caso de pandemias.",
+      "Siempre.",
+      "Va contra los derechos del trabajador."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 29,
+    "q": "Se denomina ropa limpia a aquella que no ha estado en contacto con ningún paciente o medio contaminado (ejemplo: manos) y que esté:",
+    "o": [
+      "Correctamente lavada, protegida y almacenada.",
+      "Sin estrenar.",
+      "Blanqueada.",
+      "Empaquetada."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 30,
+    "q": "Se evitará toda re-contaminación por las manos, ropa de trabajo y aerobiocontaminación de la ropa limpia, esta se produce principalmente durante el proceso de:",
+    "o": [
+      "Lavado.",
+      "Clasificación.",
+      "Secado.",
+      "Manipulación."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 31,
+    "q": "Para reducir al mínimo la contaminación microbiana se comprobará que la ropa está bien seca y se procederá inmediatamente a su empaquetado:",
+    "o": [
+      "Después del lavado y planchado.",
+      "Después del secado.",
+      "Después del lavado.",
+      "Es imposible que después del secado esté mojada."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 32,
+    "q": "La ropa limpia en la planta, servicio o unidad, hasta que esté lista para el uso, debe permanecer:",
+    "o": [
+      "Escondida.",
+      "Custodiada en el despacho de la persona responsable de la planta.",
+      "En lavandería hasta momentos antes de su uso.",
+      "Empaquetada."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 33,
+    "q": "Los carros para el transporte de ropa limpia debe ser:",
+    "o": [
+      "Carros cerrados.",
+      "Carros abiertos con estantes.",
+      "No es una cuestión importante.",
+      "Carros abiertos con ventilación para evitar la humedad."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 34,
+    "q": "Las ruedas de los carros deben limpiarse:",
+    "o": [
+      "No es necesario por no estar en contacto con la ropa.",
+      "La ropa está empaquetada por lo que no le entra polvo.",
+      "Sí, regularmente.",
+      "A y B son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 35,
+    "q": "Se manipulará y almacenará, de forma tal que se evite la contaminación por contacto de superficies o del medio ambiente:",
+    "o": [
+      "De la ropa sucia.",
+      "De la ropa sucia y de la ropa limpia.",
+      "De la ropa.",
+      "De la ropa limpia."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 36,
+    "q": "Se utilizan contenedores diferenciados para:",
+    "o": [
+      "La ropa limpia y la ropa sucia.",
+      "Para la ropa limpia.",
+      "Para la ropa sucia.",
+      "No se utilizarán contenedores diferenciados."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 37,
+    "q": "La zona limpia abarca las siguientes secciones: secado, planchado, reparación, empaquetado y:",
+    "o": [
+      "Recepción.",
+      "Clasificación.",
+      "Expedición.",
+      "Alimentación de las máquinas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 38,
+    "q": "Es importante determinar la calidad del agua que entra en las lavadoras ya que se aplicarán productos con mayor o menor contenido en secuestrantes, según sea...",
+    "o": [
+      "El grado de turbidez.",
+      "La dureza (cal) de la misma.",
+      "La resistencia.",
+      "El sabor."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 39,
+    "q": "Para evitar el desgaste al que estaría sometida la ropa de algodón al pasar repetidamente con restos de cloro o alcalinidad a elevada temperatura por los secadores o calandras, es necesario adicionar en el último aclarado un producto:",
+    "o": [
+      "Aclarante.",
+      "Desmanchante.",
+      "Neutralizante.",
+      "Blanqueante."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 40,
+    "q": "Los mojados para el prelavado deben realizarse en agua fría o tibia (a menos de 38ºC) para eliminar correctamente manchas proteicas (como la sangre) y evitar su:",
+    "o": [
+      "Eliminación.",
+      "Fijación.",
+      "Saneamiento.",
+      "Aireación."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 41,
+    "q": "Fase en la que se eliminan restos de suciedad y detergentes mediante la circulación de grandes cantidades de agua limpia:",
+    "o": [
+      "Lavado.",
+      "Centrifugado.",
+      "Planchado.",
+      "Secado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 42,
+    "q": "Al aplicar lejía en aguas ferruginosas, las prendas blancas, adquieren una tonalidad:",
+    "o": [
+      "Grisácea.",
+      "Verdosa.",
+      "Amarillenta/parduzca.",
+      "Se blanquean."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 43,
+    "q": "Se debe determinar la calidad de las aguas que entran en las lavadoras por su:",
+    "o": [
+      "Dureza y contenido de metales.",
+      "Dureza.",
+      "Dureza, contenido de metales y también, aunque tienen menor importancia, conviene analizar los contenidos en cloruros y en sales alcalinas.",
+      "Contenido de metales."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 44,
+    "q": "En caso de existir excesivo contenido de hierro, sólo se recomienda aplicar un producto con elevado contenido en:",
+    "o": [
+      "Secuestrantes.",
+      "Productos perboratados.",
+      "Limitantes.",
+      "Vitamina C."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 45,
+    "q": "La utilización de lejía, al no contener estabilizantes y debido también a las dificultades existentes en su dosificación, puede ocasionar agujeros y roturas varias en la ropa, así como una sensible disminución en la calidad y duración de la ropa. Este problema se agrava al no ser el tambor de acero inoxidable o si el agua tiene alto contenido en:",
+    "o": [
+      "Jabones.",
+      "Dureza.",
+      "Metales.",
+      "Cloro."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 46,
+    "q": "El desagüe del agua de las máquinas de lavar se realizará por la zona:",
+    "o": [
+      "Contaminada.",
+      "Limpia.",
+      "Por ambas zonas.",
+      "Menos concurrida."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 47,
+    "q": "¿Qué temperatura del agua se recomienda para todas las telas, salvo la lana y nylon, durante 15 minutos, ya que puede destruir prácticamente todos los microorganismos que se encuentren en la ropa sucia, salvo las esporas?",
+    "o": [
+      "20 grados centígrados.",
+      "15 grados centígrados.",
+      "80 grados centígrados.",
+      "90 grados centígrados."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 48,
+    "q": "El agua caliente es incompatible con mantas de:",
+    "o": [
+      "Algodón y lana.",
+      "Algodón.",
+      "Lana.",
+      "No es incompatible con ningún tejido."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 49,
+    "q": "La adición de blanqueadores u otros tratamientos químicos puede proporcionar una reducción posterior en la contaminación microbiana después de los efectos del agua:",
+    "o": [
+      "Caliente.",
+      "Fría.",
+      "Evaporada.",
+      "Congelada."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 50,
+    "q": "El consumo de agua es un costo importante en una lavandería, junto con los costos de personal, detergentes, energía eléctrica y vapor, se trata de un costo:",
+    "o": [
+      "Indirecto.",
+      "Innecesario.",
+      "Directo.",
+      "Mínimo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 51,
+    "q": "El coste máximo del kg de ropa lo componen los siguientes conceptos: mano de obra, amortizaciones, productos de lavado, energía eléctrica, vapor, transporte, gastos varios (limpieza, envases plásticos, repuestos, etc.) y agua:",
+    "o": [
+      "El agua no se tiene en cuenta en la valoración del coste máximo del kg de ropa.",
+      "La mano de obra no debe incluirse en este cálculo.",
+      "A y B son correctas.",
+      "El agua es un elemento que también debe ser incorporado en la valoración del coste máximo del kg de ropa."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 52,
+    "q": "Maquinaria que debe estar conectada a una toma de agua:",
+    "o": [
+      "Báscula.",
+      "Empaquetadora.",
+      "Lavadora de desinfección.",
+      "Dobladora de toallas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 53,
+    "q": "Para la temperatura de planchado, fundamentalmente en lo referente a ropa de cama, por tratarse de ropa hospitalaria, potencialmente contaminada, deberá emplearse una temperatura de planchado de 180 grados C, lo que se consigue, en el supuesto de emplear vapor de agua como fluido térmico, con una presión de:",
+    "o": [
+      "12 kg/cm2.",
+      "180 kg/cm2.",
+      "1 kg/cm2.",
+      "30 kg/cm2."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 54,
+    "q": "Al tratarse de una lavandería hospitalaria todos los programas de lavado deben estar provistos de eficaces procesos de desinfección:",
+    "o": [
+      "Aireada.",
+      "Quicotérmicos.",
+      "Peligrosa.",
+      "Blanqueante."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 55,
+    "q": "¿En qué proceso de lavado hay un mayor ahorro de agua, energía o detergentes?",
+    "o": [
+      "Proceso continuo.",
+      "Proceso discontinuo.",
+      "Lavadora convencional.",
+      "B y C son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 56,
+    "q": "En un tren de lavado, el agua que va al alcantarillado, es un agua:",
+    "o": [
+      "Que puede tener alguna aplicación en otra fase del proceso de lavado.",
+      "\"Mucho más agotada\"",
+      "A la que todavía le quedan \"energías y posibilidades\".",
+      "Limpia."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 57,
+    "q": "El tren de lavado, tiene un consumo inferior al de la lavadora en más de un:",
+    "o": [
+      "100%.",
+      "30%.",
+      "10%.",
+      "60%."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 58,
+    "q": "El calentamiento por agua recalentada es muy problemático debido a que trabaja a:",
+    "o": [
+      "16 atmósferas.",
+      "20 rpm.",
+      "1000 atmósferas.",
+      "16 km/hora."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 59,
+    "q": "Para evitar accidentes también se debe entender que comporta un riesgo:",
+    "o": [
+      "Quemaduras por vapor o por líquidos calientes, o quemaduras debidas a superficies calientes.",
+      "Caídas en el suelo debido a que se suele hacer muy resbaladizo por el escape de agua jabonosa.",
+      "Descargas eléctricas debidas al contacto con instalaciones eléctricas no proyectadas para trabajar en condiciones de humedad.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 60,
+    "q": "¿Cuál de las siguientes es una fibra de celulosa manufacturada y regenerada?",
+    "o": [
+      "Seda.",
+      "Lino.",
+      "Rayón.",
+      "Fibrola."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 61,
+    "q": "¿Cuál de las siguientes fibras naturales se encuentran de forma continua?",
+    "o": [
+      "Lino.",
+      "Cáñamo.",
+      "Algodón.",
+      "Seda."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 62,
+    "q": "¿Cuál de las siguientes propiedades NO tiene la fibra textil?",
+    "o": [
+      "Suficiente elasticidad.",
+      "Suficiente resistencia.",
+      "Bajo punto de fusión.",
+      "Tintabilidad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 63,
+    "q": "Cuál es una de las ventajas del anticloro:",
+    "o": [
+      "Aumenta la vida de los tejidos.",
+      "Es económico.",
+      "Aumenta la elasticidad de la ropa.",
+      "Evita el agrisado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 64,
+    "q": "Señalar la afirmación FALSA en relación con los cuidados que requiere cada tipo de tejido:",
+    "o": [
+      "El lavado de los acetatos se recomienda efectuarlo a mano o al maquina a bajas temperaturas.",
+      "La seda se lava a mano en agua tibia. A veces se permite su lavado a máquina a temperatura baja.",
+      "La pana según indique la etiqueta podrá lavarse a mano o a máquina.",
+      "Ninguna de las respuesta es correcta."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 65,
+    "q": "Para evitar que la ropa que se ha dejado en lejía se amarille se recomienda:",
+    "o": [
+      "Aclarar bien y lavarla al momento a 60ºC o 95C, de acuerdo con las instrucciones de conservación.",
+      "Solamente lavarla a 40ºC o 95ºC, de acuerdo con las instrucciones de conservación.",
+      "Sin aclarar, lavarla a 60ºC o 100ºC, de acuerdo con las instrucciones de conservación.",
+      "Aclararla bien y después lavarla a 55º o 90ºC, de acuerdo con las instrucciones de conservación."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 66,
+    "q": "¿Cuál es la norma ISO que establece los símbolos gráficos destinados a su uso en el marcado de artículos textiles?",
+    "o": [
+      "ISO 2758:2005",
+      "ISO 3758:2005",
+      "ISO 3786:2005",
+      "ISO 2762:2005"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 67,
+    "q": "Mediante los ensayos a la llama se determina la composición de las fibras. Señale cuál de las siguientes afirmaciones es FALSA en relación con el comportamiento de las fibras en los citados ensayos:",
+    "o": [
+      "Las fibras acrílicas se funden al aproximarse la llama sobre ella arden y se derriten.",
+      "El poliéster con el calor se encoje y arde rápidamente a la llama.",
+      "Las fibras proteicas se funden y rizan con el calor.",
+      "Las fibras celulósicas arden a la llama, pero no se funden ni encogen con el calor."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 68,
+    "q": "En la etiqueta de las prendas se indica la temperatura máxima a la que se deben lavar las prendas. La temperatura máxima es de 60ºC es aplicable a:",
+    "o": [
+      "Prendas delicadas o que puedan desteñir.",
+      "Ropa de colores sólidos que no destiñan.",
+      "Prendas de tejidos sintéticos de color.",
+      "Ropa blanca de algodón."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 69,
+    "q": "¿A qué temperatura máxima se debe lavar la ropa de colores solidos que no destiñen?",
+    "o": [
+      "40ºC.",
+      "60ºC.",
+      "95ºC.",
+      "110ºC."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 70,
+    "q": "Son tejidos de satén:",
+    "o": [
+      "El lino.",
+      "La batista.",
+      "El crepe.",
+      "El organdí."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 71,
+    "q": "Son fibras de origen vegetal:",
+    "o": [
+      "La Lana.",
+      "El lino.",
+      "La seda.",
+      "Los pelos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 72,
+    "q": "Es fibra de origen animal:",
+    "o": [
+      "Seda.",
+      "Poliésteres.",
+      "Fibra de amianto.",
+      "Rayones."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 73,
+    "q": "¿Cuál de estas afirmaciones es VERDAD?",
+    "o": [
+      "El algodón es una fibra de resistencia alta menos fuerte al estar húmeda.",
+      "El algodón es una fibra de resistencia media más fuerte cuando está húmeda.",
+      "El algodón es una fibra de resistencia baja más cuando está húmeda.",
+      "El algodón es una fibra de resistencia nula menos cuando está húmeda."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 74,
+    "q": "En relación con el algodón, ¿cuál de estas afirmaciones es cierta?",
+    "o": [
+      "Se deteriora con los ácidos.",
+      "Lo álcalis o lo dañan tanto.",
+      "Puede lavarse con detergentes fuertes y, bajo condiciones apropiadas, soportan blanqueadores de cloro.",
+      "Todas son ciertas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 75,
+    "q": "Cuál de las siguientes afirmaciones son ciertas cuando nos referimos al lino:",
+    "o": [
+      "Resistente a los álcalis y a los disolventes orgánicos.",
+      "Resistente a las temperaturas elevadas.",
+      "Pueden lavarse en seco o con agua sin ningún cuidado especial y blanquearse con blanqueadores de cloro.",
+      "Todas son ciertas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 76,
+    "q": "Cuando hablamos de las fibras de lana, ¿cuál es la opción correcta de las siguientes afirmaciones?",
+    "o": [
+      "Las telas no son propensas a encogerse.",
+      "La lana no es sensible a la acción de álcali (lejía).",
+      "Tiene buena resistencia a los disolventes para lavado en seco.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 77,
+    "q": "Cuál es la opción correcta de las siguientes afirmaciones en relación con las fibras de seda:",
+    "o": [
+      "Se encogen.",
+      "No se ensucian con facilidad debido a lo liso de las fibras.",
+      "Se daña menos por los álcalis fuertes que la lana.",
+      "Las respuestas B y C son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 78,
+    "q": "El poliéster es, señale la opción INCORRECTA:",
+    "o": [
+      "La fibra natural de mayor uso.",
+      "Se obtiene como reacción entre un diácido orgánico y un dialcohol.",
+      "La fibra más popular es el TERGAL.",
+      "Todas las afirmaciones son ciertas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 79,
+    "q": "Las fibras que se obtienen de los derivados del carbón o del petróleo se llaman:",
+    "o": [
+      "Fibras orgánicas.",
+      "Fibras sintéticas.",
+      "Fibras de origen mineral.",
+      "Fibras carbonatadas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 80,
+    "q": "¿Cuál es el pH ideal que deben tener los detergentes?",
+    "o": [
+      "Entre 6 y 8.",
+      "Entre 3 y 5.",
+      "Entre 8 y 10.",
+      "Los detergentes carecen de pH."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 81,
+    "q": "La lejía pierde efectividad con:",
+    "o": [
+      "El tiempo.",
+      "El calor.",
+      "La luz.",
+      "Todas son incorrectas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 82,
+    "q": "¿A qué temperatura se libera oxígeno activo de los productos químicos?",
+    "o": [
+      "60ª.",
+      "50º.",
+      "70ª.",
+      "80ª."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 83,
+    "q": "¿Con qué otro nombre se conoce al agua oxigenada?",
+    "o": [
+      "Perborato sódico.",
+      "Peróxido de hidrógeno.",
+      "Hipoclorito sódico.",
+      "Ácido acético."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 84,
+    "q": "De los procesos que se llevan a cabo en una lavandería, ¿cuál es el más agresivo con las prendas?",
+    "o": [
+      "Secado.",
+      "Planchado.",
+      "Lavado.",
+      "Empaquetado."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 85,
+    "q": "En qué fase del proceso de lavado es más ventajosa la utilización del cloro y se obtienen mejores resultados.",
+    "o": [
+      "Antes del lavado.",
+      "Después del lavado.",
+      "En el primer ciclo de lavado.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 86,
+    "q": "Los detergentes que combinan tesioactivos aniónicos con los no iónicos son:",
+    "o": [
+      "Derivados clorados.",
+      "Detergentes humectantes.",
+      "Detergentes de lavado.",
+      "Detergentes neutralizantes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 87,
+    "q": "Dentro de los componentes de los detergentes, señale cuál no pertenece a los builders o coadyudantes:",
+    "o": [
+      "Citratos.",
+      "EDTA.",
+      "Fosfatos.",
+      "Blanqueantes."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 88,
+    "q": "¿Qué tejidos admiten plancharse a 200ªC?",
+    "o": [
+      "Rayón.",
+      "Algodón y lino.",
+      "Lana y poliéster.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 89,
+    "q": "¿A qué temperatura máxima se pueden lavar los tejidos delicados o que se puedan desteñir?",
+    "o": [
+      "A 30ºC.",
+      "A 25ºC.",
+      "A 20ºC.",
+      "A 0ºC."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 90,
+    "q": "Los principales componentes de los detergentes que constituye su parte activa son los llamados:",
+    "o": [
+      "Tensioactivos.",
+      "Minoactivos.",
+      "Reductivos.",
+      "Emulsionantes."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 91,
+    "q": "La composición de la ropa hospitalaria de uso corporal es, en general:",
+    "o": [
+      "Algodón 100%.",
+      "Telas de poliéster 65% y algodón 35%.",
+      "Telas de poliéster 90% y 10% de otras fibras.",
+      "Poliéster 100%."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 92,
+    "q": "Para mejorar la duración de la ropa se debe tener en cuenta:",
+    "o": [
+      "Calidad de los textiles puestos en circulación.",
+      "Uso dado a la ropa, evitar fines distintos a los que va destinada.",
+      "Los sistemas de higiene textil (calidad de las aguas, dureza, metales).",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 93,
+    "q": "¿Qué principios hay que tener en cuenta a la hora de distribuir físicamente una lavandería?",
+    "o": [
+      "Separación e interrelación de fases, marcha atrás y racionalización de espacios.",
+      "Unificación de fases, marcha adelante y racionalización de espacios.",
+      "Separación e interrelación de fases, marcha adelante y racionalización de espacios.",
+      "Separación e interrelación de fases, marcha adelante y racionalización de tiempos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 94,
+    "q": "En relación con el jabón, señale la respuesta INCORRECTA:",
+    "o": [
+      "El jabón es más natural.",
+      "Genera menor daño ambiental.",
+      "Deja menos residuo, por eso no daña ropa y máquina en presencia de aguas duras.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 95,
+    "q": "En relación con el detergente líquido o en polvo:",
+    "o": [
+      "Los polvos son más económicos, pero no se disuelven bien en agua fría.",
+      "El líquido es más caro, pero se disuelve bien en agua fría y caliente.",
+      "Ninguna afirmación es correcta.",
+      "A y B son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 96,
+    "q": "El suavizante:",
+    "o": [
+      "Da suavidad.",
+      "Mejora la resistencia a la rotura, al desgarro.",
+      "Mejora a la abrasión del tejido.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 97,
+    "q": "Señale la afirmación correcta relacionada con los humectantes:",
+    "o": [
+      "Son composiciones de tensoactivos amónicos y no iónicos para conseguir, como su nombre indica, un poder humectante superior en el baño de remojo y lavado.",
+      "Normalmente, además de aumentar el poder mojante del baño, aumenta también el poder emulsionante y detergente del mismo.",
+      "Se utiliza para el lavado de ropa hospitalaria durante el remojado, para facilitar la eliminación de todo tipo de suciedad que puede fijarse posteriormente.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 98,
+    "q": "La ropa hospitalaria, señale la opción INCORRECTA :",
+    "o": [
+      "Sufre un gran desgaste durante los procesos de lavado en la lavandería.",
+      "No sufre por las altas temperaturas a las que se somete.",
+      "Sufre por la cantidad de veces que la ropa pasa por el proceso de lavado, pueden provocar un deterioro temprano de los tejidos.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 99,
+    "q": "Los aditivos son:",
+    "o": [
+      "No se emplean si queremos un acabo perfecto.",
+      "En el proceso de lavado se usan como sustitutos de los detergentes.",
+      "Los más comunes son los suavizantes, los blanqueadores o los detergentes especiales como propiedades desinfectantes.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 100,
+    "q": "Las razones del deterioro de la ropa en el hospital son:",
+    "o": [
+      "El lavado.",
+      "El manchado por fármacos y antisépticos.",
+      "Los usos inadecuados que en algún caso se le dan: cortes, rasgaduras, mala práctica...",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 101,
+    "q": "El lavado es el resultado de la aplicación de cuatro factores que se combinan entre sí:",
+    "o": [
+      "La acción mecánica, el movimiento de la ropa. La acción química y el tratamiento de los tensioactivos. La temperatura. El tiempo",
+      "La acción mecánica, el movimiento de la ropa. La acción química y el tratamiento de los tensioactivos. La temperatura. El agua.",
+      "La acción mecánica, el movimiento de la ropa. La acción física y el tratamiento de los tensioactivos. La temperatura. El tiempo.",
+      "La acción mecánica el movimiento de la ropa. La acción física y el tratamiento de los tensioactivos. La temperatura. El agua."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 102,
+    "q": "La plegadora es una máquina para:",
+    "o": [
+      "Planchar.",
+      "Es la encargada de dar dobleces a las prendas.",
+      "Cocinar.",
+      "Ninguna es correcta."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 103,
+    "q": "¿Qué afirmación es FALSA respecto al proceso de eliminación de las manchas de cera?",
+    "o": [
+      "Se cubren con papel de estraza y se pasa por encima una plancha caliente.",
+      "Si la mancha se encuentra en un tejido de lino, se elimina sumergiéndola en agua muy caliente; al frotarla, saltará la cera.",
+      "Si la mancha se encuentra sobre una prenda pequeña, ha de introducirse en el congelador durante unos minutos.",
+      "Si la cantidad de cera es grande, conviene rasparla con la hora de cuchillo antes de proceder a derretirla."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 104,
+    "q": "El procedimiento para eliminar las manchas de leche es:",
+    "o": [
+      "Tratar con zumo de limón caliente.",
+      "Ablandar con glicerina y lavar normalmente o frotar tricloroetileno.",
+      "Tratar la macha con alcohol 90º.",
+      "Remojar la prenda en agua fría con detergente."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 105,
+    "q": "Usaremos acetona para eliminar las manchas de:",
+    "o": [
+      "Rotulador sobre tejidos de lana o algodón.",
+      "Restos de adhesivo sobre tejidos de acetato o rayón.",
+      "Bolígrafo.",
+      "Mantequilla."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 106,
+    "q": "¿Cómo se deben tratar las manchas de clorhexidina?",
+    "o": [
+      "Con hipoclorito sódico.",
+      "Con perborato.",
+      "Con tensioactivos.",
+      "Ninguna de las respuestas es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 107,
+    "q": "¿En cuál de los siguientes tratamientos de manchas NO se utiliza el éter?",
+    "o": [
+      "Mancha de esmalte.",
+      "Mancha de grasa.",
+      "Mancha de aceite sobre lino.",
+      "Mancha de grasa sobre tejidos sintéticos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 108,
+    "q": "Las manchas de yema de huevo en el tejido de algodón se eliminan con:",
+    "o": [
+      "Amoníaco.",
+      "Bicarbonato.",
+      "Tricloritileno.",
+      "Bencina."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 109,
+    "q": "¿Cómo se eliminan las manchas de orina?",
+    "o": [
+      "Frotando con alcohol o acetona.",
+      "Remojando en agua con amoniaco.",
+      "Frotando con zumo de limón antes de lavar.",
+      "Frotando con una mezcla de vinagre y alcohol."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 110,
+    "q": "¿Cómo se eliminan las manchas de sangre?",
+    "o": [
+      "Con agua fría y detergente.",
+      "Con agua caliente y lejía.",
+      "Frotando con alcohol y acetona.",
+      "Frotando con un algodón empapado en éter."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 111,
+    "q": "El hipoclorito sódico se diferencia de otros blanqueantes:",
+    "o": [
+      "Se debe usar para prendas que no soportan los productos clorados.",
+      "Se añade al agua caliente entre 80ºC y 90ºC.",
+      "Asegura la protección de los tejidos delicados.",
+      "Se inactiva con el calor."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 112,
+    "q": "Se conoce como jabón duro el que contiene:",
+    "o": [
+      "Potasa.",
+      "Sosa.",
+      "Derivado del potasio.",
+      "Silicona."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 113,
+    "q": "Las manchas provocadas por grasas animales se eliminarán mediante qué método:",
+    "o": [
+      "La saponificación.",
+      "La emulsión.",
+      "La eliminación física.",
+      "La decoloración."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 114,
+    "q": "Para eliminar una mancha:",
+    "o": [
+      "Se debe saber qué tipo de tejido con el que está tratando.",
+      "Algunos tejidos requieren de cuidados especiales.",
+      "Elegir un quitamanchas adecuado para el tipo de tejido y el color.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 115,
+    "q": "Para eliminar las manchas del poliéster:",
+    "o": [
+      "Hay que tener en cuenta que es un tejido duradero que admite los métodos de eliminación de manchas tradicionales.",
+      "Permite el lavado y secado a máquina sin sufrir daños.",
+      "La lejía puede amarillear el poliéster, especialmente cuando la ropa es blanca.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 116,
+    "q": "Para eliminar las manchas del algodón:",
+    "o": [
+      "Antes comprobar la etiqueta de la prenda para ver si se puede lavar a mano o si debe limpiarse en seco.",
+      "Solo puede limpiarse en seco.",
+      "No se debe utilizar lejías, especialmente cuando son prendas blancas.",
+      "Ninguna es correcta."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 117,
+    "q": "Para eliminar las manchas de lino hay que tener en cuenta:",
+    "o": [
+      "Es poroso y transpirable lo que significa que retiene las manchas.",
+      "Es posible que necesite dejar actuar un quitamanchas sobre la mancha entre 30 minutos hasta una hora.",
+      "Es necesario comprobar la etiqueta de la prenda para ver cuál es la temperatura de lavado adecuada y si el lino es lavable a maquina.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 118,
+    "q": "Para eliminar las manchas de la lana es necesario saber entre otras cosas:",
+    "o": [
+      "Que es un tejido delicado que puede deshilacharse en la lavadora.",
+      "Que hay que comprobar la etiqueta de la prenda antes de tratar la mancha.",
+      "Que algunas prendas se pueden limpiar en seco, mientras que otras requieren de lavarse a mano.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 119,
+    "q": "Tras el tratamiento aplicado a la mancha se debe:",
+    "o": [
+      "Comprobar que ha desaparecido.",
+      "Usar siempre lejía para quitar la mancha.",
+      "Secar la prenda y si no ha desaparecido la mancha lavarla de nuevo.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 120,
+    "q": "Para eliminar las manchas de tejidos de algodón hay que tener en cuenta algunas recomendaciones como:",
+    "o": [
+      "Limpiar la mancha cuanto antes o mantener la prenda humedecida en agua.",
+      "En caso de manchas rebeldes o de origen desconocido, debe probarse el quitamanchas en una zona pequeña e interior de la prenda y seguir las instrucciones del fabricante.",
+      "Hasta que la mancha no desaparezca por completo debe evitarse el uso de la secadora, ya que el calor podría ¿fijarla¿.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 121,
+    "q": "Para eliminar las manchas de sangre seca en algodón debemos:",
+    "o": [
+      "Utilizar una mezcla de agua con amoniaco en partes iguales.",
+      "Lavar y aclarar normalmente.",
+      "No usar agua caliente, siempre fría.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 122,
+    "q": "Las ventajas fundamentales de una lavandería centralizada son las siguientes:",
+    "o": [
+      "Menor calidad y garantía higiénico sanitarias y mayor coste.",
+      "Menor control del proceso en todas sus fases.",
+      "Menor regularidad en la calidad del acabado y garantía en la prestación del servicio.",
+      "Todas son incorrectas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 123,
+    "q": "Algunas características de las manchas de grasa son:",
+    "o": [
+      "Hidra-repulsivas, es decir, no afines al agua.",
+      "Una vez mojadas no cambian su color porque tienden a rechazarlas.",
+      "Algunas de estas manchas pueden ser, aceite, cola, tinta, etc.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 124,
+    "q": "No es el que se conoce como jabón duro el que contiene:",
+    "o": [
+      "Potasa.",
+      "Silicona.",
+      "Derivado del potasio.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 125,
+    "q": "Uno de los productos más comúnmente empleado para desinfectar el agua es:",
+    "o": [
+      "Lejía.",
+      "Enzima proteínica.",
+      "Potasio.",
+      "Cloro."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 126,
+    "q": "Son agentes humectantes:",
+    "o": [
+      "Los perboratos.",
+      "Los alcoholes y sus derivados.",
+      "Los citratos y sus derivados.",
+      "El sulfato sódico."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 127,
+    "q": "¿Cómo se conocen los productos utilizados para lograr el tipo de presentación y concentración deseado en un detergente o limpiador?",
+    "o": [
+      "Cargas.",
+      "Normas.",
+      "Xanas.",
+      "Lanias."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 128,
+    "q": "La humectación persigue eliminar:",
+    "o": [
+      "La suciedad soluble en agua.",
+      "Toda la suciedad.",
+      "Las grasas.",
+      "La suciedad insoluble en agua."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 129,
+    "q": "El cloro lo utilizaremos, principalmente, para:",
+    "o": [
+      "Blanqueo de ropa.",
+      "Esterilización de ropa.",
+      "Esponjar y blanquear la ropa.",
+      "Blanqueo e higienización de ropa."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 130,
+    "q": "La lejía es un desinfectante que:",
+    "o": [
+      "No se debe mezclar nunca con amoniaco.",
+      "Mezclada con amoniaco es más eficaz.",
+      "Se puede mezclar con vinagre.",
+      "La lejía no es un desinfectante."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 131,
+    "q": "Los jabones constan de dos partes:",
+    "o": [
+      "Lipófoba e hidrófila.",
+      "Hidrófila y lipófila.",
+      "Hidrosoluble y lipófoba.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 132,
+    "q": "Los suavizantes:",
+    "o": [
+      "Esponjan las telas.",
+      "Reducen el tiempo de secado.",
+      "Reducen las arrugas.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 133,
+    "q": "Los jabones convencionales se incluyen en los detergentes:",
+    "o": [
+      "Catiónicos.",
+      "No iónicos.",
+      "Aniónicos.",
+      "Anfóteros."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 134,
+    "q": "La cantidad de detergente a emplear para el correcto lavado de la ropa será:",
+    "o": [
+      "Menor cantidad de la recomendada para ahorrar detergente.",
+      "La cantidad adecuada según las instrucciones del fabricante.",
+      "Mayor cantidad de la recomendada para que la ropa quede más limpia.",
+      "La cantidad de detergente no influye en el correcto lavado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 135,
+    "q": "Los álcalis:",
+    "o": [
+      "Se utilizan como parte fundamental de los jabones.",
+      "Elevan el poder alcalino del agua.",
+      "Son un componente inusual de los detergentes.",
+      "Todas las anteriores son incorrectas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 136,
+    "q": "¿Cuáles de los siguientes productos son agentes de blanqueo?",
+    "o": [
+      "Lejía líquida o lejía en polvo.",
+      "Agua oxigenada.",
+      "Perborato.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 137,
+    "q": "¿Cuáles de los siguientes se consideran agentes neutralizantes?",
+    "o": [
+      "Neutralizantes de cloro y de conductividad.",
+      "Neutralizantes de boro y de alcalinidad.",
+      "Neutralizantes de pH y de hidrocarburos.",
+      "Neutralizantes de cloro y alcalinidad."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 138,
+    "q": "Los ácidos orgánicos débiles son:",
+    "o": [
+      "Neutralizantes de alcalinidad.",
+      "Neutralizantes de conductividad.",
+      "Neutralizantes de acidez.",
+      "Neutralizantes de pH."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 139,
+    "q": "Se utilizará un neutralizante ácido:",
+    "o": [
+      "En restos altos de alcalinidad y sin cloro.",
+      "En restos poca alcalinidad y sin cloro.",
+      "En restos altos de alcalinidad y alto de cloro.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 140,
+    "q": "Se utilizará un neutralizante reductor en:",
+    "o": [
+      "Restos altos de alcalinidad y sin cloro.",
+      "Restos poca alcalinidad y sin cloro.",
+      "Restos poca alcalinidad y poco cloro.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 141,
+    "q": "Son propiedades de los suavizantes:",
+    "o": [
+      "Permiten la for-mación de electricidad estática.",
+      "Dificultan el planchado.",
+      "No tiene efectos bactericidas.",
+      "Todas son incorrectas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 142,
+    "q": "Los humectantes:",
+    "o": [
+      "Aumenta el poder desinfectante.",
+      "Aumenta el poder antibacteriano.",
+      "Aumenta el poder detergente.",
+      "Todas son incorrectas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 143,
+    "q": "\"Composiciones que se utiliza frecuentemente en el lavado de ropa hospitalaria durante el remojado, para facilitar la eliminación de todo tipo de suciedad que puede fijarse posterior-mente\" son:",
+    "o": [
+      "Agentes neutralizantes.",
+      "Agentes de blanqueo.",
+      "Humectantes.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 144,
+    "q": "Se consideran auxiliares de lavandería:",
+    "o": [
+      "Auxiliares de blanqueo, neutralizantes, suavizantes y humectantes.",
+      "Auxiliares de lavandería, suavizantes, humectantes y neutralizantes.",
+      "Agua oxigenada, neutralizantes, suavizantes y humectantes.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 145,
+    "q": "Desde el punto de vista de blanqueo de textiles, son \"dadores\" de oxígeno activo:",
+    "o": [
+      "Perboratos y otras persales.",
+      "Detergentes completos.",
+      "Derivados de amonios cuaternarios.",
+      "Derivados inmidazolínicos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 146,
+    "q": "Para blanquear las fibras blancas, ¿qué cantidad de lejía se le pondrá durante el lavado?:",
+    "o": [
+      "Se le añade más de lo normal.",
+      "Ninguna.",
+      "La misma que el algodón blanco.",
+      "Menos de lo normal."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 147,
+    "q": "Para realizar un buen lavado se requiere:",
+    "o": [
+      "No dejar las manchas de la ropa mucho tiempo sin lavar.",
+      "Emplear una gran cantidad de detergente en el lavado.",
+      "Cargar las máquinas al máximo de su capacidad.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 148,
+    "q": "¿En qué programa se lavarán correctamente los manteles blancos de algodón?",
+    "o": [
+      "En un programa para prendas delicadas y centrifugado reducido.",
+      "En un programa de lavado normal y con centrifugado normal.",
+      "En un programa para prendas delicadas y sin centrifugado.",
+      "En un programa normal y sin centrifugado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 149,
+    "q": "La humectación o mojado:",
+    "o": [
+      "Se aplica con agua fría.",
+      "Se aplica con agua caliente.",
+      "Se aplica antes de la limpieza en seco.",
+      "Es la parte final del prelavado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 150,
+    "q": "El blanqueo de la ropa es:",
+    "o": [
+      "Una fase anterior al lavado.",
+      "Una fase posterior al lavado y al aclarado y anterior al centrifugado.",
+      "Una fase posterior al lavado y anterior al aclarado y centrifugado.",
+      "Una fase posterior al lavado, aclarado y centrifugado."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 151,
+    "q": "¿Qué tejido de los siguientes es muy resistente al lavado, transpirable, con tendencia a arrugarse y de difícil planchado?",
+    "o": [
+      "Lino.",
+      "Algodón.",
+      "Seda.",
+      "Poliéster."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 152,
+    "q": "¿Cómo se debe realizar la centrifugación en la secadora?",
+    "o": [
+      "A un tercio de lo permitido.",
+      "Al máximo permitido.",
+      "A la mitad de lo permitido.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 153,
+    "q": "Si nos dicen que una lavadora carga 60 kg significa:",
+    "o": [
+      "El peso que tendrá la ropa mojada.",
+      "El peso de la ropa más el agua que carga.",
+      "Que lava 60 kg de ropa a la hora.",
+      "El peso de la ropa seca."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 154,
+    "q": "Si se carga la lavadora con el peso de ropa adecuado:",
+    "o": [
+      "La máquina trabajará con menor esfuerzo.",
+      "El ciclo de lavado tendrá una duración menor a la del tiempo establecido.",
+      "El consumo de agua no será el adecuado.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 155,
+    "q": "La información contenida en las etiquetas debe figurar:",
+    "o": [
+      "En idioma del país de procedencia.",
+      "Con caracteres algo legibles.",
+      "Con simbología únicamente.",
+      "Todas las anteriores son incorrectas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 156,
+    "q": "La suciedad no adherente se debe eliminar por:",
+    "o": [
+      "Disolución.",
+      "Lavado.",
+      "Aspiración.",
+      "Secado."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 157,
+    "q": "El lavado es el resultado de la aplicación de cuatro factores que se combinan entre sí:",
+    "o": [
+      "La acción mecánica y la acción química.",
+      "El tiempo.",
+      "La temperatura.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 158,
+    "q": "Los programas de lavado (prelavado, lavado, aclarado y neutralizado) deberán estar realizados por:",
+    "o": [
+      "Personal cualificado conocedor de los productos químicos a utilizar.",
+      "Personal no cualificado conocedor de los productos químicos a utilizar.",
+      "Todas son correctas.",
+      "Todas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 159,
+    "q": "La acción mecánica, el movimiento de la ropa, la acción química, el tratamiento con tensioactivos, la temperatura y el tiempo se conocen como:",
+    "o": [
+      "El círculo de Sinner.",
+      "El círculo de Schindler.",
+      "El círculo de Schiaretti.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 160,
+    "q": "El lavado puede realizarse:",
+    "o": [
+      "Mediante un sistema de lavado en discontinuo.",
+      "En canales de lavado modulares.",
+      "En lavadoras industriales de baliza sanitaria.",
+      "Todas son incorrectas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 161,
+    "q": "Un tren de lavado continuo consiste en:",
+    "o": [
+      "Distintos bombos colocados en serie y que realizan una única función de forma que se obtienen diferentes módulos de prelavado, lavado y aclarado.",
+      "Distintas cabinas colocadas en serie y que realizan una única función de forma que se obtienen diferentes módulos de prelavado, lavado y aclarado.",
+      "Distintos bombos colocados en serie y que realizan una única función de forma que se obtienen los mismos módulos de prelavado, lavado y aclarado.",
+      "Todas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 162,
+    "q": "Las etapas del lavado (mojado, prelavado, lavado, aclarado, lejiado) y los principales parámetros que debe controlar en cada una de ellas (volumen de agua, temperatura, tiempo, movimiento, productos químicos, entre otras) se reconocen a través de:",
+    "o": [
+      "Programa del lote de lavado.",
+      "Programa de la lavadora.",
+      "Programa específico de la máquina de lavar.",
+      "Todas son incorrectas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 163,
+    "q": "Las características de los diferentes programas de lavado se identifican respecto al:",
+    "o": [
+      "Tipo de artículos y el origen de los tejidos, el destino, así como al origen y grado de suciedad que contienen.",
+      "Tipo de artículos y el origen de los tejidos, el destino, así como al origen y degradado de suciedad que contienen.",
+      "Tipo de artículos y la composición de los tejidos, así como al origen y grado de alcalinidad que contienen.",
+      "Todas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 164,
+    "q": "Con el fin de eliminar manchas y suciedad, devolviendo su color original y evitando el desgaste y rotura de las prendas, el proceso de lavado comprende las operaciones de:",
+    "o": [
+      "Humectación, prelavado, blanqueado y aclarado.",
+      "Humidificación, prelavado, blanqueado y aclarado.",
+      "Humectación, lavado, blanqueado y aclarado.",
+      "Humectación, prelavado, blanqueado y secado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 165,
+    "q": "¿De qué factores depende la eficacia del lavado de ropa?",
+    "o": [
+      "Acción química y acción mecánica.",
+      "De una adecuada clasificación.",
+      "Exclusivamente de los productos empleados.",
+      "Del tiempo que dure el lavado y la calidad del agua."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 166,
+    "q": "¿Qué conseguimos con el prelavado?",
+    "o": [
+      "Eliminar las manchas solubles en agua tibia.",
+      "Eliminar las manchas solubles en agua muy caliente.",
+      "Eliminar las manchas de hollín.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 167,
+    "q": "El blanqueante o producto oxidante, se utiliza en:",
+    "o": [
+      "El primer aclarado.",
+      "Junto con el prelavado.",
+      "Junto con el lavado.",
+      "En el último aclarado."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 168,
+    "q": "El suavizante es arrastrado en:",
+    "o": [
+      "El cuarto aclarado.",
+      "El tercer aclarado.",
+      "El primer aclarado.",
+      "El segundo aclarado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 169,
+    "q": "En las lavadoras, la capacidad de carga es el peso estipulado que se puede meter en el tambor calculado con:",
+    "o": [
+      "Ropa seca.",
+      "Ropa mojada.",
+      "Ropa húmeda.",
+      "Ropa húmeda y seca."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 170,
+    "q": "Si introducimos un exceso de ropa:",
+    "o": [
+      "Se produce un mal lavado.",
+      "Se produce un mal lavado de la ropa blanca.",
+      "Si nos damos cuenta, se saca en mitad del lavado.",
+      "No pasa nada."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 171,
+    "q": "Una lavadora que tenga incluido un programa de secado, debe tener otro programa inmediatamente anterior a éste, ¿cuál?",
+    "o": [
+      "Prelavado.",
+      "Centrifugado.",
+      "Enjuagado.",
+      "Aclarado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 172,
+    "q": "Si el agua del aclarado no es buena se forman depósitos calcáreos que actuarán en el tejido de diferentes maneras:",
+    "o": [
+      "Vuelven la ropa áspera.",
+      "La fibra se vuelve frágil.",
+      "Hay un desgaste prematuro de la prenda con pérdida de peso.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 173,
+    "q": "¿Cuánto suele durar el lavado estándar?",
+    "o": [
+      "En torno a 30 minutos.",
+      "En torno a 40 minutos.",
+      "En torno a 60 minutos.",
+      "En torno a 90 minutos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 174,
+    "q": "Entre los túneles de lavado más utilizados encontramos:",
+    "o": [
+      "El túnel Artístico.",
+      "El túnel Milipore.",
+      "El túnel Guiribau.",
+      "Todas las anteriores son incorrectas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 175,
+    "q": "La lavadora de uso estándar tiene una capacidad de carga aproximada de:",
+    "o": [
+      "70 kg.",
+      "50 kg.",
+      "30 kg.",
+      "10 kg."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 176,
+    "q": "¿En un proceso normal de lavado se puede lavar la ropa verde?",
+    "o": [
+      "No, se tiene que lavar con agua fría.",
+      "Sí.",
+      "No, necesita más suavizante que la demás ropa.",
+      "Sí, siempre con agua caliente."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 177,
+    "q": "La lejía se debe utilizar con una temperatura por encima de:",
+    "o": [
+      "50 grados.",
+      "60 grados.",
+      "100 grados.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 178,
+    "q": "Con la utilización de la pasta humectante conseguiremos:",
+    "o": [
+      "Disolver la suciedad incrustada en los tejidos.",
+      "Preparar la ropa para un mejor planchado.",
+      "Que los tejidos duren más.",
+      "Perfumar las prendas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 179,
+    "q": "El detergente líquido concentrado de carácter alcalino se recomienda para:",
+    "o": [
+      "Prelavado industrial.",
+      "Lavado industrial.",
+      "Prelavado y lavado industrial.",
+      "Solo para lavado de ropa blanca."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 180,
+    "q": "¿Cuál de las siguientes afirmaciones es la correcta?",
+    "o": [
+      "En el primer ciclo de lavado, la cubeta se llena de agua completamente hasta cubrir la ropa.",
+      "Hay una alternancia de aclarados y centrifugados en el segundo ciclo de lavado.",
+      "Al final del segundo ciclo de lavado, se expulsa el agua y hay un centrifugado corto.",
+      "En el tercer ciclo de lavado comienza la rotación, haciendo giros completos lenta y aumentando progresivamente la velocidad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 181,
+    "q": "Para conseguir un correcto proceso de limpieza en el lavado, se deben tener en cuenta:",
+    "o": [
+      "La eficacia química del agente de limpieza escogido.",
+      "La calidad del agua y la naturaleza de los materiales que van a ser procesados.",
+      "La temperatura y el tiempo de lavado.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 182,
+    "q": "¿En qué consiste el sistema continuo de lavado?",
+    "o": [
+      "En dividir las fases del lavado en diferentes compartimentos comunicados entre sí y que pueden funcionar al mismo tiempo.",
+      "En dividir las fases de lavado en el tiempo.",
+      "En no parar de lavar durante toda la jornada.",
+      "En disponer de varias lavadoras, una a continuación de la otra."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 183,
+    "q": "¿Cuál de las siguientes afirmaciones es la correcta?",
+    "o": [
+      "En el primer ciclo de lavado, la cubeta se llena de agua completamente hasta cubrir la ropa.",
+      "Hay una alternancia de aclarados y centrifugados en el segundo ciclo de lavado.",
+      "Al final del segundo ciclo de lavado, se expulsa el agua y hay un centrifugado corto.",
+      "En el tercer ciclo de lavado comienza la rotación, haciendo giros completos de manera lenta y aumentando progresivamente la velocidad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 184,
+    "q": "La tensión superficial del agua:",
+    "o": [
+      "Es la fuerza que esta ejerce para ser traspasada.",
+      "Es la corriente eléctrica que hay en la superficie del agua.",
+      "No afecta al proceso de lavado.",
+      "Todas son incorrectas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 185,
+    "q": "¿En qué fase del proceso de lavado es más ventajosa la utilización del cloro y se obtienen mejores resultados?",
+    "o": [
+      "Antes del lavado.",
+      "En el primer ciclo de lavado.",
+      "Después del prelavado.",
+      "Ninguna es correcta."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 186,
+    "q": "La velocidad de centrifugado extra es de:",
+    "o": [
+      "550 G.",
+      "120 G.",
+      "425 G.",
+      "220 G."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 187,
+    "q": "Para asegurar la destrucción de la mayoría de los microorganismos, el lavado de ropa se efectuará a una temperatura de 90º:",
+    "o": [
+      "Durante todo el proceso de lavado.",
+      "Durante 5 minutos.",
+      "Durante 35 minutos.",
+      "Ninguna es correcta."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 188,
+    "q": "¿En qué momento se produce el aclarado de las prendas?",
+    "o": [
+      "En la fase de prelavado.",
+      "En la fase de lavado.",
+      "Tras la adición y acción de cada producto.",
+      "Tras el centrifugado."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 189,
+    "q": "En el primer ciclo del prelavado:",
+    "o": [
+      "El tambor de la máquina de lavado se llena hasta un 30% de su capacidad con agua que lleva la dosis correspondiente de detergente.",
+      "El movimiento del tambor se detiene para expulsar el agua.",
+      "El tambor se llena completamente de agua.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 190,
+    "q": "Las lavanderías hospitalarias:",
+    "o": [
+      "Deben estar localizadas preferentemente en una sola superficie, lejana a las centrales de abastecimiento.",
+      "Deben estar localizadas preferentemente en varias superficies, lejanas a las centrales de abastecimiento.",
+      "Deben estar localizadas preferentemente en una sola superficie, próxima a las centrales de abastecimiento.",
+      "Deben estar localizadas preferentemente en varias superficies, próximas a las centrales de abastecimiento."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 191,
+    "q": "El control de las condiciones higiénico-sanitarias de las instalaciones de una lavandería corresponde:",
+    "o": [
+      "Servicio de limpieza.",
+      "Servicio de medicina preventiva.",
+      "Personal de enfermería.",
+      "Personal de la lavandería."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 192,
+    "q": "Lavandería centralizada:",
+    "o": [
+      "Es una lavandería que se sitúa en el centro de la zona industrial del complejo hospitalario.",
+      "Tiene gestión propia como centro de gasto y su capacidad productiva podrá atender la demanda de varios centros.",
+      "Es una lavandería que procesa la ropa de los hospitales centrales.",
+      "Es un departamento dentro de un centro hospitalario, que tiene capacidad productiva baja, pero suficientes para atender la demanda central."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 193,
+    "q": "Son características estructurales de un local de lavandería:",
+    "o": [
+      "Todas las fases del proceso deben localizarse en una misma zona.",
+      "La identificación de espacios por colores.",
+      "El sistema de circulación de agua para su reutilización.",
+      "Las ventanas deberán tener una altura superior a 1,5 metros."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 194,
+    "q": "Antes de pasar al planchado y a fin de facilitar el mismo, la ropa lavada es recomendable que esté:",
+    "o": [
+      "Ligeramente húmeda.",
+      "Totalmente seca.",
+      "Lo más seca posible.",
+      "Muy húmeda."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 195,
+    "q": "Los contenedores tipo trolleys tienen:",
+    "o": [
+      "Tres ruedas, dos de ellas giratorias.",
+      "Cuatro ruedas, dos de ellas giratorias.",
+      "Cuatro ruedas giratorias.",
+      "Cuatro ruedas fijas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 196,
+    "q": "La zona sucia y la zona limpia de la lavandería estarán separadas por:",
+    "o": [
+      "Una barrera sanitaria.",
+      "Un biombo.",
+      "Habitaciones independientes.",
+      "Carros de ropa limpia y sucia."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 197,
+    "q": "La unidad de desmanchado está formada por un mueble con mesa de:",
+    "o": [
+      "Acero poliuretano que incluye pistolas de desmanchado para aplicación solo con vapor.",
+      "Acero inoxidable que incluye pistolas de desmanchado para aplicación en frío o con vapor.",
+      "Acero poliuretano que incluye una pistola de desmanchado para aplicación solo con calor.",
+      "Acero inoxidable que incluye una pistola de desmanchado para aplicación solo en frío."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 198,
+    "q": "El mantenimiento operativo de las máquinas:",
+    "o": [
+      "Tiene carácter diagnóstico.",
+      "Consiste en la reparación de las máquinas cuando se produce una avería.",
+      "Consiste en reemplazar determinadas piezas antes de que se genere una avería.",
+      "Consiste en realizar revisiones periódicas de las instalaciones."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 199,
+    "q": "Los carros de fondeo remontables se emplean para:",
+    "o": [
+      "Distribuir la ropa producida.",
+      "El vaciado de las centrifugadoras.",
+      "El vaciado de las lavadoras.",
+      "El vaciado de las secadoras."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 200,
+    "q": "Las tolvas son:",
+    "o": [
+      "Un sistema de railes donde se cuelgan las bolsas con los lotes de ropa.",
+      "Soportes que se utilizan para colocar la maquinaria a una altura más cómoda.",
+      "Conductos para el transporte de las prendas, por los que caen utilizando la gravedad.",
+      "Cintas transportadoras para el desplazamiento mecánico de la ropa."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 201,
+    "q": "¿Qué sistema se utiliza en un \"tren de planchado\"?",
+    "o": [
+      "Sistema continuo/discontinuo.",
+      "Sistema discontinuo.",
+      "Sistema continuo.",
+      "Sistema central."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 202,
+    "q": "En la configuración en \"I\" en una lavandería:",
+    "o": [
+      "No existe la configuración en \"I\".",
+      "La entrada de la ropa sucia y la salida de la limpia se disponen hacia el mismo lugar, pero por accesos separados.",
+      "La entrada de la ropa sucia y la salida de la limpia se disponen hacia el mismo lugar, compartiendo los mismos accesos.",
+      "La ropa sucia se recepciona por un extremo y va pasando por las diferentes fases del proceso, avanzando siempre en un sentido."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 203,
+    "q": "Para respetar los principios de \"no retorno\", \"separación de fases\" y \"barrera sanitaria\", la lavandería puede configurarse:",
+    "o": [
+      "En L y U.",
+      "En L y V.",
+      "En I e U.",
+      "En I e V."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 204,
+    "q": "Es una ventaja de la lavandería horizontal:",
+    "o": [
+      "Es más fácil evitar la contaminación cruzada.",
+      "Es más sencilla la instalación de los equipos y la conexión de todo el sistema.",
+      "El uso de la gravedad para el transporte de la ropa.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 205,
+    "q": "El transporte de ropa limpia se realiza:",
+    "o": [
+      "En grúas transportadoras.",
+      "En palés de madera.",
+      "En carros perfectamente limpios y preferentemente cerrados.",
+      "Con un carro manual sin ruedas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 206,
+    "q": "¿Puede un trabajador cambiar de la zona sucia a la limpia en la misma jornada de trabajo?",
+    "o": [
+      "Sí, tras asearse previamente y cambiarse de uniforme.",
+      "Sí, si se cambia de bata.",
+      "No, solamente puede cambiar de la zona limpia a la sucia.",
+      "No."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 207,
+    "q": "¿Cuál de estas tareas se desarrolla en el área de clasificación y lavado?",
+    "o": [
+      "Descarga de las lavadoras.",
+      "Centrifugado.",
+      "Clasificación de la ropa limpia.",
+      "Preparación del detergente y otros productos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 208,
+    "q": "Los contenedores tipo trolleys se utilizan para:",
+    "o": [
+      "El traslado de ropa sucia.",
+      "Depósito de ropa sucia y contaminada.",
+      "Depósito de ropa que proviene del vaciado de planchadoras y secadoras.",
+      "Depósito de ropa que proviene del vaciado de lavadoras o secadoras."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 209,
+    "q": "Los locales destinados a las instalaciones de una lavandería industrial deberán tener las siguientes características:",
+    "o": [
+      "La iluminación tiene que ser exclusivamente artificial.",
+      "Se garantizará que los flujos de aire circulen desde la zona sucia hacia la zona limpia.",
+      "Deben procurar un uso polivalente.",
+      "Distribución de equipos de manera que se facilite el acceso para su limpieza y desinfección."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 210,
+    "q": "Las medidas de control y verificación consisten en:",
+    "o": [
+      "Comprobar que se cumplen los criterios de calidad en todas las fases del proceso.",
+      "Solucionar los problemas cuando se detectan.",
+      "Evitar fallos o desviaciones sobre lo planificado.",
+      "Detectar riesgos y puntos críticos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 211,
+    "q": "En la manipulación manual de cargas, los giros del tronco:",
+    "o": [
+      "Disminuyen las fuerzas compresivas en la zona lumbar.",
+      "Siempre que sea posible, los giros del tronco están recomendados.",
+      "Cuanto más grande sea el ángulo menos riesgos de lesiones existirán.",
+      "Vienen determinados por el ángulo que forman las líneas que unen los talones con la línea de los hombros."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 212,
+    "q": "¿Qué fase se desarrolla en la zona limpia de la lavandería?",
+    "o": [
+      "Carga de la lavadora.",
+      "Planchado.",
+      "Recepción de la ropa.",
+      "Pesado de la ropa."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 213,
+    "q": "¿Qué tipo de lavandería tiene capacidad productiva suficiente para dar servicios a su propio centro y a otros centros cercanos de similares características?",
+    "o": [
+      "Lavandería con gestión propia.",
+      "Lavandería centralizada.",
+      "Lavandería semicentralizada.",
+      "Lavandería Institucional."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 214,
+    "q": "El proceso de ropa en una lavandería hospitalaria es:",
+    "o": [
+      "Continuo, siguiendo los principios de separación de fases del proceso y marcha atrás.",
+      "Discontinuo, siguiendo los principios de separación de fases del proceso y marcha adelante.",
+      "Continuo, siguiendo los principios de separación de fases del proceso y marcha adelante.",
+      "Discontinuo, siguiendo los principios de separación de fases del proceso y marcha atrás."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 215,
+    "q": "¿Cuál de las siguientes funciones no es del área de empaquetamiento y distribución?",
+    "o": [
+      "Plegado de las prendas que han sido planchadas.",
+      "Recepción de ropa planchada.",
+      "Empaquetado y embalado de prendas.",
+      "Pesado de la ropa empaquetada."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 216,
+    "q": "Señale la respuesta INCORRECTA en relación con la barrera sanitaria:",
+    "o": [
+      "La barrera sanitaria es una separación física entre la zona sucia y la zona limpia.",
+      "La finalidad de la barrera sanitaria es evitar la contaminación de la zona limpia con los microorganismos procedentes de la zona sucia.",
+      "Debe existir una cámara de descontaminación de personas y carros para cruzar desde la zona sucia a la zona limpia.",
+      "La barrera sanitaria no es necesaria en las lavanderías centralizadas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 217,
+    "q": "Los suelos de una lavandería deberán ser:",
+    "o": [
+      "Antideslizantes, discontinuos y porosos.",
+      "Antideslizantes, discontinuos y no porosos.",
+      "Antideslizantes, continuos y porosos.",
+      "Antideslizantes, continuos y no porosos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 218,
+    "q": "El sistema discontinuo de lavado:",
+    "o": [
+      "Consiste en dividir fases del lavado en diferentes compartimentos comunicados entre sí.",
+      "Consiste en la separación de las fases en el tiempo.",
+      "Aprovecha mucho mejor el agua y los productos.",
+      "Resulta ventajoso cuando el volumen de ropa es elevado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 219,
+    "q": "El mantenimiento preventivo:",
+    "o": [
+      "Consiste en la reparación de las máquinas e instalaciones siempre que se produce una avería.",
+      "Consiste en realizar las operaciones necesarias cuando surge un problema.",
+      "No se puede planificar porque es inesperado.",
+      "Tiene carácter diagnóstico y se debe planificar."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 220,
+    "q": "Las \"cintas de transporte formadas por una banda continua que se mueve mediante dos rodillos en los extremos\", se denominan:",
+    "o": [
+      "Cintas de banda.",
+      "Cintas de rodillos.",
+      "Cintas de tablillas.",
+      "Cintas elevadoras."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 221,
+    "q": "En la sección de lavado de las lavanderías con transporte aéreo, la altura del techo del local deberá tener como mínimo:",
+    "o": [
+      "6 metros.",
+      "5 metros.",
+      "3,5 metros.",
+      "7 metros."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 222,
+    "q": "¿Qué significa \"capacidad productiva de una lavandería\"?",
+    "o": [
+      "La cantidad máxima de ropa recepcionada en un día.",
+      "La cantidad máxima de ropa lavada en un día.",
+      "La cantidad media de ropa procesada en un día.",
+      "La cantidad de ropa seca que se puede someter a todo el proceso en un día."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 223,
+    "q": "Es importante que entre la zona sucia y la zona limpia de la lavandería hospitalaria:",
+    "o": [
+      "Exista una barrera de insonorización.",
+      "Exista una barrera perimetral.",
+      "Exista una barrera sanitaria.",
+      "No existan barreras, ni obstáculos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 224,
+    "q": "Es una característica del principio de no retorno:",
+    "o": [
+      "La separación física entre la zona de ropa sucia y la zona de ropa limpia.",
+      "Sigue el principio de marcha adelante y solo vuelve atrás cuando resulte necesario para no parar el proceso.",
+      "Requiere que existan cruces entre las diferentes fases.",
+      "Sigue el principio de marcha adelante en un único sentido de avance, sin volver atrás."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 225,
+    "q": "¿Cuál es el área física de la lavandería donde se recibe la ropa en bolsas?",
+    "o": [
+      "Área de clasificación.",
+      "Área de extracción.",
+      "Área de recepción.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 226,
+    "q": "Las introductoras sirven para:",
+    "o": [
+      "Que la ropa de línea sea plegada sin manipulación manual.",
+      "Agilizar la introducción de la ropa en la calandra.",
+      "Introducir las prendas en bolsas de plástico y cerrarlas.",
+      "Recibir las prendas dobladas y empaquetadas para su almacenamiento y distribución."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 227,
+    "q": "El mantenimiento operativo de las máquinas de lavandería:",
+    "o": [
+      "No se puede planificar porque es inesperado.",
+      "Consiste en realizar revisiones periódicas de las instalaciones.",
+      "Se debe planificar.",
+      "Consiste en realizar la limpieza y engrase de la máquina antes de que se produzca la avería."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 228,
+    "q": "¿Qué capacidad puede tener cada compartimento de carga de un túnel de lavado?",
+    "o": [
+      "Entre 60 y 90 Kg de ropa.",
+      "Entre 300 y 500 Kg de ropa.",
+      "Entre 30 y 50 Kg de ropa.",
+      "Entre 50 y 100 Kg de ropa."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 229,
+    "q": "La unidad de desmanchado está formada por:",
+    "o": [
+      "Un mueble con mesa de acero inoxidable que incluye una pistola de desmanchado para aplicar solo en frío.",
+      "Un mueble con mesa de acero inoxidable que incluye una pistola de desmanchado para aplicar solo en calor.",
+      "Un mueble con mesa de acero inoxidable que incluye pistolas de desmanchado para aplicar en frio o con vapor.",
+      "Un mueble con mesa de acero inoxidable que incluye una pistola de desmanchado para aplicar solo con vapor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 230,
+    "q": "¿Con qué abastecimientos debe contar una lavandería industrial?",
+    "o": [
+      "Agua, vapor, energía eólica y aire comprimido.",
+      "Agua, vapor, energía eléctrica y aire comprimido.",
+      "Agua, vapor, energía eléctrica y aire ambiental.",
+      "Agua, vapor, energía eólica y aire ambiental."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 231,
+    "q": "Las lavanderías hospitalarias para respetar los principios de \"no retorno\", \"separación de fases\" y \"barrera sanitaria\", se pueden configurar en forma de:",
+    "o": [
+      "\"I\" y \"J\"",
+      "\"U\" y \"J\"",
+      "\"U\" e \"I\"",
+      "\"I\" y \"U\""
+    ],
+    "a": 3
+  },
+  {
+    "numero": 232,
+    "q": "La barrera microbiológica de las lavanderías hospitalarias, solo será eficiente:",
+    "o": [
+      "Cuando solo exista una puerta de acceso a la lavadora en la zona de sucio y ninguna en la de limpio.",
+      "Cuando solo exista una puerta de acceso a la lavadora en la zona de limpio y ninguna en la de sucio.",
+      "Cuando exista una puerta de acceso a la lavadora en la zona de limpio y otra en la zona de sucio.",
+      "No existen las barreras microbiológicas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 233,
+    "q": "La fuente de calentamiento de la mayoría de las máquinas de secado y planchado es:",
+    "o": [
+      "El aire comprimido.",
+      "El vapor.",
+      "El gas natural.",
+      "El carbón."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 234,
+    "q": "El control de las operaciones del procesamiento de ropa hospitalaria implica:",
+    "o": [
+      "Controlar el agua, los productos y la maquinaria.",
+      "Controlar la maquinaria, la carga de lavadoras y el lavado.",
+      "La clasificación de la ropa, la carga de lavadoras, el lavado, el planchado, el plegado y el envasado correcto.",
+      "Controlar el agua, la maquinaria, los productos, la carga de lavadoras, el lavado y el planchado."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 235,
+    "q": "¿Qué características debe tener un local destinado a la instalación de una lavandería industrial?",
+    "o": [
+      "Fácil acceso desde la zona de recepción de ropa sucia al área de lavado.",
+      "Suelos antideslizantes, con la debida inclinación hacia los sumideros.",
+      "Los flujos de aire deben ir de la \"zona limpia\" a la \"zona sucia\".",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 236,
+    "q": "El vehículo que transporta la ropa:",
+    "o": [
+      "No podrá ser utilizado para otra actividad diferente al transporte de ropa hospitalaria.",
+      "Debe ser cerrado para transportar la ropa limpia y abierto para el transporte de la ropa sucia.",
+      "Puede transportar cualquier otro tipo de material siempre que se evite el cruzamiento con la ropa limpia.",
+      "Puede transportar cualquier otro tipo de material cuando se transporte solo la ropa sucia."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 237,
+    "q": "Para la recogida y transporte de la ropa se utiliza un sistema FIFO \"First In, First Out\", esto quiere decir que:",
+    "o": [
+      "La primera ropa en entrar es la primera en procesarse.",
+      "El objetivo de este sistema es dar salida a la ropa que más tarde entra.",
+      "A y B son correctas.",
+      "La primera ropa en salir es la última que entra."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 238,
+    "q": "La ropa sucia debe:",
+    "o": [
+      "Permanecer almacenada el menor tiempo posible.",
+      "Almacenarse hasta la desactivación de las bacterias que la contaminan.",
+      "Puede permanecer almacenada durante bastante tiempo, siempre que no se cruce con la limpia.",
+      "Nunca se podrá almacenar."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 239,
+    "q": "Es necesario que cuando se inicia el lavado de la ropa se encuentre exenta de suciedad, por lo que se precisa haber realizado una fase previa de:",
+    "o": [
+      "Aireación.",
+      "Prelavado con agua fría o tibia.",
+      "Pre-aclaración.",
+      "Suavizado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 240,
+    "q": "El uso y utilización del saco recuperable (tela) presenta las siguientes ventajas sobre la bolsa de plástico:",
+    "o": [
+      "Menor elasticidad.",
+      "Dificultad de manejo.",
+      "Mayor resistencia a la rotura.",
+      "Presenta el problema de destrucción."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 241,
+    "q": "Las tolvas de evacuación serán:",
+    "o": [
+      "Utilizadas para el transporte de ropa limpia.",
+      "De uso exclusivo para el transporte de ropa sucia.",
+      "Para el transporte de cualquier material necesario para préstamo entre plantas.",
+      "De uso exclusivo para los pacientes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 242,
+    "q": "La ropa contaminada deberá transportarse de forma diferenciada, debiendo existir un protocolo escrito sobre su tratamiento:",
+    "o": [
+      "No existe protocolo para el tratamiento de la ropa sucia.",
+      "Es correcto, pero no se utiliza.",
+      "Es suficiente con utilizar el sentido común.",
+      "Ninguna es correcta."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 243,
+    "q": "Al hacer las camas y antes de trasladar la ropa, directamente a la bolsa o saco del carro contenedor, esta debe plegarse cuidadosamente desde:",
+    "o": [
+      "Las esquinas hasta el centro.",
+      "Desde el centro hasta las esquinas.",
+      "Se empieza a doblar desde la zona de los pies hasta el cabecero de la cama.",
+      "Desde la cabecera de la cama hasta la zona de los pies."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 244,
+    "q": "¿Para qué prendas se utiliza el planchado por difusión a vapor?",
+    "o": [
+      "Para fundas de almohada.",
+      "Para las toallas.",
+      "Para cortinas y estores.",
+      "Para los pijamas de los enfermos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 245,
+    "q": "¿A qué proceso de planchado se someten las toallas?",
+    "o": [
+      "No se planchan.",
+      "Túnel de secado.",
+      "Maniquí.",
+      "Calandra."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 246,
+    "q": "¿Qué sistema se utiliza en un \"tren de planchado\"?",
+    "o": [
+      "Sistema continuo/discontinuo.",
+      "Sistema discontinuo.",
+      "Sistema continuo.",
+      "Sistema central."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 247,
+    "q": "Las plegadoras o dobladoras:",
+    "o": [
+      "Sirven para doblar ropa manual.",
+      "Se pueden acoplar a la calandra para doblar ropa de línea sin manipulación.",
+      "Tienen función de empaquetar la ropa.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 248,
+    "q": "La calandra realiza el planchado:",
+    "o": [
+      "Mientras la tela pasa por la plancha y el rodillo la presiona.",
+      "Mientras salen fuertes chorros de aire fresco y pasa la tela.",
+      "Mientras la sábana pasa por la plancha y se conectan fuertes ventiladores laterales.",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 249,
+    "q": "¿Cuál de estas tareas se desarrolla en el área de secado y planchado?",
+    "o": [
+      "Pesado de la ropa empaquetada.",
+      "Pesado de la ropa que se recepciona.",
+      "Recepción de la ropa planchada.",
+      "Plegado de las prendas que han sido planchadas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 250,
+    "q": "El proceso de plancha en calandra, ayuda:",
+    "o": [
+      "A centrifugar la ropa para retirar el agua que queda.",
+      "Al secado total de las prendas.",
+      "A descontaminar la ropa.",
+      "Al secado parcial de las prendas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 251,
+    "q": "¿Cómo se clasifica la ropa?",
+    "o": [
+      "Se harán lotes de ropa que deben contener prendas de características similares.",
+      "Se harán lotes de ropa de algodón y acrílicos.",
+      "Se harán lotes de ropa según el peso de cada prenda, independientemente del tipo de ropa.",
+      "Solo se harán lotes de ropa con los uniformes del personal separados por categorías."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 252,
+    "q": "¿A qué temperatura mínima estarán las calandras?",
+    "o": [
+      "A 40-60°C.",
+      "A 100-120°C.",
+      "A 70-90°C.",
+      "A 160-180°C."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 253,
+    "q": "¿A qué proceso de planchado se someten las toallas?",
+    "o": [
+      "Calandra.",
+      "Maniquí.",
+      "Túnel de secado.",
+      "No se planchan."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 254,
+    "q": "¿Para qué prendas se utiliza el planchado por difusión a vapor?",
+    "o": [
+      "Para los pijamas de los enfermos.",
+      "Para cortinas y estores.",
+      "Para las toallas.",
+      "Para fundas de almohada."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 255,
+    "q": "Cuando hay restos de detergente en una calandra, ¿que procedimiento se utiliza para limpiarla?",
+    "o": [
+      "Se pasa una sábana húmeda.",
+      "Se raspan los rulos con una espátula.",
+      "Se le pasa la manta limpiadora.",
+      "Se frotan los rulos con agua."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 256,
+    "q": "El peso de la ropa tratada:",
+    "o": [
+      "Es menor que la ropa planchada.",
+      "Es igual que el de la ropa planchada.",
+      "Es mayor que el de la ropa planchada.",
+      "La ropa tratada no se pesa."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 257,
+    "q": "¿Cómo hay que tratar el acero ondulado de la calandra?",
+    "o": [
+      "No necesita tratamiento.",
+      "Hay que protegerlo con una capa de lanilla de acero.",
+      "Hay que limpiarlo y después encerarlo.",
+      "La calandra no tiene piezas de acero con forma de ondas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 258,
+    "q": "En una lavandería, los maniquíes se utilizan para:",
+    "o": [
+      "Planchar ropa de forma.",
+      "Diseñar uniformes.",
+      "Prueba de confección de ropa de forma.",
+      "Planchar entremetidas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 259,
+    "q": "¿Qué sistema se debe emplear para planchar ropa de línea?",
+    "o": [
+      "Prensa.",
+      "Calandra.",
+      "Secadora de percha.",
+      "Maniquíes para planchado manual."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 260,
+    "q": "¿Qué es una calandra?",
+    "o": [
+      "Un sistema de planchado para ropa lisa.",
+      "Un sistema de planchado para ropa de forma.",
+      "Un contenedor para ropa sucia.",
+      "Un tren de lavado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 261,
+    "q": "¿Cómo se denomina el equipo auxiliar que sirve para agilizar la introducción de ropa en la calandra?",
+    "o": [
+      "Apilador.",
+      "Empaquetadora.",
+      "Introductora.",
+      "Plegadora."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 262,
+    "q": "Una empaquetadora es:",
+    "o": [
+      "Una máquina de planchado de ropa de forma.",
+      "Una máquina donde se empaqueta la ropa con plástico.",
+      "Una máquina de lavado de ropa.",
+      "Una máquina de hacer paquetes con papel maché."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 263,
+    "q": "La calandra realiza el planchado:",
+    "o": [
+      "Mientras la tela pasa por la plancha y el rodillo la presiona.",
+      "Mientras pasan fuertes chorros de aire fresco y pasa la tela.",
+      "Mientras la sábana pasa por la plancha y se conectan fuertes ventiladores laterales.",
+      "La calandra es solo para el planchado de ropa de forma."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 264,
+    "q": "El planchado por difusión a vapor se utiliza en:",
+    "o": [
+      "Tejidos resistentes con formación de rayas.",
+      "Tejidos poco delicados.",
+      "Tejidos muy delicados que no precisan de pliegues.",
+      "Tejidos de algodón y lino."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 265,
+    "q": "¿Cuál de las siguientes tareas se realiza en el área de secado y planchado?",
+    "o": [
+      "Carga de lavadoras.",
+      "Clasificación de la ropa según el grado de suciedad.",
+      "Plegado de prendas.",
+      "Pesaje de ropa."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 266,
+    "q": "¿Cuál de las siguientes tareas no se realiza en la sección de empaquetado y distribución?",
+    "o": [
+      "Empaquetado y embalado de prendas.",
+      "Control del buen estado de las prendas.",
+      "Colocación en carros para su traslado.",
+      "Pesaje de la ropa que se recepciona."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 267,
+    "q": "¿Cómo se plancha la ropa de felpa?",
+    "o": [
+      "En calandra.",
+      "Manualmente.",
+      "No se plancha.",
+      "Dependerá del grado de limpieza de la prenda."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 268,
+    "q": "Para almacenar la ropa es conveniente que esta esté:",
+    "o": [
+      "Seca.",
+      "Limpia.",
+      "Planchada.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 269,
+    "q": "En la fase de secado de la ropa, ¿qué sistema puede utilizarse?",
+    "o": [
+      "Lavadora-secadora.",
+      "Secado en espacios abiertos.",
+      "Secadora independiente.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 270,
+    "q": "¿Qué prendas, al no plancharse, necesitan secarse estiradas para un buen acabado?",
+    "o": [
+      "Las prendas de nylon y otras como las toallas.",
+      "Las prendas de lana y otras como toallas.",
+      "Las prendas de lino.",
+      "Las colchas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 271,
+    "q": "Las planchas con rodillo se denominan también:",
+    "o": [
+      "Catanda.",
+      "Calanda.",
+      "Calandra.",
+      "Camandra."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 272,
+    "q": "El apilador es una máquina para:",
+    "o": [
+      "Hacer montones de ropa con la cantidad de prendas prefijada.",
+      "Para cargar la ropa en el camión.",
+      "Es un aparato para darle ventilación a las prendas.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 273,
+    "q": "El planchado por difusión a vapor se utiliza en:",
+    "o": [
+      "Sábanas.",
+      "Pijamas.",
+      "Cortinas.",
+      "Mantas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 274,
+    "q": "¿Cómo se plancha un tejido de lana?",
+    "o": [
+      "Del derecho.",
+      "Dando la vuelta a la prenda.",
+      "Colocando un paño seco encima de la zona sobre la que se va a planchar.",
+      "Nunca se debe planchar."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 275,
+    "q": "¿Qué puede dificultar el planchado de la ropa?",
+    "o": [
+      "Que este húmeda.",
+      "Que se haya utilizado suavizante tras el lavado.",
+      "Que la ropa este bien seca.",
+      "Ninguna es correcta."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 276,
+    "q": "¿Qué produce el efecto invernadero?",
+    "o": [
+      "El monóxido de carbono.",
+      "El dióxido de carbono.",
+      "Los gases clorofluorocarburo (CFC).",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 277,
+    "q": "Los contaminantes biológicos del agua pueden ser:",
+    "o": [
+      "Hongos y sales minerales.",
+      "Sólidos de origen natural.",
+      "Desechos inorgánicos.",
+      "Hongos, algas y bacterias."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 278,
+    "q": "La eutrofización del medio, tiene como consecuencias:",
+    "o": [
+      "La proliferación de algunas especies de algas y plantas.",
+      "Al morir las plantas y las algas irán cubriendo la superficie e impidiendo el paso de la luz.",
+      "Durante el proceso de descomposición aumenta el consumo de oxígeno.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 279,
+    "q": "En la fase de secado, los riesgos son:",
+    "o": [
+      "Riesgos ambientales, biológicos y ergonómicos.",
+      "Riesgos ambientales, eléctricos y ergonómicos.",
+      "Riesgos ambientales, físicos y ergonómicos.",
+      "Riesgos ergonómicos, químicos y de seguridad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 280,
+    "q": "¿Qué es el medio ambiente?",
+    "o": [
+      "Todo aquello que nos rodea y determina las condiciones en que ha de desarrollarse nuestra vida.",
+      "La mitad de la naturaleza.",
+      "Los seres vivos.",
+      "La parte de la naturaleza que está sin contaminar."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 281,
+    "q": "Un ecosistema es:",
+    "o": [
+      "Un lugar ecológico.",
+      "Un sistema económico que respeta el medio ambiente.",
+      "Un sistema natural de equilibrios que permite a una serie de seres vivos desarrollar su vida en un medio físico compartiendo los recursos.",
+      "Una forma de compartir los recursos de forma sostenible."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 282,
+    "q": "¿Qué consecuencias tiene la concentración de materia orgánica en el agua de los ríos?",
+    "o": [
+      "La eutrofización.",
+      "La proliferación de todas las especies animales.",
+      "El aumento de la biodiversidad.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 283,
+    "q": "¿Qué contenido contaminante lleva el agua procedente del lavado?",
+    "o": [
+      "Restos de suciedad.",
+      "Restos de productos.",
+      "Restos biológicos.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 284,
+    "q": "¿Qué efectos tienen sobre el agua los fosfatos que contienen los detergentes?",
+    "o": [
+      "Eutrofización de las aguas.",
+      "Contaminación atmosférica.",
+      "Contaminación lumínica.",
+      "Cambios de pH."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 285,
+    "q": "Los productos de limpieza en seco, ¿son contaminantes?",
+    "o": [
+      "Si, porque llevan disolventes.",
+      "No.",
+      "Si, porque llevan tensioactivos.",
+      "No, porque solo generan espuma."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 286,
+    "q": "¿Cómo se elimina la carga biológica del efluente?",
+    "o": [
+      "Con lejía.",
+      "Con agua oxigenada.",
+      "Con radiación ultravioleta.",
+      "Con filtros."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 287,
+    "q": "¿Por qué resulta contaminante el consumo energético de la lavandería?",
+    "o": [
+      "Por lo elevado que es.",
+      "Porque durante la generación de energía se producen contaminantes atmosféricos.",
+      "Por la contaminación lumínica.",
+      "Por la contaminación acústica."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 288,
+    "q": "¿Qué destino se dará a los lodos de la depuración?",
+    "o": [
+      "Reciclado.",
+      "Incineración.",
+      "Depósito en vertederos.",
+      "Reutilización."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 289,
+    "q": "La temperatura y humedad inadecuadas en una lavandería pueden constituir un riesgo:",
+    "o": [
+      "Biológico.",
+      "Ambiental.",
+      "De seguridad.",
+      "Ergonómico."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 290,
+    "q": "¿Dónde y cuándo se celebró la primera conferencia mundial sobre la problemática ambiental?",
+    "o": [
+      "París 1972.",
+      "Estocolmo 1972.",
+      "Madrid 1972.",
+      "Sevilla 1972."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 291,
+    "q": "En relación a la protección del medio ambiente, la fabricación y diseminación de estiércol son las principales fuentes de emisión de:",
+    "o": [
+      "Óxido nitroso (CH4).",
+      "Óxido de nitrógeno (NOx).",
+      "Dióxido de azufre (SO2).",
+      "Amoniaco (NH3)."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 292,
+    "q": "Al calentarse la tierra por la energía solar recibida:",
+    "o": [
+      "Emite radiación UX.",
+      "Emites rayos X.",
+      "Emite radiación infrarroja de longitud de onda más larga que la que recibe.",
+      "Emite radiaciones de onda corta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 293,
+    "q": "La ropa limpia es fuente de contaminación:",
+    "o": [
+      "No es fuente de contaminación si se manipula correctamente.",
+      "Biológica.",
+      "Química.",
+      "Microbiana."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 294,
+    "q": "La eutrofización del medio, tiene como consecuencias:",
+    "o": [
+      "Durante el proceso de descomposición aumenta el consumo de oxígeno.",
+      "Al morir las plantas y las algas irán cubriendo la superficie e impidiendo el paso de la luz.",
+      "La proliferación de algunas especies de algas y plantas.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 295,
+    "q": "En la fase de secado, los riesgos son:",
+    "o": [
+      "Ergonómicos, químicos y de seguridad.",
+      "Ambientales, físicos y ergonómicos.",
+      "Ambientales, eléctricos y ergonómicos.",
+      "Ambientales, biológicos y ergonómicos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 296,
+    "q": "¿Qué tratado estableció la obligación de integrar la protección medioambiental en todas las políticas sectoriales de la EU?",
+    "o": [
+      "Lisboa 2009.",
+      "Tokio 1971.",
+      "Ámsterdam 1999.",
+      "Maastricht 1993."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 297,
+    "q": "El principio de precaución en cuestión medioambiental de la UE es:",
+    "o": [
+      "Herramienta de gestión de riesgo medioambiental.",
+      "Herramienta de gestión de beneficio medioambiental.",
+      "Estrategia para el desarrollo sostenible.",
+      "Estrategia para el beneficio sostenible."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 298,
+    "q": "La Agenda 2030, para el desarrollo sostenible que adopto la asamblea general de las Naciones Unidas, fue en el año:",
+    "o": [
+      "2015.",
+      "2016.",
+      "2023.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 299,
+    "q": "El papel del parlamento europeo en materia de medio ambiente es:",
+    "o": [
+      "Ratificar el acuerdo de Paris.",
+      "Contabilidad del uso de la tierra.",
+      "Reforma del régimen de comercio de derechos de emisión (RCDE).",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 300,
+    "q": "El pacto verde europeo persigue:",
+    "o": [
+      "Reducción de gases de efecto invernadero para 2030.",
+      "Neutralidad climática para 2050.",
+      "Reducir la contaminación a cero, incluida la del aire, el agua y el suelo.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  }
+]

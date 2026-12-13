@@ -1,0 +1,3302 @@
+[
+  {
+    "numero": 1,
+    "q": "¿Cuál es la Ley de Prevención de Riesgos Laborales?",
+    "o": [
+      "Ley 31/1995, de 6 de noviembre.",
+      "Ley 13/1995, de 8 de noviembre.",
+      "Ley 31/1995, de 8 de noviembre.",
+      "Ley 31/1996, de 6 noviembre."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 2,
+    "q": "¿Qué artículo de la Constitución Española configura el soporte básico en que se asienta la Ley de Prevención de Riesgos Laborales?",
+    "o": [
+      "Artículo 40.2.",
+      "Artículo 43.1.",
+      "Artículo 42.1.",
+      "Artículo 41.2."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 3,
+    "q": "En relación al artículo 40.2 de la Constitución Española, señala la afirmación correcta:",
+    "o": [
+      "Encomienda a los poderes públicos velar por la seguridad e higiene en el trabajo.",
+      "Este mandato conlleva la necesidad de desarrollar una política de protección de la salud de los trabajadores.",
+      "Encuentra en la Ley de Prevención de Riesgos Laborales su pilar fundamental.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 4,
+    "q": "Señala cuál es una de las principales novedades de la Ley 31/1995 de Prevención de Riesgos Laborales:",
+    "o": [
+      "Solamente posee carácter de legislación laboral.",
+      "Se aplicará también en el ámbito de las Administraciones públicas.",
+      "No constituye norma básica del régimen estatutario de los funcionarios públicos.",
+      "Solamente se aplicará en el ámbito de las Administraciones privadas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 5,
+    "q": "Señala qué capítulo de la Ley 31/1995 de Prevención de Riesgos Laborales regula el conjunto de derechos y obligaciones:",
+    "o": [
+      "Capítulo I.",
+      "Capítulo V.",
+      "Capítulo III.",
+      "Capítulo II."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 6,
+    "q": "Señala qué capítulo de la Ley 31/1995 de Prevención de Riesgos Laborales regula los derechos de consulta y participación de los trabajadores:",
+    "o": [
+      "Capítulo V.",
+      "Capítulo I.",
+      "Capítulo II.",
+      "Capítulo IV."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 7,
+    "q": "En relación a los derechos de consulta y participación de los trabajadores, según la Ley 31/1995 de Prevención de Riesgos Laborales, señala la respuesta INCORRECTA:",
+    "o": [
+      "La Ley atribuye a los Delegados de Prevención el ejercicio de las funciones especializadas en materia de prevención de riesgos en el trabajo.",
+      "Dichos derechos tienen que ver con las cuestiones que afectan a la seguridad y salud en el trabajo.",
+      "Junto a ello, el Comité de Seguridad y Salud, se configura como el órgano de encuentro entre representantes y empresario.",
+      "Todas son incorrectas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 8,
+    "q": "Señale qué artículos comprenden el Capítulo III de Derechos y Obligaciones de la Ley 31/1995 de Prevención de Riesgos Laborales:",
+    "o": [
+      "Del artículo 14 al artículo 29.",
+      "Del artículo 13 al artículo 29.",
+      "Del artículo 14 al artículo 28.",
+      "Del artículo 31 al artículo 40."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 9,
+    "q": "Señale qué artículos comprenden el Capítulo V de derechos de consulta y participación de los trabajadores de la Ley 31/1995 de Prevención de Riesgos Laborales:",
+    "o": [
+      "Del artículo 14 al artículo 29.",
+      "Del artículo 13 al artículo 29.",
+      "Del artículo 31 al artículo 40.",
+      "Del artículo 33 al artículo 40."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 10,
+    "q": "En relación con el artículo 14. Derecho a la protección frente a los riesgos laborales, de la Ley 31/1995 de Prevención de Riesgos Laborales. Señale la opción INCORRECTA:",
+    "o": [
+      "Los trabajadores tienen derecho a una protección eficaz en materia de seguridad y salud en el trabajo.",
+      "En cumplimiento del deber de protección, el empresario deberá garantizar la seguridad y la salud de los trabajadores a su servicio en todos los aspectos relacionados con el trabajo.",
+      "El coste de las medidas relativas a la seguridad y la salud en el trabajo deberá recaer sobre los trabajadores en algunos supuestos.",
+      "El empresario deberá cumplir las obligaciones establecidas en la normativa sobre prevención de riesgos laborales."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 11,
+    "q": "Artículo 26. Protección de la maternidad, de la Ley 31/1995 de Prevención de Riesgos Laborales. Señale la opción INCORRECTA:",
+    "o": [
+      "La evaluación de los riesgos deberá comprender la determinación de la naturaleza, el grado y la duración de la exposición de las trabajadoras en situación de embarazo o parto reciente a agentes, procedimientos o condiciones de trabajo que puedan influir negativamente.",
+      "Cuando la adaptación de las condiciones o del tiempo de trabajo no resultase posible o, a pesar de tal adaptación, las condiciones de un puesto de trabajo pudieran influir negativamente, ésta deberá desempeñar un puesto de trabajo o función diferente y compatible con su estado.",
+      "Si dicho cambio de puesto no resultara técnica u objetivamente posible, podrá declararse el paso de la trabajadora afectada a la situación de suspensión definitiva del contrato por riesgo durante el embarazo.",
+      "Las trabajadoras embarazadas tendrán derecho a ausentarse del trabajo, con derecho a remuneración, para la realización de exámenes prenatales y técnicas de preparación al parto, previo aviso."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 12,
+    "q": "Artículo 29. Obligaciones de los trabajadores en materia de prevención de riesgos, de la Ley 31/1995 de Prevención de Riesgos Laborales. Señale la opción CORRECTA:",
+    "o": [
+      "Los trabajadores deberán utilizar correctamente los medios y equipos de protección facilitados por el empresario, de acuerdo con las instrucciones recibidas de éste.",
+      "Los trabajadores deberán cooperar con el empresario para que éste pueda garantizar unas condiciones de trabajo que sean seguras y no entrañen riesgos para la seguridad y la salud de los trabajadores.",
+      "El incumplimiento por los trabajadores de las obligaciones en materia de prevención de riesgos a que se refieren los apartados anteriores tendrá la consideración de incumplimiento laboral.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 13,
+    "q": "Artículo 33. Consulta de los trabajadores, de la Ley 31/1995 de Prevención de Riesgos Laborales. El empresario deberá consultar a los trabajadores, con la debida antelación, la adopción de las decisiones relativas a: Señale la opción CORRECTA:",
+    "o": [
+      "La designación de los trabajadores encargados de las medidas de emergencia.",
+      "El proyecto y la organización de la formación en materia de promoción de riesgos.",
+      "La planificación y la organización del trabajo en la empresa y la introducción de nuevas tecnologías, en todo lo relacionado con las consecuencias que éstas pudieran tener en la comodidad de los trabajadores y el empresario.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 14,
+    "q": "Los equipos de Atención Primaria de Salud:",
+    "o": [
+      "Son un grupo de profesionales que realizan diversas funciones, con una metodología compartida y dirigida a un objetivo común.",
+      "Tienen como objetivo principal la atención de los enfermos desde una perspectiva multidisciplinar y comunitaria.",
+      "También tienen en cuenta aspectos sociales, económicos y culturales.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 15,
+    "q": "¿Qué artículo hace referencia a los Delegados de Prevención en la Ley 31/1995 de Prevención de Riesgos Laborales?",
+    "o": [
+      "Artículo 36.",
+      "Artículo 35.",
+      "Artículo 39.",
+      "Artículo 37."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 16,
+    "q": "¿Qué escalas se pueden utilizar para valorar el grado de independencia/dependencia en las AVD Básicas?",
+    "o": [
+      "Escalas de Lawton y Brody.",
+      "Escalas de Katz y Barthel.",
+      "Escala Philadelphia Geriatic Centre.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 17,
+    "q": "Son funciones del Auxiliar de Enfermería en un Hospital;",
+    "o": [
+      "Acogida y orientación de los enfermos.",
+      "Auxiliar directamente al médico en las consultas externas.",
+      "Administración de medicamentos por vía parenteral.",
+      "Aplicación de tratamientos curativos de carácter no medicamentoso."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 18,
+    "q": "La estructura funcional en la que se van a desarrollar las actividades propias de la Atención Primaria es:",
+    "o": [
+      "La zona básica de Salud.",
+      "El área de Salud.",
+      "El Centro de Salud.",
+      "Todas las anteriores son ciertas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 19,
+    "q": "Son necesidades en la Pirámide de Maslow...",
+    "o": [
+      "Necesidades fisiológicas.",
+      "Necesidades de seguridad.",
+      "Necesidades sociales.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 20,
+    "q": "La prevención secundaria tiene como objetivo.",
+    "o": [
+      "Conseguir que cuando la enfermedad o su secuela no puedan ser eliminadas completamente, causen el mínimo de incapacidad.",
+      "Evitar los problemas de salud antes de que ocurran.",
+      "Potenciar el nivel de salud de toda la población en su vida cotidiana.",
+      "Diagnosticar y tratar de forma precoz para limitar el desarrollo de la dolencia y reducir el riesgo de recurrencia y secuelas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 21,
+    "q": "En el Modelo de enfermería de Dorothea Orem, de los siguientes sistemas ¿Cuál pertenecería a su Sistema de Enfermería?",
+    "o": [
+      "Sistemas de Enfermería parcialmente compensadores.",
+      "Sistema de enfermería totalmente descompensador.",
+      "Sistema de enfermería parcialmente descompensador.",
+      "Sistema de enfermería de apoyo laboral."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 22,
+    "q": "Como norma general, La Zona Básica de Salud abarcará a una población comprendida entre:",
+    "o": [
+      "Los 2.000 y los 15.000 habitantes.",
+      "Los 3.000 y los 20.000 habitantes.",
+      "Los 5.000 y los 25.000 habitantes.",
+      "Los 10.000 y los 30.000 habitantes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 23,
+    "q": "Según la descripción del modelo de Dorothea Orem, presenta su Teoría de enfermería del déficit de autocuidado como una teoría general basándose en otras teorías relacionadas. ¿Cuáles son? Señala la correcta.",
+    "o": [
+      "Teoría del auto cuidado.",
+      "Teoría del déficit del autocuidado.",
+      "Teoría de sistemas de enfermería.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 24,
+    "q": "¿De quién depende funcionalmente el Equipo de Atención Primaria?",
+    "o": [
+      "De un Coordinador Médico.",
+      "Del director Médico del Centro Sanitario.",
+      "Del Jefe Sanitario de la Zona.",
+      "Del Director Técnico del Distrito Sanitario."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 25,
+    "q": "¿Cuál de los siguientes enunciados es un objetivo de la Atención Primaria de Salud?",
+    "o": [
+      "Nuevos servicios.",
+      "Educación Sanitaria de la población.",
+      "Nuevos centros de Atención Primaria.",
+      "Rehabilitación."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 26,
+    "q": "En la prevención de la carie dental, la información a la población escolar sobre la higiene bucal será una actuación de:",
+    "o": [
+      "Prevención Primaria.",
+      "Prevención secundaria.",
+      "Prevención terciaria.",
+      "Prevención cuaternaria."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 27,
+    "q": "La falta de higiene en el paciente puede provocar:",
+    "o": [
+      "Suciedad en el cuerpo.",
+      "Infecciones.",
+      "Enfermedad.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 28,
+    "q": "Para hacer el baño en cama el Auxiliar de Enfermería debe:",
+    "o": [
+      "Lavarse las manos previamente.",
+      "El aseo se realiza en todo el cuerpo al mismo tiempo.",
+      "No se retira la colcha.",
+      "No se tapa al enfermo."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 29,
+    "q": "En el recién nacido, una vez se desprenda el cordón umbilical. Señala la correcta:",
+    "o": [
+      "El baño se podrá realizar cada 2 días.",
+      "El baño será diario, sumergiendo al niño en agua a 37ºC.",
+      "La duración del baño será de 2 minutos como máximo.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 30,
+    "q": "Dentro del material necesario para la higiene bucal en el enfermo consciente, se encuentra:",
+    "o": [
+      "Cepillo y seda dental.",
+      "Solución antiséptica.",
+      "Batea.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 31,
+    "q": "La posición de Fowler es cuando:",
+    "o": [
+      "El paciente está semisentado formando un ángulo de 45º, las piernas ligeramente flexionadas y los pies en flexión dorsal.",
+      "Se acerca al paciente al lateral de la cama en Decúbito supino, de forma que la cabeza quede colgando fuera de la cama y los brazos extendidos a lo largo del cuerpo.",
+      "Se coloca el paciente en el centro de la cama, con los brazos extendidos a lo largo del cuerpo.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 32,
+    "q": "Artículo 34. Derechos de participación y representación de, de la Ley 31/1995 de Prevención de Riesgos Laborales. Señale la opción CORRECTA:",
+    "o": [
+      "Los trabajadores tienen derecho a participar en la empresa en las cuestiones relacionadas con la prevención de riesgos en el trabajo.",
+      "En las empresas o centros de trabajo que cuenten con seis o más trabajadores, la participación de éstos se canalizará a través de sus representantes y de la representación especializada que se regula en este capítulo.",
+      "A los Comités de Empresa, a los Delegados de Personal y a los representantes sindicales les corresponde la defensa de los intereses de los trabajadores en materia de prevención de riesgos en el trabajo.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 33,
+    "q": "Una finalidad general de la higiene y aseo del paciente es:",
+    "o": [
+      "Para la higiene en la parte posterior de su cuerpo se les debe colocar en prono.",
+      "Estimular la circulación sanguínea.",
+      "La temperatura adecuada del agua para el baño debe ser entre 33-35ºC.",
+      "En los pacientes tetrapléjicos, la higiene la realizan los familiares."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 34,
+    "q": "En el aseo de los pies:",
+    "o": [
+      "Las uñas se recortan después del lavado.",
+      "Se debe realizar con un máximo de 4 personas.",
+      "Se debe hacer días alternos.",
+      "Colocar al paciente de lateral."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 35,
+    "q": "La pieza de lencería que se puede utilizar para desplazar al paciente en la cama ¿se llama?:",
+    "o": [
+      "Sábana encimera.",
+      "Cubrecolchón.",
+      "Entremetida.",
+      "Sábana bajera."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 36,
+    "q": "En el Recién Nacido. Señala la correcta:",
+    "o": [
+      "El baño de inmersión no se hace hasta que no se desprenda el cordón umbilical.",
+      "El jabón ha de ser de pH alcalino.",
+      "La temperatura del agua durante el baño debería ser de 33ºC.",
+      "Limpiarle al niño, los oídos y las fosas nasales con agua oxigenada."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 37,
+    "q": "Respecto a la higiene del cordón umbilical:",
+    "o": [
+      "Aproximadamente se desprende a la semana o 10 días de vida.",
+      "Se debe mantener limpio y seco en todo momento.",
+      "Se debe lavar las manos antes de su cuidado.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 38,
+    "q": "En lo que respecta a la higiene del paciente inconsciente, el material necesario es:",
+    "o": [
+      "Depresor lingual.",
+      "Riñonera.",
+      "Pinzas de Kocher.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 39,
+    "q": "En la higiene del paciente con politraumatismo y fracturas:",
+    "o": [
+      "Realizar la higiene sin perder la alineación de las fracturas.",
+      "En pacientes tetrapléjicos no se les debe girar en decúbito lateral, sino levantarlos en bloque para la higiene posterior.",
+      "La férula en la que se apoya el miembro fraccionado no se retirará.",
+      "Todas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 40,
+    "q": "El colchón alternating se utiliza:",
+    "o": [
+      "Para prevenir las úlceras de presión.",
+      "En pacientes fracturados.",
+      "Para enfermos pulmonares.",
+      "Para enfermos renales."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 41,
+    "q": "¿Cómo se denomina el marco que posee la cama ortopédica de Judet cuya finalidad es la de sujetar las poleas?",
+    "o": [
+      "Marco electrocircular.",
+      "Marco de balkan.",
+      "Marco de Judet.",
+      "Marco de Stroms."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 42,
+    "q": "La cama más indicada para politraumatizados se denomina:",
+    "o": [
+      "Ortopédica.",
+      "Electrocircular.",
+      "De levitación.",
+      "Roto-test."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 43,
+    "q": "El abdomen se divide en 9 cuadrantes. ¿Cómo se llama el cuadrante medio central?",
+    "o": [
+      "Hipocondrio.",
+      "Vacío renal.",
+      "Región iliaca derecha.",
+      "Zona periumbilical."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 44,
+    "q": "El movimiento que implica un alejamiento del plano medio se denomina:",
+    "o": [
+      "Abducción.",
+      "Aducción.",
+      "Inversión.",
+      "Circunducción."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 45,
+    "q": "La temperatura ambiental recomendada para la unidad del paciente es, en grados centígrados:",
+    "o": [
+      "30-32 grados.",
+      "26-27 grados.",
+      "20-22 grados.",
+      "18-20 grados."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 46,
+    "q": "Para levantar a un paciente de 55kg tras un largo periodo de tiempo en la cama, y sentarlo en un sillón, ¿Qué indican los procedimientos como actuación recomendable?",
+    "o": [
+      "Utilizar la grúa.",
+      "Levantarlo en bandeja entre 4 personas.",
+      "Sentarle en el lateral de la cama e inmediatamente colocarlo en el sillón para que no se caiga.",
+      "Sentarle en el borde de la cama con sus piernas entre las nuestras y asegurarse de que no se marea antes de moverlo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 47,
+    "q": "La posición intermedia entre el decúbito prono y el decúbito lateral se denomina:",
+    "o": [
+      "Posición de Roser.",
+      "Fowler.",
+      "Decúbito supino.",
+      "SIMS."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 48,
+    "q": "Una de las características de la cama hospitalaria es:",
+    "o": [
+      "Dimensiones Estándar ancho: 110cm.",
+      "Colocada perfectamente debajo de una ventana.",
+      "Los colchones son generalmente duros.",
+      "Accesible por sus 4 lados."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 49,
+    "q": "Señale la opción incorrecta en la técnica para hacer la cama ocupada.",
+    "o": [
+      "Siempre que sea posible, se debe realizar entre 2 personas.",
+      "Se debe preservar la intimidad del paciente en todo momento.",
+      "Debemos favorecer las corrientes de aire durante la técnica.",
+      "Preferiblemente se debe hacer con la cama en horizontal."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 50,
+    "q": "Las indicaciones más frecuentes para el uso de drenajes son: Señale la incorrecta.",
+    "o": [
+      "Grandes quemados.",
+      "Abscesos.",
+      "Lesiones traumáticas.",
+      "Tras una cirugía de gran resección."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 51,
+    "q": "Son complicaciones de un drenaje obstruido...",
+    "o": [
+      "Molestias y dolor, infecciones, inflamación de la zona.",
+      "Infecciones, líquidos, seroso, úlceras de presión.",
+      "Líquido seroso, existencia de punto de sutura.",
+      "Ausencia de líquido, desgarros."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 52,
+    "q": "Señale la opción incorrecta:",
+    "o": [
+      "La posición Mahometana también se conoce como Genupectoral.",
+      "La posición de Sims también se conoce como posición de seguridad.",
+      "En la posición trendelenburg los pies están más cerca del suelo que de la cabeza.",
+      "La posición de litotomía es la más utilizada para dar a luz."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 53,
+    "q": "A la hora de preparar al paciente para una exploración médica, tendremos en cuenta los siguientes aspectos excepto:",
+    "o": [
+      "Cuidar la temperatura ambiente de la habitación donde se lleva a cabo.",
+      "Informar previamente al paciente de que no se debe orinar horas antes de la exploración.",
+      "Medir las constantes vitales antes de la exploración.",
+      "Cubrir su cuerpo con una sábana."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 54,
+    "q": "Para la medición de la capacidad respiratoria de los pulmones, se utiliza:",
+    "o": [
+      "Tensiómetro.",
+      "Ecografía.",
+      "PH-metría.",
+      "Espirometría simple."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 55,
+    "q": "Las exploraciones radiológicas con contraste de la vejiga urinaria, se denominan:",
+    "o": [
+      "Urinocultivo.",
+      "Cistografía retrógrada.",
+      "Tomografía axial computarizada.",
+      "Gammagrafía."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 56,
+    "q": "Dentro de las necesidades básicas están:",
+    "o": [
+      "Comer y beber adecuadamente.",
+      "Dormir y descansar.",
+      "Participar en actividades recreativas.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 57,
+    "q": "¿Cuál de los siguientes síntomas constituye una complicación post operatoria de la raquianestesia?:",
+    "o": [
+      "Pirosis.",
+      "Ingurgitación.",
+      "Reflujo gastroesofágico.",
+      "Cefaleas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 58,
+    "q": "¿A qué temperatura debe estar el agua para la limpieza del instrumental quirúrgico?:",
+    "o": [
+      "40-50 grados.",
+      "30-40 grados.",
+      "20-30 grados.",
+      "10-30 grados."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 59,
+    "q": "La fase que antecede a la intervención y comienza con la preparación del paciente se denomina:",
+    "o": [
+      "Preoperatorio.",
+      "Transoperatorio u operatorio.",
+      "Postoperatorio.",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 60,
+    "q": "Señale la respuesta correcta. La técnica de rasurado:",
+    "o": [
+      "Sólo se realiza en mujeres.",
+      "Es imprescindible para los pacientes a los que se va a realizar una gastroscopia.",
+      "Es muy importante para evitar el riesgo de infección en una herida quirúrgica.",
+      "Se realiza días antes de la intervención."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 61,
+    "q": "Con respecto a los cuidados preoperatorios del paciente, señale la incorrecta:",
+    "o": [
+      "Administrar enema, generalmente antes de las cirugías digestivas.",
+      "Se debe realizar higiene corporal completa.",
+      "Se realizan en la sala de despertar.",
+      "Los Técnicos Auxiliares de Enfermería ayudarán al enfermo a que se encuentre tranquilo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 62,
+    "q": "¿Las pinzas que sujetan los campos estériles que cubren al paciente entre sí, limitando la zona o campo operatorio son?:",
+    "o": [
+      "Pinzas de Kelly.",
+      "Mosquito.",
+      "Pinzas de talla o campo.",
+      "Pinzas de Mayo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 63,
+    "q": "La desinfección química no se realiza mediante:",
+    "o": [
+      "Inmersión.",
+      "Pulverización.",
+      "Radiación.",
+      "Vaporización."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 64,
+    "q": "Para la desinfección de piel y mucosas no está indicado el uso de:",
+    "o": [
+      "La clorhexidina.",
+      "Aldehídos.",
+      "Compuestos yodados.",
+      "Alcohol etílico al 70%."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 65,
+    "q": "Son condiciones de un buen desinfectante:",
+    "o": [
+      "Baja actividad residual, económico, inodoro.",
+      "Amplio espectro, olor penetrante, económico.",
+      "Amplio espectro, acción inmediata, inodoro.",
+      "Acción inmediata y baja actividad residual."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 66,
+    "q": "¿Qué capa de la pared del corazón lo envuelve externamente?",
+    "o": [
+      "Pericardio.",
+      "Endocardio.",
+      "Miocardio.",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 67,
+    "q": "¿Cuál de las siguientes NO es un material necesario para medir la TA?:",
+    "o": [
+      "Silla.",
+      "Fonendoscopio.",
+      "Termómetro",
+      "Esfigmomanómetro."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 68,
+    "q": "Valores entre 37,1 ºC-37,9ºC se considera:",
+    "o": [
+      "Hipotermia.",
+      "Febrícula o décimas de fiebre.",
+      "Hipertermia.",
+      "Temperatura normal."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 69,
+    "q": "El control de la temperatura se produce en:",
+    "o": [
+      "El bulbo raquídeo.",
+      "El hipotálamo.",
+      "Sistema nervioso periférico.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 70,
+    "q": "Las pérdidas de líquidos se realizan a través de:",
+    "o": [
+      "Orina y heces.",
+      "Vía respiratoria.",
+      "Piel (sudor y transpiración).",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 71,
+    "q": "La gráfica de hospitalización es un documento:",
+    "o": [
+      "Que permite recoger datos del paciente, medición de sus constantes y parámetros como la glucemia.",
+      "Del servicio de admisión.",
+      "Se mantiene guardada en el archivo cuando el paciente está hospitalizado.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 72,
+    "q": "Llamamos constantes vitales a:",
+    "o": [
+      "Temperatura, respiración, pulso, tensión arterial y presión venosa central.",
+      "Temperatura, respiración, tensión arterial, pulso, estado emocional y diuresis.",
+      "Pulso, tensión arterial, respiración y diuresis.",
+      "Temperatura, respiración y estado emocional."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 73,
+    "q": "Características de las venas. Señale la incorrecta:",
+    "o": [
+      "Devuelven la sangre al corazón procedente de los tejidos.",
+      "Conducen sangre venosa, pobre en O2 y rica en CO2.",
+      "Son los vasos sanguíneos de menos calibre.",
+      "Sus vasos de menor calibre se denominan vénulas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 74,
+    "q": "Con respecto a las frecuencias del pulso.",
+    "o": [
+      "Se considera bradicardia o frecuencias<100lpm.",
+      "Se considera taquicardia a frecuencias>40lpm.",
+      "Frecuencia normal 60-80lpm.",
+      "Frecuencia normal 40-55lpm."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 75,
+    "q": "El aporte de líquidos al organismo no se produce a través:",
+    "o": [
+      "Los alimentos.",
+      "Las bebidas.",
+      "La transpiración.",
+      "Producción endógena de agua."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 76,
+    "q": "Son factores que afectan al equilibrio de líquidos y electrólitos.",
+    "o": [
+      "Ingestión insuficiente.",
+      "Edad.",
+      "Estrés.",
+      "Todas son ciertas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 77,
+    "q": "No se considera una patología de los vasos sanguíneos:",
+    "o": [
+      "Trombosis.",
+      "Aneurisma.",
+      "Pericarditis.",
+      "Arteriosclerosis"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 78,
+    "q": "¿Cuál de los siguientes datos NO se considera factor influyente en la temperatura corporal?",
+    "o": [
+      "Frecuencia cardiaca.",
+      "Hora del día.",
+      "Influencia hormonal.",
+      "Edad."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 79,
+    "q": "Aspectos a revisar en el examen físico del sistema respiratorio son:",
+    "o": [
+      "Ruidos respiratorios.",
+      "Cianosis.",
+      "Tos, disnea.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 80,
+    "q": "Respecto a la entrevista como método de obtención de datos, señala la correcta:",
+    "o": [
+      "Es el método más importante para la obtención de datos, y complementa a la observación.",
+      "Consiste en una conversación, previamente planificada entre el enfermero y el paciente.",
+      "Es un procedimiento estructurado en tres etapas",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 81,
+    "q": "Al engrosamiento patológico de las uñas, sobre todo en el del primer dedo del pie se denomina:",
+    "o": [
+      "Onicomicosis.",
+      "Onicocriptosis.",
+      "Onicogrifosis.",
+      "Onicolisis."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 82,
+    "q": "El espacio entre la piel y la uña se denomina:",
+    "o": [
+      "Lúnula.",
+      "Cutícula.",
+      "Lecho ungueal.",
+      "Lámina ungueal."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 83,
+    "q": "En el grado IV del coma:",
+    "o": [
+      "Hay ausencia absoluta de respuesta.",
+      "No hay respiración espontánea.",
+      "El paciente tiene postura flácida con total ausencia de respuesta.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 84,
+    "q": "Son fuentes de recogida de datos:",
+    "o": [
+      "El propio individuo.",
+      "Familia del paciente.",
+      "Historia clínica.",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 85,
+    "q": "La sarna:",
+    "o": [
+      "Es conocida también como escabiosis.",
+      "Se debe a un ácaro.",
+      "Afecta sobre todo a la epidermis.",
+      "Todas son correctas"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 86,
+    "q": "No son signos objetivos en la toma de datos al paciente.",
+    "o": [
+      "Las sensaciones del paciente.",
+      "Diuresis.",
+      "Temperatura.",
+      "Pústula."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 87,
+    "q": "¿Cuál de las siguientes lesiones de la piel NO se considera una lesión primaria?",
+    "o": [
+      "Ampolla.",
+      "Mácula.",
+      "Cicatriz",
+      "Pústula."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 88,
+    "q": "¿Cuál de los siguientes términos no implica una frecuencia respiratoria alterada?",
+    "o": [
+      "Disnea.",
+      "Apnea.",
+      "Eupnea.",
+      "Taquipnea."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 89,
+    "q": "En el examen dinámico del tórax, se valorará:",
+    "o": [
+      "El tipo de respiración.",
+      "La frecuencia respiratoria.",
+      "El ritmo respiratorio.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 90,
+    "q": "Con respecto al pelo, señale la incorrecta:",
+    "o": [
+      "Está formado por el tallo y la raíz.",
+      "Consta de 3 capas: Médula, corteza y cutícula.",
+      "Las células de queratina del pelo determinan el color del mismo",
+      "La raíz del pelo se encuentra en el folículo piloso."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 91,
+    "q": "En cuanto a las técnicas básicas para entrevistar, es cierto que:",
+    "o": [
+      "Reducir barreras es una técnica no verbal.",
+      "La clasificación es una técnica no verbal.",
+      "La escucha es una técnica verbal.",
+      "El uso de preguntas abiertas es una técnica no verbal."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 92,
+    "q": "¿Cuál es la cantidad de orina (diuresis) normal por 24/h emitida por un individuo de unos 75/kg de peso en condiciones normales?",
+    "o": [
+      "De 1.500 a 2.000cc",
+      "De 800 a 1.450cc",
+      "De 1.200 a 1.500cc",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 93,
+    "q": "Según el volumen de diuresis, ¿Cuándo hablamos de que el paciente está en anuria?",
+    "o": [
+      "Cuando el volumen de diuresis es 0 ml.",
+      "Cuando el volumen de diuresis es inferior a 20ml/día.",
+      "Cuando el volumen de diuresis es inferior a 100ml/día.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 94,
+    "q": "En las deposiciones del paciente, la coloración es importante, y nos proporciona gran información, si ésta es blanquecina decimos:",
+    "o": [
+      "El paciente tiene una rectorragia.",
+      "El paciente tiene una dieta rica en lácteos.",
+      "Son deposiciones acólicas.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 95,
+    "q": "Para realizar un sondaje nasogástrico debemos:",
+    "o": [
+      "Colocamos la punta de la sonda desde la nariz hasta el estómago.",
+      "Colocamos la punta de la sonda desde el lóbulo de la oreja hasta el estómago.",
+      "Colocamos la punta de la sonda en el lóbulo de la oreja y desde allí se mide hasta la punta de la nariz y desde ésta última, hasta la altura del estómago.",
+      "Ninguna es correcta"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 96,
+    "q": "Sobre el sondaje rectal:",
+    "o": [
+      "Para su colocación, colocaremos al paciente en posición Sims izquierda.",
+      "Consiste en la introducción de una sonda en el recto a través del ano.",
+      "Se debe dejar colocada la sonda de 20 -25 minutos.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 97,
+    "q": "La colostomía es:",
+    "o": [
+      "Es el abocamiento de un sector del colon hacia el exterior, generalmente hacia la pared abdominal anterolateral, para das salida al exterior del contenido colónico (contenido fecal).",
+      "Es la apertura artificial del intestino delgado a la pared abdominal desembocando en un estoma o ano artificial.",
+      "La producción de encimas por parte del intestino grueso, cuya secreción es el moco necesario para lubricar el contenido intestinal durante su paso lento por esta porción del intestino.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 98,
+    "q": "Tipos de enemas:",
+    "o": [
+      "Enema de limpieza, enema de retención, enema medicamentoso, enema nutritivo y enema opaco.",
+      "Enema de aseo, enema de retención, enema medicamentoso y enema baritado.",
+      "Enema de limpieza, enema farmacológico, enema nutritivo y enema traslúcido.",
+      "Enema de limpieza o evacuante, enema de retención, enema medicamentoso, enema alimenticio y enema opaco o baritado."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 99,
+    "q": "Para el análisis sistemático de orina:",
+    "o": [
+      "El recipiente de la muestra deberá ir debidamente identificado y acompañado de la petición rellenada por el TCAE.",
+      "Si la orina se recoge por micción espontánea se aprovecha toda la micción, no teniendo que desechar el primer chorro en ningún caso.",
+      "Si el exterior del recipiente se contamina, no lo tocaremos para no contaminarlo más",
+      "Ninguna es correcta."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 100,
+    "q": "Existen tres tipos fundamentales de estomas. Señale la respuesta correcta.",
+    "o": [
+      "Colostomía, Ileostomía y Urostomía.",
+      "Colostomía, Yeyunostomía y Proctrotomía.",
+      "Ileostomía, Urostomía y esofagostomía.",
+      "Cecostomía, Urostomía y Yeyunostomía."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 101,
+    "q": "¿Qué producen las principales células del estómago?",
+    "o": [
+      "Factor intrínseco.",
+      "CLH.",
+      "Pepsina.",
+      "Mucina."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 102,
+    "q": "¿Qué es un coprocultivo?",
+    "o": [
+      "Un estudio vírico de las heces.",
+      "Un estudio bacteriológico de las heces cuyo objeto es evidenciar la existencia de un germen no habitual por microscopia directa o bien por cultivo específico.",
+      "Es un cultivo vírico de las deposiciones líquidas cuyo objeto es evidenciar la no existencia de gérmenes vivos.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 103,
+    "q": "El estudio del sedimento de orina:",
+    "o": [
+      "Se realiza al microscopio una vez evaporada.",
+      "Se realiza al microscopio una vez centrifugada.",
+      "Se hace al microscopio una vez centrifugada y evaporada.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 104,
+    "q": "¿Cuáles son los parásitos más frecuentes en las heces?",
+    "o": [
+      "Helmintos y Protozoos.",
+      "Helmintos y Oxiuros.",
+      "Protozoos y Oxiuros",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 105,
+    "q": "En la extracción de sangre venosa: Señale la respuesta correcta.",
+    "o": [
+      "Las venas más utilizadas para una punción son la vena radial, la vena cefálica y la vena femoral.",
+      "Las venas más utilizadas para una punción son la vena femoral, la vena radial y la vena cefálica.",
+      "Las venas más utilizadas para una punción son la vena cubital, la vena cefálica y la vena basílica.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 106,
+    "q": "Fundamento del Hemocultivo.",
+    "o": [
+      "Extracción de sangre para cultivo que se realiza a los pacientes con fiebre superior a 38ºc durante como mínimo una semana de evolución.",
+      "Extracción de sangre para su cultivo que se realiza a los pacientes con fiebre superior a 38ºc durante como mínimo 10 días de evolución.",
+      "Extracción de sangre para cultivo que se suele realizar cuando el paciente tiene un pico febril y se quiere detectar el microorganismo causante.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 107,
+    "q": "En el transporte de la muestra para hemocultivo, debemos tener en cuenta; Señalar la respuesta incorrecta.",
+    "o": [
+      "Una vez obtenidas las 3 muestras se envían al laboratorio.",
+      "Si no se envían inmediatamente al laboratorio se mantendrán en el refrigerador a 4-6ºC)",
+      "Se mantendrán en una estufa de cultivo a 36-37ºC) Si no se envían inmediatamente al laboratorio.",
+      "Nunca se refrigerarán."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 108,
+    "q": "Lugares donde se realiza la punción cutánea.",
+    "o": [
+      "Talón y lóbulo de la oreja.",
+      "Talón y yema de los dedos.",
+      "Lóbulo de la oreja y yema de los dedos.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 109,
+    "q": "En el transporte de las muestras de esputo, debemos tener en cuenta: Elegir la respuesta correcta.",
+    "o": [
+      "Si la muestra no es enviada en un periodo inferior a 4/horas al laboratorio, debe conservarla el propio paciente.",
+      "Si la muestra no es enviada en un periodo inferior a 4/horas al laboratorio, se conservará en estufa a una temperatura de 36-37ºC)",
+      "Si la muestra no es enviada en un periodo de tiempo inferior a 2/horas al laboratorio, debe conservarse en la nevera a 4ºC)",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 110,
+    "q": "En los exudados de abscesos. Señale la respuesta incorrecta.",
+    "o": [
+      "Se desinfecta la zona con antiséptico, (tipo Betadine), con movimientos circulares desde la zona donde se va a realizar la punción hacia afuera.",
+      "No es preciso material estéril.",
+      "Se punciona y aspira de forma aséptica.",
+      "Es necesario un volumen de entre 5-10ml."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 111,
+    "q": "Los residuos del grupo III (Sanitarios específicos o de bioriesgo):",
+    "o": [
+      "Los residuos de sangre y hemoderivados y otros residuos líquidos del grupo III, se recogerán en recipientes rígidos.",
+      "Los residuos cortantes y punzantes se eliminarán en recipientes rígidos.",
+      "Se recogerán en recipientes rígidos o semirrígidos o en bolsas amarillas.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 112,
+    "q": "Transporte interno de los residuos sanitarios.",
+    "o": [
+      "La retirada de los residuos sanitarios para su posterior almacenamiento intermedio o final, se realizará con una frecuencia semanal.",
+      "La retirada de los residuos sanitarios para su posterior almacenamiento intermedio o final, se realizará con una frecuencia quincenal.",
+      "La retirada de los residuos sanitarios para su posterior almacenamiento intermedio o final se realizará con una frecuencia diaria.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 113,
+    "q": "¿A qué se conoce como residuos biosanitarios?",
+    "o": [
+      "A los residuos compuestos por restos de medicamentos citotóxicos y todo el material que haya estado en contacto con ellos.",
+      "A todos los residuos cualquiera que sea su estado, no generados en centros sanitarios incluidos envases.",
+      "A aquellos residuos específicos de la actividad sanitaria, potencialmente contaminados con sustancias biológicas al haber entrado en contacto con pacientes.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 114,
+    "q": "El lugar de la punción para la recogida de muestra del líquido cefalorraquídeo, se realizará entra las vértebras...",
+    "o": [
+      "L1, L2 y L3.",
+      "L4, L5 y L6.",
+      "L2, L3 y L4.",
+      "L3, L4 y L5."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 115,
+    "q": "En el cambio de ropa a un enfermo:",
+    "o": [
+      "Se realiza cuando duerme.",
+      "Nos ayudamos de los familiares.",
+      "No se puede tardar más de 10 minutos.",
+      "Se procede a la abertura del camisón y se saca la manga del brazo libre del sistema de suero."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 116,
+    "q": "¿Cómo se denominan a las bacterias que pueden crecer sin la presencia del Oxígeno?",
+    "o": [
+      "Aerobias.",
+      "Saprófitas.",
+      "Hemolíticas.",
+      "Anaeróbicas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 117,
+    "q": "¿En qué Decreto se ordena la gestión de residuos sanitarios del Servicio Canario de la Salud?",
+    "o": [
+      "Decreto 102/2002, de 26 de Julio.",
+      "Decreto 102/2002, de 18 de Julio.",
+      "Decreto 104/2002, de 26 de Julio.",
+      "Decreto 104/2002, de 18 de Julio."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 118,
+    "q": "Sabemos que los micronutrientes:",
+    "o": [
+      "Son las vitaminas y los minerales.",
+      "Sólo están presentes en pequeñas proporciones.",
+      "Son imprescindibles para el mantenimiento de la vida.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 119,
+    "q": "¿Cuáles son las funciones de los glúcidos?",
+    "o": [
+      "Función energética y de reserva.",
+      "Función plástica o estructural.",
+      "Función de reserva, función energética y función plástica o estructural",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 120,
+    "q": "¿Cómo pueden ser los ácidos grasos?",
+    "o": [
+      "Muy saturados y poco saturados.",
+      "Poliinsaturados y poco saturados.",
+      "Saturados, insaturados y poliinsaturados.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 121,
+    "q": "¿Cuáles son las funciones de los lípidos?",
+    "o": [
+      "Función protectora y función energética.",
+      "Función reguladora y función protectora.",
+      "Función protectora y función de tránsito.",
+      "Función energética, función plástica y función reguladora."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 122,
+    "q": "¿Cómo se clasifican los aminoácidos?",
+    "o": [
+      "Dipéptidos, tripéptidos, tetrapéptidos y grasas.",
+      "Dipéptidos, tripéptidos, grasas y proteínas.",
+      "Dipéptidos, tripéptidos, polipéptidos y proteínas.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 123,
+    "q": "Una alimentación equilibrada es:",
+    "o": [
+      "La ingesta diaria de alimentos que aportan los nutrientes necesarios para garantizar el desarrollo y mantenimiento adecuados en el organismo.",
+      "La ingesta semanal de alimentos que aportan los nutrientes necesarios para garantizar el desarrollo a largo plazo del organismo.",
+      "La ingesta de los alimentos que tomamos en el desayuno ya que es la comida principal.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 124,
+    "q": "Los alimentos naturales se dividen en grupos. ¿Qué alimentos pertenecen al tercer grupo?",
+    "o": [
+      "Cereales, arroz, pan, pasta y azúcar.",
+      "Legumbres, frutos secos y tubérculos",
+      "Leche y derivados.",
+      "Grasas, aceites y mantequillas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 125,
+    "q": "Definición de la Toxiinfección alimentaria.",
+    "o": [
+      "Son patologías producidas por la ingesta de alimentos.",
+      "Son patologías producidas por la ingesta de alimentos contaminados por microorganismos patógenos.",
+      "Son patologías producidas por la ingesta de alimentos deshidratados por microorganismos patógenos.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 126,
+    "q": "La Triquinosis o Triquinelosis...",
+    "o": [
+      "Es una toxiinfección alimentaria producida por parásitos.",
+      "Se transmite por la carne cruda o poco cocida.",
+      "Afecta a los músculos y órganos mesentéricos del cerdo y del hombre.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 127,
+    "q": "Tipos de Lactancias.",
+    "o": [
+      "Lactancia predominantemente mixta.",
+      "Lactancia artificial y lactancia natural.",
+      "Lactancia materna o lactancia mixta.",
+      "Lactancia artificial, lactancia mixta y lactancia natural o materna."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 128,
+    "q": "En la dieta hipocalórica...",
+    "o": [
+      "Es una dieta baja en calorías.",
+      "Hay que restringir los hidratos de carbono, las grasas y el alcohol.",
+      "Su aporte calórico oscila entre los 800-2000 calorías.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 129,
+    "q": "¿Qué es una dieta laxante?",
+    "o": [
+      "Es una dieta con alimentos ricos en residuos y fibra indicada para pacientes con estreñimiento.",
+      "Es una dieta rica en alimentos grasos para que ayuden en el tracto intestinal.",
+      "Es una dieta baja en potasio que facilite la digestión.",
+      "Es una dieta con alimentos ricos en residuos y fibra indicada para pacientes con diarreas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 130,
+    "q": "¿Que se conoce como nutrición parenteral?",
+    "o": [
+      "Es una técnica para la administración de fórmulas dietéticas por medio de S.N.G.",
+      "Es una técnica para la administración de fórmulas dietéticas por vía intravenosa, con el fin de mantener la síntesis de proteínas.",
+      "Es una técnica para la administración de fórmulas dietéticas por vía capilar con el fin de mantener la hidratación del paciente.",
+      "Es una técnica para la administración de fórmulas dietéticas por vía intramuscular con el fin de mantener la síntesis de glucosa."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 131,
+    "q": "Los fármacos hipotensores o antihipertensivos...",
+    "o": [
+      "Aumentan la resistencia periférica o el gasto cardiaco.",
+      "No están indicados en el tratamiento de la HTA)",
+      "Disminuyen la resistencia periférica o el gasto cardiaco.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 132,
+    "q": "La insulina...",
+    "o": [
+      "Es un fármaco que aumenta la concentración de glucosa en sangre.",
+      "Es una hormona que permite a la glucosa atravesar la membrana celular y aumenta el consumo de glucosa por parte del hígado, el tejido adiposo y el músculo estriado para disminuir la concentración de ésta en la sangre.",
+      "Es una hormona que impide a la glucosa atravesar la membrana celular.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 133,
+    "q": "¿Qué vía de administración se está utilizando cuando colocamos el fármaco bajo la lengua?",
+    "o": [
+      "Vía oral.",
+      "Vía supralingual.",
+      "Vía tópica.",
+      "Vía sublingual."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 134,
+    "q": "¿Cómo se denomina, cuando una persona es incapaz de metabolizar una dosis de un fármaco antes de recibir la siguiente dosis?",
+    "o": [
+      "Se denomina, efecto secundario.",
+      "Se denomina, tolerancia a un fármaco.",
+      "Se denomina, efecto ideosincrásico.",
+      "Se denomina efecto acumulativo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 135,
+    "q": "¿Cómo se denomina al fármaco constituido por sustancias sin acción farmacológica?",
+    "o": [
+      "Placebo.",
+      "Principio activo.",
+      "Excipiente.",
+      "Inofensivo."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 136,
+    "q": "Señalar la respuesta incorrecta respecto a las ventajas e inconvenientes de los fármacos orales.",
+    "o": [
+      "Son simples y cómodos, (el paciente los puede tomar por sí mismo).",
+      "Son de absorción rápida, (son adecuados para tratamiento de urgencias).",
+      "Constituyen riesgos en el hogar, (accidentes infantiles).",
+      "Pueden producir irritación, sabor desagradable, coloración dental..."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 137,
+    "q": "A la enfermedad causada inintencionadamente por un tratamiento médico se le denomina.",
+    "o": [
+      "Enfermedad rara.",
+      "Enfermedad congénita.",
+      "Enfermedad iatrogénica.",
+      "Enfermedad idiopática."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 138,
+    "q": "Cuando administramos una pomada ocular, la debemos aplicar en:",
+    "o": [
+      "En el Saco conjuntival o parte inferior del párpado.",
+      "Parte superior del párpado, (apéndice orbicular).",
+      "Parte lateral externa.",
+      "Parte lateral interna."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 139,
+    "q": "La vía tópica:",
+    "o": [
+      "Utiliza la piel y las mucosas para la administración de fármacos.",
+      "Se absorbe el fármaco en la mucosa rectal.",
+      "Es la vía de elección en las urgencias.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 140,
+    "q": "Dentro de los fármacos que actúan sobre el aparato digestivo, ¿Qué se conoce como antiácidos?",
+    "o": [
+      "Son neutralizantes de la secreción ácida gástrica.",
+      "Son acelerantes de la secreción ácida gástrica.",
+      "Son desencadenantes de la secreción ácida gástrica.",
+      "Todas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 141,
+    "q": "Dentro de los fármacos que actúan sobre la sangre y los órganos hematopoyéticos, ¿Qué son los anticoagulantes?",
+    "o": [
+      "Son fármacos que actúan ayudando a la coagulación de la sangre.",
+      "Son fármacos que actúan inhibiendo la coagulación de la sangre y aumenta el tiempo de coagulación.",
+      "Son fármacos que disminuyen el tiempo de coagulación.",
+      "Todas son incorrectas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 142,
+    "q": "Los fármacos denominados antiarrítmicos:",
+    "o": [
+      "Aumentan la frecuencia cardiaca.",
+      "Normalizan el ritmo y la frecuencia cardiaca.",
+      "Ralentizan el ritmo y la frecuencia cardiaca.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 143,
+    "q": "Inconvenientes de los fármacos orales.",
+    "o": [
+      "Tienen lenta absorción, inadecuado para tratamiento de urgencias",
+      "Su eficacia es relativa, dependiente de la absorción gastrointestinal.",
+      "No adecuados para todos los pacientes.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 144,
+    "q": "El calor se puede propagar de un cuerpo a otro por medio de los siguientes mecanismos:",
+    "o": [
+      "Conducción, propulsión, radiación y conversión.",
+      "Propulsión, radiación, convección y conversión.",
+      "Conducción, convección, radiación y conversión.",
+      "Conducción, convección, propulsión y conversión."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 145,
+    "q": "La fisioterapia utiliza agentes físicos (frío y calor), aplicándolos a las superficies corporales, con el fin de aprovechar los efectos terapéuticos que poseen.",
+    "o": [
+      "Si.",
+      "No.",
+      "A veces",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 146,
+    "q": "Los efectos del calor sobre el organismo son:",
+    "o": [
+      "Aplicado localmente produce una dilatación de los vasos sanguíneos locales.",
+      "Produce una mayor afluencia de sangre hacia los tejidos periféricos.",
+      "Los resultados óptimos del tratamiento aparecen a los 20-30 minutos tras su aplicación.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 147,
+    "q": "Crioterapia, efectos del frío sobre el organismo.",
+    "o": [
+      "Produce vasoconstricción en la zona de aplicación y adyacentes.",
+      "Produce vasodilatación.",
+      "Aumenta el calibre de los vasos sanguíneos.",
+      "Aumenta el aporte de sangre a los tejidos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 148,
+    "q": "¿Cuáles son los efectos locales del frío sobre el organismo?",
+    "o": [
+      "Antitusivo, anestésico local, antihemorrágico, antitérmico.",
+      "Antiinflamatorio y anestésico local.",
+      "Anestésico local y antihemorrágico.",
+      "Antiinflamatorio, anestésico local, antihemorrágico, antitérmico."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 149,
+    "q": "¿Cuáles son las formas de aplicación del frío húmedo?",
+    "o": [
+      "Compresas frías, lociones o fricciones frías, baños de agua caliente y remojo en frío.",
+      "Compresas calientes, lociones o fricciones frías, baños de agua fría, y remojo en frío.",
+      "Lociones o fricciones frías, baños de agua fría, remojo en frío y compresas frías.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 150,
+    "q": "¿En qué caso está indicado la aplicación de frío local como medida terapéutica?",
+    "o": [
+      "En cuidados inmediatos o urgentes, en estados postraumáticos recientes.",
+      "En el alivio del espasmo muscular agudo.",
+      "En el alivio del dolor en calambres menstruales.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 151,
+    "q": "En los baños de alcohol, como aplicación local del frío...",
+    "o": [
+      "Es un tipo de frío húmedo que utiliza alcohol diluido en agua al 50%.",
+      "Es una modalidad de frío húmedo que utiliza alcohol diluido en agua al 30%.",
+      "Es una modalidad de frío húmedo que utiliza alcohol diluido en agua al 40",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 152,
+    "q": "Existen diferentes tratamientos con efectos terapéuticos dentro de la fisioterapia, cuando se utiliza el frío se denomina...",
+    "o": [
+      "Masoterapia.",
+      "Crioterapia.",
+      "Termoterapia.",
+      "Electroterapia."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 153,
+    "q": "La crioterapia es una de las terapias usadas en la actualidad, entre sus efectos locales tenemos:",
+    "o": [
+      "Disminución de la temperatura.",
+      "Vasoconstricción.",
+      "Disminución del dolor.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 154,
+    "q": "Las lámparas de rayos infrarrojos se utilizan para la terapia con calor local, ¿A que distancia se debe colocar del cuerpo?",
+    "o": [
+      "Se deben colocar directamente sobre la piel.",
+      "A 20cm de la zona a tratar.",
+      "A 60cm de la zona a tratar.",
+      "A 45cm de la zona a tratar."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 155,
+    "q": "¿En qué casos estaría contraindicada la crioterapia?",
+    "o": [
+      "Cuando existan inflamaciones.",
+      "Cuando queremos bajar la temperatura.",
+      "Para aliviar el dolor.",
+      "Cuando existan lesiones cutáneas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 156,
+    "q": "Las vías respiratorias inferiores están formadas:",
+    "o": [
+      "Nariz, faringe, laringe y tráquea.",
+      "Faringe, laringe y bronquios.",
+      "Senos paranasales, laringe, tráquea y alveolos.",
+      "Laringe, tráquea, bronquios, bronquiolos y alveolos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 157,
+    "q": "La laringe es un órgano que comunica la faringe con la tráquea y...",
+    "o": [
+      "Ocupa desde la sexta vértebra cervical hasta la octava.",
+      "Ocupa desde la cuarta vértebra cervical hasta la sexta vértebra cervical.",
+      "Ocupa desde la primera vértebra cervical hasta la tercera vértebra cervical.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 158,
+    "q": "¿En qué consiste la oxigenoterapia?",
+    "o": [
+      "Consiste en la administración de oxígeno con la finalidad de establecer la tasa anormal de oxígeno en sangre.",
+      "Consiste en la administración de oxígeno gaseoso con la finalidad de establecer la tasa normal de oxígeno en sangre.",
+      "Consiste en la ventilación de la habitación con el fin de que el paciente oxigene.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 159,
+    "q": "Con respecto a las balas de oxígeno...",
+    "o": [
+      "Contienen O2 a una presión superior a la atmosférica y a la Temperatura de 21ºC)",
+      "Las unidades en la que se expresa la capacidad de una bala puede ser: Litros, Atmósferas de Presión, mmHg o Kg/cc",
+      "Las balas están provistas de un manómetro que mide la presión de O2 en el interior de la bala)",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 160,
+    "q": "En los equipos de Oxigenoterapia, en el sistema de humidificación...",
+    "o": [
+      "Para administrar O2, es necesario de proveerlo del grado de humedad adecuado para evitar irritación y sequedad de la mucosa e incluso otras lesiones.",
+      "No hay que humidificar nunca.",
+      "Solo hay que humidificar en verano o cuando las temperaturas estén por encima de 25ºC)",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 161,
+    "q": "El tubo endotraqueal, una vez fijado por neumotaponamiento a la tráquea se puede conectar:",
+    "o": [
+      "Directamente al caudalímetro interponiendo un filtro.",
+      "Se puede ventilar manualmente con un ambur que a su vez se conecta al caudalímetro.",
+      "Se puede conectar a la ventilación mecánica.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 162,
+    "q": "¿Qué es el resucitador manual?",
+    "o": [
+      "Es un dispositivo con un balón autoinflable y una válvula que evita la reinspiración.",
+      "Puede emplearse con mascarilla o directamente sobre el tubo endotraqueal.",
+      "Poseen una toma de oxígeno y como accesorio, un reservorio con el que se pueden alcanzar concentraciones de O2 cercanos al 100%.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 163,
+    "q": "Precauciones en la oxigenoterapia.",
+    "o": [
+      "Las balas de oxígeno se colocan horizontalmente.",
+      "Comprobar que el frasco humidificador contiene agua destilada que supere la señal indicada.",
+      "Las balas de oxígeno se colocan verticalmente.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 164,
+    "q": "Los drenajes:",
+    "o": [
+      "Facilitan la salida al exterior de líquidos o gases que se han acumulado de manera anormal en el organismo.",
+      "El penrose es un sistema de drenaje abierto activo.",
+      "Los drenajes permiten la evacuación de líquidos o gases pero retrasa la cicatrización.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 165,
+    "q": "Material necesario para la aspiración de secreciones:",
+    "o": [
+      "Sonda de aspiración, sistema de aspiración y bolsa de recolección.",
+      "Conexión en Y o en T, guantes estériles y recipiente con solución antiséptica.",
+      "Suero fisiológico o agua bidestilada.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 166,
+    "q": "Desventajas de la mascarilla simple.",
+    "o": [
+      "Puede producir retención de CO2 cuando no es suficiente la tasa de flujo de oxígeno",
+      "No permite utilizar flujos menores a 5 litros por minuto.",
+      "Es incómoda para el recién nacido.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 167,
+    "q": "¿Cuál es la capacidad pulmonar total en condiciones normales?",
+    "o": [
+      "1,5 litros.",
+      "3,5 litros.",
+      "4,5 litros.",
+      "5,5 litros."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 168,
+    "q": "¿Por qué vía se transmite la enfermedad conocida como tuberculosis?",
+    "o": [
+      "Contacto.",
+      "Hemática.",
+      "Respiratoria.",
+      "Oral/fecal."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 169,
+    "q": "En las infecciones hospitalarias, ¿Qué patología causan más muertes?",
+    "o": [
+      "Neumonías.",
+      "Infecciones cutáneas-mucosas.",
+      "Infecciones bucales.",
+      "Infecciones de oído."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 170,
+    "q": "Las mascarillas quirúrgicas, ¿Para cuántas intervenciones son?",
+    "o": [
+      "Para siempre, porque se esterilizan.",
+      "Para toda la mañana.",
+      "Para cada semana.",
+      "Exclusivamente para una."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 171,
+    "q": "Para acceder a una zona estéril ¿Qué prenda es la primera en ponerse?:",
+    "o": [
+      "Gorros.",
+      "Guantes.",
+      "Calzas.",
+      "Bata."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 172,
+    "q": "Durante el lavado quirúrgico de manos, ¿Cómo no debe cerrarse el grifo del agua?",
+    "o": [
+      "Con las manos directamente.",
+      "Con el codo.",
+      "Con el sistema pedal del pie.",
+      "Con la cabeza."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 173,
+    "q": "El lavado de manos debe realizarse por primera vez en la jornada...",
+    "o": [
+      "Al salir del trabajo.",
+      "Al llegar al trabajo.",
+      "Antes de salir de casa.",
+      "Después de ir al servicio."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 174,
+    "q": "¿Por qué son necesarios los guantes quirúrgicos en una cirugía?",
+    "o": [
+      "Para no ensuciarnos las manos.",
+      "Porque el lavado de manos quirúrgico no garantiza la eliminación de los microorganismos.",
+      "No se utilizan guantes.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 175,
+    "q": "¿Cuál de las siguientes opciones son barreras higiénicas propiamente químicas?:",
+    "o": [
+      "Ponernos Bata.",
+      "Lavado quirúrgico de manos.",
+      "Empleo de desinfectantes y antisépticos.",
+      "Usar guantes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 176,
+    "q": "¿Cuál es la medida más eficaz para la prevención de bacteriemias de tipo hospitalario?",
+    "o": [
+      "Uso de mascarillas.",
+      "Lavado de manos quirúrgico.",
+      "Cuidadosa elección y mantenimiento de las cánulas arteriales y venosas.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 177,
+    "q": "Frente a la cólera ¿Qué tipo de aislamiento hospitalario debemos hacer?",
+    "o": [
+      "Respiratorio.",
+      "Entérico.",
+      "A y B no son correctas.",
+      "A y B son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 178,
+    "q": "Si el paciente no es contagioso y está aislado ¿Qué tipo / modalidad de aislamiento tiene?",
+    "o": [
+      "Respiratorio.",
+      "Directo",
+      "Indirecto",
+      "Protector."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 179,
+    "q": "¿Qué debemos emplear para evitar lesiones en la piel, producidas por el reiterado lavado de manos?",
+    "o": [
+      "Crema protectora.",
+      "Alcohol de 80 grados.",
+      "Betadine.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 180,
+    "q": "En las infecciones urinarias, ¿Qué agente de infección nosocomial está más relacionado?",
+    "o": [
+      "Streptococus epidermis.",
+      "Enterococos faecalis.",
+      "Ninguna es correcta",
+      "A y la B son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 181,
+    "q": "¿Cómo se denomina el conjunto de técnicas utilizadas para la eliminación de artrópodos?:",
+    "o": [
+      "Desinsectación.",
+      "Lavado.",
+      "Esterilización.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 182,
+    "q": "Los insecticidas más importantes en la práctica son:",
+    "o": [
+      "Repelentes.",
+      "Por contacto.",
+      "Fumigantes.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 183,
+    "q": "Indica la respuesta incorrecta. Un buen desinfectante:",
+    "o": [
+      "No es tóxico ni corrosivo.",
+      "Deja brillante en el material.",
+      "Es aquel que posee un espectro reducido de acción.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 184,
+    "q": "¿Qué destruye o elimina la esterilización?:",
+    "o": [
+      "Gérmenes patógenos.",
+      "Esporas.",
+      "Resistencia y esporas.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 185,
+    "q": "¿Cada cuánto se limpia la habitación de un paciente?",
+    "o": [
+      "Se limpia cuando se vaya el paciente.",
+      "No se limpia.",
+      "Cada semana.",
+      "Cada día."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 186,
+    "q": "En la bolsa amarilla, ¿Qué tipo de ropa sucia se introduce?:",
+    "o": [
+      "Ropa de cama solamente.",
+      "Las toallas.",
+      "Ropa muy mojada o muy manchada.",
+      "Ropa limpia."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 187,
+    "q": "¿Qué agente transmite la sarna?",
+    "o": [
+      "COVID 19",
+      "Sarcopte scabiei.",
+      "VHI (SIDA).",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 188,
+    "q": "¿Cuál sería una vía de transmisión directa?",
+    "o": [
+      "Transplacentaria.",
+      "Por agua contaminada.",
+      "Por fómites.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 189,
+    "q": "De las siguientes enfermedades transmisibles, ¿Cuál posee un grado muy bajo de contagiosidad?",
+    "o": [
+      "Lepra",
+      "COVID 19",
+      "Gripe.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 190,
+    "q": "El agente causal de una enfermedad transmisible ¿Qué característica no cumple?",
+    "o": [
+      "Se reproduce.",
+      "Puede ser endógena y exógena.",
+      "Es endógena.",
+      "Es exógena."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 191,
+    "q": "La asociación con beneficios para agentes y huéspedes ¿a qué corresponde?",
+    "o": [
+      "Comensalismo.",
+      "Parasitismo.",
+      "Simbiosis.",
+      "Todos son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 192,
+    "q": "¿De qué fuente proceden las infecciones homólogas?:",
+    "o": [
+      "Ninguna es correcta.",
+      "Animales.",
+      "Objetos.",
+      "Personas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 193,
+    "q": "Si queremos destruir a todos los microorganismos y esporas, ¿Qué método utilizaríamos?:",
+    "o": [
+      "Limpieza con agua y jabón.",
+      "Fumigación.",
+      "Antisepsia.",
+      "Esterilización."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 194,
+    "q": "Señale la opción incorrecta.",
+    "o": [
+      "Se considera material crítico aquel que está en contacto con sangre o cavidades estériles.",
+      "Se considera material no crítico un termómetro.",
+      "El material semicrítico precisa desinfección de alto nivel.",
+      "Un laringoscopio se considera material no crítico."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 195,
+    "q": "El material a esterilizar en la estufa Poupinel ¿Dónde se suele envolver?:",
+    "o": [
+      "Bolsas de papel.",
+      "Bolsas de aluminio.",
+      "Bolsas de vidrio.",
+      "No se envuelve."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 196,
+    "q": "El servicio de esterilización en un hospital, ¿Dónde suele estar situado?:",
+    "o": [
+      "En planta baja o sótanos.",
+      "Fuera del hospital.",
+      "A la entrada del hospital.",
+      "Siempre en la planta 5."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 197,
+    "q": "La caducidad del material esterilizado en las condiciones de triple barrera de cuánto es el tiempo:",
+    "o": [
+      "No caduca.",
+      "5 años.",
+      "10 Días.",
+      "3 meses."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 198,
+    "q": "La humedad en el lugar de almacenaje y conservación debe estar entre:",
+    "o": [
+      "5-10%.",
+      "10-20%.",
+      "40-60%.",
+      "No importa la humedad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 199,
+    "q": "Señala la opción correcta. Las ventajas del autoclave es:",
+    "o": [
+      "Medio de esterilización barato.",
+      "Medio de esterilización sencillo.",
+      "Todas son correctas.",
+      "Es aplicable a una gran gama de materiales."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 200,
+    "q": "Temperatura más idónea del óxido de etileno cuando se emplea en esterilización.",
+    "o": [
+      "-10 ºC",
+      "5-10ºC",
+      "10-15ºC",
+      "55-60 ºC"
+    ],
+    "a": 3
+  },
+  {
+    "numero": 201,
+    "q": "Son zonas corporales donde tomar la temperatura:",
+    "o": [
+      "Solamente se considera válida la axilar.",
+      "Es indiferente.",
+      "Axilar, oral, umbilical.",
+      "Axilar, bucal, ótica y rectal."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 202,
+    "q": "A la hora de realizar una valoración del sistema genitourinario, deberemos valorar. Señale la incorrecta:",
+    "o": [
+      "Dificultad o dolor en la micción.",
+      "Secreciones vaginales o uretrales.",
+      "Ruidos intestinales.",
+      "Distención vesical."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 203,
+    "q": "El material q vamos a esterilizar con glutaraldehídos al 2%, ¿Cuánto tiempo debe estar inmerso?",
+    "o": [
+      "1 minuto.",
+      "10 minutos.",
+      "10 horas.",
+      "3 días."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 204,
+    "q": "¿Dónde se colocan los indicadores colorimétricos como medio de control químico en la esterilización para comprobar que ha funcionado?:",
+    "o": [
+      "Se colocan en zonas del interior de la autoclave difícil acceso.",
+      "Se colocan en el exterior en forma de cinta autoadhesiva, dentro del paquete y en zonas de difícil acceso del autoclave.",
+      "Se colocan en el exterior.",
+      "No hace falta colocar nada."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 205,
+    "q": "¿Por qué se produce la menstruación?",
+    "o": [
+      "Una deprivación hormonal.",
+      "Una hipersecreción hipofisaria.",
+      "Una hiposecreción hipofisaria.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 206,
+    "q": "¿Dónde se produce la fecundación normalmente?:",
+    "o": [
+      "Ovarios.",
+      "Trompas de Falopio.",
+      "Cuerpo de útero.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 207,
+    "q": "En la lactancia materna ¿Qué hormona impide la ovulación?",
+    "o": [
+      "LH.",
+      "Progesterona.",
+      "Prolactina.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 208,
+    "q": "¿Qué orina es mejor para hacer un test de embarazo?:",
+    "o": [
+      "La primera orina después de desayunar.",
+      "La última orina del día.",
+      "La segunda orina antes de desayunar.",
+      "La primera orina de la mañana."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 209,
+    "q": "¿Cuántas veces es recomendado que la gestante se bañe?",
+    "o": [
+      "1 vez al día.",
+      "1 vez a la semana.",
+      "1 vez cada tres días.",
+      "1 por la mañana y otra por la noche."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 210,
+    "q": "¿Qué suplemento es de uso frecuente en el embarazo?",
+    "o": [
+      "Nada.",
+      "Ácido Fólico.",
+      "Miel.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 211,
+    "q": "Los vómitos y nauseas en la embarazada ¿A qué hormona se achaca?",
+    "o": [
+      "Estrógenos.",
+      "Progestágenos.",
+      "Gonadotropina coriónica.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 212,
+    "q": "¿Cómo se llaman las contracciones uterinas propias del puerperio?",
+    "o": [
+      "Amenorrea.",
+      "Dismenorreas.",
+      "Entuertos.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 213,
+    "q": "¿Cuándo aparecen los esfuerzos de pujos en el parto?",
+    "o": [
+      "Antes de la dilatación.",
+      "Con la rotura de la bolsa.",
+      "Al final de la dilatación del cuello.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 214,
+    "q": "El parto que ocurre a las 37 semanas, se llama:",
+    "o": [
+      "Parto prematuro.",
+      "Parto postérmino.",
+      "Ninguna es correcta.",
+      "Parto a término."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 215,
+    "q": "¿Qué estructura ovárica da lugar a la liberación del ovulo?",
+    "o": [
+      "Folículo de GRAAF.",
+      "Cuerpo amarillo.",
+      "Cuero albicas.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 216,
+    "q": "¿Qué método de diagnóstico de embarazo es el más frecuente?",
+    "o": [
+      "Test de embarazo en saliva.",
+      "Test de embarazo en el sudor.",
+      "Test de embarazo en orina.",
+      "Todas son correctas"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 217,
+    "q": "Se puede considerar, recién nacido…",
+    "o": [
+      "Bebé de hasta 28 días de vida.",
+      "1 año de vida.",
+      "Todas son correctas",
+      "Hasta los 3 meses de vida."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 218,
+    "q": "En la infancia, ¿Qué enfermedades son las que causan mayor número de hospitalizaciones?",
+    "o": [
+      "Enfermedades del aparato locomotor.",
+      "Enfermedades del aparato respiratorio.",
+      "Enfermedades del aparato urinario.",
+      "Enfermedades del aparato cardiovascular."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 219,
+    "q": "En la leche materna, ¿Qué sustancia es escasa y no cubre adecuadamente los requerimientos del lactante?",
+    "o": [
+      "Los hidratos de carbono.",
+      "Las proteínas.",
+      "Hierro.",
+      "Los lípidos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 220,
+    "q": "Que neonatos son considerados prematuros extremos por su peso:",
+    "o": [
+      "Neonatos de 2.500gr.",
+      "Neonatos de 1.500gr.",
+      "Neonatos de 2.000gr.",
+      "Neonatos de 1000gr."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 221,
+    "q": "El baño del neonato, ¿Cuánto debe durar?",
+    "o": [
+      "5-10 minutos.",
+      "25-30 minutos.",
+      "15-20 minutos.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 222,
+    "q": "La leche definitiva es más rica que el calostro en...",
+    "o": [
+      "En proteínas.",
+      "En lactosa.",
+      "En vitaminas.",
+      "En sodio."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 223,
+    "q": "¿Qué grado de humedad debe tener una incubadora?",
+    "o": [
+      "10-20%.",
+      "10-15%.",
+      "50-60%.",
+      "5-10%."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 224,
+    "q": "El tiempo máximo que debe guardar la leche materna en el frigorífico es de ...",
+    "o": [
+      "15 días.",
+      "3 días.",
+      "3 meses.",
+      "5 días."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 225,
+    "q": "¿En la alimentación complementaria, que tipo de alimento es el primero que se da?",
+    "o": [
+      "Zumo de frutas.",
+      "Puré de verduras con carne de ternera.",
+      "Puré de frutas.",
+      "Todas son correctas"
+    ],
+    "a": 0
+  },
+  {
+    "numero": 226,
+    "q": "¿El reflejo de Moro, cuando desaparece normalmente?",
+    "o": [
+      "Entre el tercer y cuarto mes.",
+      "Entre el segundo y tercer mes.",
+      "Entre los 15 días de vida y el primer mes.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 227,
+    "q": "¿Con que está relacionada la ictericia fisiológica?",
+    "o": [
+      "Incompatibilidad Rh madre/neonato.",
+      "Inmadurez renal del neonato.",
+      "Inmadurez hepática del neonato.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 228,
+    "q": "La medida en un recién nacido estará en torno a:",
+    "o": [
+      "30 cm.",
+      "40 cm.",
+      "45 cm.",
+      "50 cm."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 229,
+    "q": "En la cicatrización de heridas que factores influyen:",
+    "o": [
+      "Fármacos y nutrición",
+      "Nutrición y obesidad.",
+      "Obesidad.",
+      "Fármacos, obesidad, y nutrición."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 230,
+    "q": "Señale lo que no debe hacerse con un paciente que presenta una herida grave:",
+    "o": [
+      "No trasladar al paciente.",
+      "Quitar los cuerpos extraños visibles, aunque estén profundos.",
+      "No se debe tocar la herida",
+      "A y B son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 231,
+    "q": "Todos son factores internos que influyen en la cicatrización de las heridas, menos:",
+    "o": [
+      "La Humedad Ambiental",
+      "Estrés.",
+      "Estado nutricional.",
+      "Sistema circulatorio."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 232,
+    "q": "Como se denominan las heridas producidas por objetos cortantes:",
+    "o": [
+      "Heridas incisas.",
+      "Heridas contusas.",
+      "Heridas mixtas.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 233,
+    "q": "Cuando se hace evidente la infección de una herida:",
+    "o": [
+      "Entre 2 y 11 días del postoperatorio.",
+      "A los 15 días del postoperatorio.",
+      "Entre 2 y 10 días del postoperatorio.",
+      "Entre 3 y 7 días del postoperatorio."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 234,
+    "q": "¿Qué factor forma parte de la cicatrización de las heridas?",
+    "o": [
+      "Sistema respiratorio.",
+      "Huésped comprometido.",
+      "Depresión",
+      "Estrés."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 235,
+    "q": "Como se clasifican las fracturas abiertas:",
+    "o": [
+      "Parcial y total.",
+      "No se clasifican.",
+      "Grado I. II. III.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 236,
+    "q": "Una Fractura abierta grado IV:",
+    "o": [
+      "Es más grave, con lesión amplia de tejidos blandos y alto grado de contaminación.",
+      "Es una herida abierta de menos de 2 cm de longitud.",
+      "A y B son correctas.",
+      "No existe el grado IV de fractura abierta."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 237,
+    "q": "Entre las fases de cicatrización de los huesos, se encuentra:",
+    "o": [
+      "Osificación.",
+      "Epifisaria.",
+      "Oblicua.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 238,
+    "q": "Al omoplato se le conoce también con el nombre de:",
+    "o": [
+      "Coxal.",
+      "Escápula.",
+      "Clavícula.",
+      "Costilla"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 239,
+    "q": "¿Cómo se denomina el dedo gordo del pie?",
+    "o": [
+      "Cuboides.",
+      "Astrágalo.",
+      "Hállux.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 240,
+    "q": "¿Qué es una fractura abierta?:",
+    "o": [
+      "Es aquella que afecta a músculos y vísceras.",
+      "Es la que no tiene posibilidad de tratamiento quirúrgico.",
+      "Es aquella que perfora la piel y mucosas.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 241,
+    "q": "¿En qué etapa del enfermo terminal el paciente se vuelve poco tolerante e irascible y acusa injustamente a los demás de su situación?",
+    "o": [
+      "Negación.",
+      "Aceptación.",
+      "Ira y rabia.",
+      "Depresión."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 242,
+    "q": "¿Cuál de las siguientes actuaciones considerarías como una intervención paliativa de la enfermedad?",
+    "o": [
+      "Extirpar un tumor que se expande a tejidos adyacentes.",
+      "Proporcionar un medicamento para evitar el dolor ocasionado por la enfermedad.",
+      "Reconstruir un pecho para mejorar la estética.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 243,
+    "q": "Cuando hablamos de utilización de medidas extraordinarias que no reportan ningún beneficio al enfermo, para prolongar su vida. Hablamos de:",
+    "o": [
+      "Ortotanasia.",
+      "Eutanasia.",
+      "Distanasia.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 244,
+    "q": "Sobre los esputos, señale la respuesta correcta.",
+    "o": [
+      "Los esputos son productos acumulados en el árbol pulmonar y que se expulsan acompañados de tos.",
+      "La cantidad en 24/horas es muy pequeña en caso de bronquiectasias, tuberculosis, edemas pulmonares, etc.",
+      "El color no depende de la cantidad de supuración que contenga.",
+      "En ocasiones son masas líquidas en forma de tapones (de Dittrich)."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 245,
+    "q": "Las drogas se han convertido en un fenómeno social, que una persona consuma, o no, depende de...",
+    "o": [
+      "De su personalidad.",
+      "Sistema de valores.",
+      "Ambiente donde reside.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 246,
+    "q": "El proceso del Duelo. De forma general, se puede distinguir en tres etapas, cual no es la correcta.",
+    "o": [
+      "Shock e incredulidad.",
+      "Regresión.",
+      "Preocupación.",
+      "Resolución de la pérdida."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 247,
+    "q": "¿Cuál de los siguientes trastornos mentales es más frecuente en la sociedad?",
+    "o": [
+      "Paranoia.",
+      "Esquizofrenia.",
+      "Depresión",
+      "Trastorno Bipolar."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 248,
+    "q": "En Canarias, los dispositivos sanitarios para la atención a la salud mental, se distribuyen en recursos ambulatorios y hospitalarios, cuál de los siguientes no es hospitalario.",
+    "o": [
+      "Hospitales de día Infanto-Juveniles.",
+      "Unidades de Media Estancia (UME).",
+      "Unidades de internamiento Breve.",
+      "Unidades clínicas y de rehabilitación de Salud Mental."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 249,
+    "q": "¿Qué edad está definida por la capacidad de mantener los roles personales y la integración social del individuo en la comunidad?",
+    "o": [
+      "Cronológica.",
+      "Psíquica.",
+      "Fisiológica.",
+      "Funcional."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 250,
+    "q": "Respecto a las modificaciones ligadas al proceso de envejecimiento No es cierto que:",
+    "o": [
+      "La osteoporosis en la mujer se acelera más, en los dos primeros años después de la menopausia.",
+      "Disminución del sentido del gusto.",
+      "Pérdida de masa ósea.",
+      "El riñón experimenta una pérdida de volumen (del 25 y 40%)."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 251,
+    "q": "Si queremos valorar la movilidad de un individuo, a través de la marcha y el equilibrio, hablamos de:",
+    "o": [
+      "Escala de Lawton.",
+      "Escala de Barthel.",
+      "Escala de Tinetti.",
+      "Índice de Kat."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 252,
+    "q": "En el inicio del ingreso de un paciente con indicios de un posible riesgo autolítico, antes de ser valorado por el servicio de psiquiatría, que no debemos hacer.",
+    "o": [
+      "Transmitir mensajes no verbales de aceptación y respeto.",
+      "Ser condescendiente.",
+      "Centrarse en sus sentimientos.",
+      "Empatizar, entender sus sentimientos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 253,
+    "q": "Para generar una ulcera por presión (UPP) sería suficiente. Señala la correcta:",
+    "o": [
+      "Presiones pequeñas mantenidas durante periodos de tiempo prolongado, como presiones elevadas mantenidas durante 4 horas.",
+      "Presiones pequeñas mantenidas durante periodos de tiempo prolongado, como presiones elevadas mantenidas durante 2 horas.",
+      "Presiones pequeñas mantenidas durante periodo de tiempo prolongado, como presiones elevadas durante 24 horas.",
+      "Presiones pequeñas mantenidas durante periodo de tiempo prolongado, como presiones elevadas durante 8 horas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 254,
+    "q": "El sistema de clasificación de las UPP en cuatro categorías se establece en base al alcance en profundidad de la lesión. A que categoría correspondería la pérdida total del espesor de los tejidos.",
+    "o": [
+      "Categoría I.",
+      "Categoría II.",
+      "Categoría III.",
+      "Categoría IV."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 255,
+    "q": "Las localizaciones de las UPP (ulceras por presión) debidas a Dispositivos sanitarios (DS) depende del juicio clínico de la enfermera y de las acciones de prevención. Cual de este dispositivo no causaría UPP en la Nariz.",
+    "o": [
+      "Gafas Nasales.",
+      "Sondas Nasogástricas.",
+      "Drenajes.",
+      "Mascarilla."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 256,
+    "q": "Las localizaciones más frecuentes de las UPP se corresponden con zonas de apoyo, zonas del cuerpo que soportan mayor presión. Si el paciente está en decúbito lateral, que zona no se localizaría UPP",
+    "o": [
+      "Maléolos.",
+      "Costillas.",
+      "Orejas.",
+      "Coxis."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 257,
+    "q": "Dentro de las medidas de prevención de UPP, cual no es correcta.",
+    "o": [
+      "Control de humedad.",
+      "Educación sanitaria.",
+      "Gasto sanitario.",
+      "Valoración y cuidados nutricionales."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 258,
+    "q": "Cuál de estos factores de riesgo en la aparición de UPP, no es un factor intrínseco:",
+    "o": [
+      "Diabetes.",
+      "Incontinencia Urinaria.",
+      "Humedad.",
+      "Inconsciencia"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 259,
+    "q": "La Escala Norton, mide el riesgo que tiene un paciente de padecer úlceras por presión UPP, que valoración de riesgo no es correcta.",
+    "o": [
+      "De 10 a 12 riesgo alto.",
+      "De 11 a 20 riesgo mínimo.",
+      "De 5 a 9 riesgo muy alto.",
+      "De 13 a 14 riesgo medio."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 260,
+    "q": "Para minimizar el efecto de la presión como causa de UPP, se recomienda considerar cuatro elementos, cuál de estos no es correcto.",
+    "o": [
+      "Cambios posturales.",
+      "Utilización de flotadores cuando el individuo esté en sedestación.",
+      "Protección local ante la presión.",
+      "Movilización."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 261,
+    "q": "En pacientes encamados por norma general se recomienda realizar cambios posturales siguiendo una rotación programada cada:",
+    "o": [
+      "Cada 4 o 5 horas.",
+      "Cada 8 Horas.",
+      "Cada 2 o 3 horas.",
+      "Cada 10 horas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 262,
+    "q": "Cuál de estas fases, no forman parte del proceso de cicatrización de Las UPP",
+    "o": [
+      "Inflamación.",
+      "Epitelización.",
+      "Exudado.",
+      "Hemostasia."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 263,
+    "q": "Cual no es un método de obtención de una muestra de exudado para el cultivo de microorganimos.",
+    "o": [
+      "Aspiración percutánea.",
+      "Apósito.",
+      "El frotis mediante hisopo.",
+      "Biopsia tisular."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 264,
+    "q": "Los productos que generan unas condiciones óptimas que favorecen el cierre de heridas crónicas UPP, se basan en la cura en ambiente húmedo. Cual no es correcta.",
+    "o": [
+      "Hidrocoloides.",
+      "Apósito de Gasa.",
+      "Hidrogeles.",
+      "Hidrofibras gelificantes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 265,
+    "q": "La situación que altera notablemente el orden normal de las cosas y provoca una trágica desproporción entre las necesidades y los medios se denomina:",
+    "o": [
+      "Siniestro.",
+      "Catástrofe.",
+      "Accidente.",
+      "Emergencia."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 266,
+    "q": "Cuando hablamos de quemaduras que pueden afectar a la parte superficial y profunda de la dermis hablamos de quemaduras de:",
+    "o": [
+      "Tercer grado.",
+      "Primer Grado.",
+      "Cuarto Grado.",
+      "Segundo Grado."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 267,
+    "q": "El primer parámetro que hay que valorar ante una situación de emergencia, que nos puede orientar sobre la gravedad del accidentado es:",
+    "o": [
+      "Valoración de hemorragias internas.",
+      "Valoración del nivel de conciencia.",
+      "Valoración del politraumatismo.",
+      "Valoración del color y temperatura de la piel."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 268,
+    "q": "Un carro de parada no contiene:",
+    "o": [
+      "Pinzas de Magill.",
+      "Pilas.",
+      "Monitor Desfibrilador.",
+      "Sonda Vesical."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 269,
+    "q": "Según la procedencia de la hemorragia se habla de:",
+    "o": [
+      "Hemoptisis.",
+      "Petequias.",
+      "Epistaxis.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 270,
+    "q": "En un politraumatizado, el examen neurológico inicial debe incluir la inspección del tamaño y reactividad pupilar. Cual no pertenece a la clasificación pupilar por su tamaño:",
+    "o": [
+      "Mioticas.",
+      "Midriáticas.",
+      "Reactivas.",
+      "Medias."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 271,
+    "q": "Para valorar una quemadura, el primer factor a valorar es su extensión, para ello se utiliza la regla de los nueve, cuál de ellos no es correcto:",
+    "o": [
+      "Extremidad inferior 18%.",
+      "Genitales 1%.",
+      "Tronco Posterior 18%.",
+      "Cabeza y cuello 11%."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 272,
+    "q": "El shok distributivo o vasogénico, se debe a una mala distribución del flujo sanguíneo, cuál de ellos no lo es:",
+    "o": [
+      "Shock neurogénico.",
+      "Shock anafiláctico.",
+      "Shock hemorrágico.",
+      "Shok Séptico."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 273,
+    "q": "La sangre procedente del aparato digestivo, que es expulsada con el vómito se denomina:",
+    "o": [
+      "Epistaxis.",
+      "Melenas.",
+      "Hematemesis.",
+      "Hemoptisis."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 274,
+    "q": "La Activación precoz de los servicios de emergencia sanitaria, RCP Básica, Desfibrilación Precoz, Soporte vital básico. Son los cuatro eslabones que componen la:",
+    "o": [
+      "Reanimación cardiopulmonar básica.",
+      "Parada respiratoria.",
+      "Cadena Supervivencia.",
+      "Reanimación cardiopulmonar avanzada."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 275,
+    "q": "Existen distintos tipos de fracturas, cuál de ellas no lo es:",
+    "o": [
+      "Fisura.",
+      "Acortamiento.",
+      "Patológica.",
+      "Cerrada."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 276,
+    "q": "Se pueden realizar diferentes tipos de vendajes, teniendo en cuenta cómo se dispone la venda sobre la zona anatómica del cuerpo. Cual no es la correcta.",
+    "o": [
+      "En Espiga",
+      "En ocho",
+      "Elásticas",
+      "Espirales"
+    ],
+    "a": 2
+  },
+  {
+    "numero": 277,
+    "q": "En qué País Europeo (1833) se crean los primeros Seguros Sociales que dan cobertura a los trabajadores.",
+    "o": [
+      "Francia.",
+      "España.",
+      "Alemania.",
+      "Ninguno es correcto."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 278,
+    "q": "Después de La Segunda Guerra Mundial en Europa sobre todo, empieza a desarrollarse el concepto de Seguridad Social, que en su campo de actuaciones recoge también.",
+    "o": [
+      "La creación de los servicios médicos de empresa.",
+      "La realización de las correspondientes inspecciones de trabajo.",
+      "La protección social de los trabajadores.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 279,
+    "q": "En España la Norma básica que regula en la actualidad la materia de Prevención de Riesgos Laborales es la Ley.",
+    "o": [
+      "Ley 31/1997, de 8 de noviembre, de Prevención de Riesgos Laborales.",
+      "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.",
+      "Ley 31/1995, de 5 de noviembre de Prevención de Riesgos Laborales.",
+      "Ley 30/1995, de 5 de noviembre de Prevención de Riesgos Laborales."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 280,
+    "q": "Dentro de la diversificación de Higiene en el trabajo. Si hablamos de la identificación cualitativa y cuantitativa de los agentes nocivos, nos referimos a:",
+    "o": [
+      "Higiene de campo.",
+      "Higiene operativa.",
+      "Higiene Analítica.",
+      "Higiene Teórica."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 281,
+    "q": "Cuál de estos casos no se considera accidente de trabajo",
+    "o": [
+      "Las enfermedades o defectos, padecidos con anterioridad por el trabajador que se agraven como consecuencia del accidente.",
+      "Los que sean debido a dolo o a imprudencia del trabajador accidentado.",
+      "Los que sufra el trabajador al ir o volver del lugar de trabajo.",
+      "Los acaecidos en actos de salvamento y en otros de naturaleza análoga, cuando tengan conexión con el trabajo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 282,
+    "q": "Los trabajadores de la salud deben utilizar por rutina los elementos de protección de barrera, cuando estén en contacto directo con sangre o fluidos corporales. Cuál de estos elementos no es de protección de barrera",
+    "o": [
+      "Mascarillas.",
+      "Guantes.",
+      "Vacunas.",
+      "Batas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 283,
+    "q": "Para reducir al mínimo las lesiones producidas en el personal de la salud por pinchazos y cortes. Es necesario:",
+    "o": [
+      "No encapsular agujas ni objetos cortantes.",
+      "Los objetos punzantes, deberán ser depositados en contenedores apropiados con tapa de seguridad.",
+      "Tomar precaución al utilizarlo y en el momento de limpieza y eliminación.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 284,
+    "q": "Conducta a seguir ante un accidente laboral con exposición a sangre y fluidos corporales contaminados. Cual no es exacta.",
+    "o": [
+      "Lavarse cuidadosamente la herida con abundante agua y jabón.",
+      "Ir al Centro de Salud.",
+      "Comunicar inmediatamente la incidencia a supervisor.",
+      "Comunicarlo a Medicina preventiva"
+    ],
+    "a": 1
+  },
+  {
+    "numero": 285,
+    "q": "En el ámbito laboral se pueden distinguir variantes o modalidades de mobbing, cual es la correcta.",
+    "o": [
+      "Mobbing horizontal.",
+      "Mobbing ascendente.",
+      "Mobbing descendente.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 286,
+    "q": "Una persona afectada por mobbing puede presentar diversos trastornos en su salud, cuál de estos no lo es.",
+    "o": [
+      "Trastornos psicosomáticos.",
+      "Ansiedad.",
+      "Traumatismo.",
+      "Depresión."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 287,
+    "q": "Cuál de las siguientes causas, no pertenece a las causas más importantes del síndrome del burnout (síndrome de quemado)",
+    "o": [
+      "La Edad.",
+      "Turnicidad.",
+      "La psicoterapia.",
+      "La profesión."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 288,
+    "q": "Con la Esterilización se produce la destrucción de todos los gérmenes, incluidos esporas bacterianas. Cual no es correcta",
+    "o": [
+      "Autoclave.",
+      "Calor Seco.",
+      "Productos químicos.",
+      "Óxido de Etileno."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 289,
+    "q": "El objetivo general de información sanitaria del Sistema Nacional de Salud será responder a las necesidades de los siguientes colectivos:",
+    "o": [
+      "Ciudadanos.",
+      "Organizaciones y Asociaciones en el ámbito Sanitario.",
+      "Profesionales.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 290,
+    "q": "En los centros de atención primaria reciben desde administración la hoja de consulta diaria que incluye todos los pacientes que vamos a atender. ¿Qué dato no consta en esa hoja?",
+    "o": [
+      "Numero de Historia.",
+      "Estado civil.",
+      "Edad y sexo.",
+      "Motivo de la Consulta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 291,
+    "q": "Dentro de los documentos clínicos de uso en Atención Primaria, el impreso, para dirigir a otros servicios o a otros centros sanitarios sería:",
+    "o": [
+      "Historia de Enfermería.",
+      "Impreso de citación.",
+      "Impreso de solicitud de pruebas complementarias.",
+      "Historia Médica."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 292,
+    "q": "Cuál de los siguientes no es un documento clínico de uso hospitalario:",
+    "o": [
+      "Informe Médico de Urgencias.",
+      "Registro de nacimiento.",
+      "Impresos de consentimiento informado.",
+      "Orden de tratamiento."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 293,
+    "q": "Las hojas de valoración del paciente, tiene dos partes, la recogida de datos y el registro de los mismos. Se debe realizar:",
+    "o": [
+      "En las 4 horas primeras del ingreso.",
+      "En las 12 horas primeras del ingreso.",
+      "En las 10 horas primeras del ingreso.",
+      "En las 24 horas del ingreso."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 294,
+    "q": "El documento donde deben anotarse las incidencias que se producen a lo largo del día en la asistencia al paciente es:",
+    "o": [
+      "Hoja de Valoración de paciente.",
+      "Informe de Alta de Enfermería.",
+      "Observaciones de Enfermería.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 295,
+    "q": "La historia clínica en Atención Primaria es el documento fundamental de todo el sistema de registro. Incluye:",
+    "o": [
+      "Área Social.",
+      "Área Médica.",
+      "Área Preventiva.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 296,
+    "q": "El código de la historia individual, en la Historia clínica está compuesto por ocho dígitos, cuál de estos no es correcto:",
+    "o": [
+      "Tres últimas cifras del año de nacimiento",
+      "Día del nacimiento.",
+      "Iniciales de los dos apellidos.",
+      "Mes de nacimiento."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 297,
+    "q": "La Persona que utiliza los servicios sanitarios de educación y promoción de la salud, de prevención de enfermedades y de información sanitaria. Se denomina:",
+    "o": [
+      "Paciente.",
+      "Médico Responsable.",
+      "Usuario.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 298,
+    "q": "A la declaración escrita de un médico que dé fe del estado de salud de una persona en un determinado momento. Se le denomina:",
+    "o": [
+      "Consentimiento Informado.",
+      "Documentación clínica.",
+      "Información clínica.",
+      "Certificado Médico."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 299,
+    "q": "No es responsabilidad de la Unidad de Admisión del Hospital:",
+    "o": [
+      "La recepción y registro de las urgencias.",
+      "La recepción y citación de los pacientes para consultas externas.",
+      "Llamar al médico de guardia.",
+      "Recepción, formalización del ingreso y asignación de cama a los pacientes que van a ser hospitalizados."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 300,
+    "q": "Dentro de los documentos no clínicos. Están los intrahospitalarios, cual no pertenece a esta categoría:",
+    "o": [
+      "Solicitud de Informe Médico.",
+      "Solicitud de Dietas.",
+      "Hoja de Seguimiento. Servicio de atención al usuario.",
+      "Solicitud de pruebas complementarias."
+    ],
+    "a": 0
+  }
+]

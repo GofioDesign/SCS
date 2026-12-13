@@ -1,0 +1,3302 @@
+[
+  {
+    "numero": 1,
+    "q": "¿Cuál es el propósito principal de la preparación de alimentos en un comedor?",
+    "o": [
+      "Decorar los platos de manera atractiva.",
+      "Garantizar la satisfacción de los comensales.",
+      "Facilitar la limpieza del comedor.",
+      "Mantener un registro de las ventas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 2,
+    "q": "¿Qué son las \"buenas prácticas de preparación de alimentos\" en un comedor?",
+    "o": [
+      "Uso de ingredientes caros.",
+      "Procedimientos recomendados para manipular, cocinar y servir alimentos de manera segura.",
+      "Decoración elaborada de platos.",
+      "Programación de eventos especiales para comensales."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 3,
+    "q": "¿Qué debe considerarse al planificar un menú en un comedor?",
+    "o": [
+      "La elección de colores para los platos.",
+      "Las restricciones presupuestarias y las preferencias de los comensales.",
+      "La organización de eventos para el personal.",
+      "El registro de temperaturas de almacenamiento."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 4,
+    "q": "¿Cuál es una de las responsabilidades clave en el servicio de alimentos en un comedor?",
+    "o": [
+      "Gestionar la facturación médica.",
+      "Realizar análisis de laboratorio.",
+      "Toma de pedidos y atención al cliente.",
+      "Mantener un registro de suministros de oficina."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 5,
+    "q": "¿Por qué es importante la etiqueta y el protocolo de servicio en un comedor?",
+    "o": [
+      "Para controlar los costos de los alimentos.",
+      "Para prevenir la contaminación cruzada.",
+      "Para garantizar una experiencia agradable para los comensales.",
+      "Para organizar eventos especiales para el personal."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 6,
+    "q": "¿Qué es el maridaje de vinos en el servicio de alimentos?",
+    "o": [
+      "Un programa de lealtad para comensales regulares.",
+      "La combinación adecuada de vinos con platos específicos.",
+      "La gestión de la facturación de bebidas.",
+      "La organización de excursiones para comensales."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 7,
+    "q": "¿Cuál es el propósito de la facturación y el cierre de cuentas en un comedor?",
+    "o": [
+      "Mantener un registro de las temperaturas de almacenamiento.",
+      "Procesar los pagos y calcular las propinas.",
+      "Supervisar la limpieza de las mesas.",
+      "Planificar eventos especiales para comensales."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 8,
+    "q": "¿Qué aspecto es esencial para la atención al cliente en un comedor?",
+    "o": [
+      "Realizar análisis de sangre a los comensales.",
+      "Gestionar la nómina del personal de limpieza.",
+      "Mantener un registro de inventario de alimentos.",
+      "Resolver problemas y quejas de manera efectiva."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 9,
+    "q": "¿Por qué es importante la separación adecuada de residuos en un comedor?",
+    "o": [
+      "Para gestionar eventos especiales.",
+      "Para mantener la higiene en la cocina.",
+      "Para prevenir la contaminación de alimentos.",
+      "Para controlar los costos de los alimentos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 10,
+    "q": "¿Qué es la gestión de residuos en un comedor?",
+    "o": [
+      "La administración de eventos especiales para comensales.",
+      "La gestión de las temperaturas de almacenamiento de alimentos.",
+      "La separación y disposición adecuada de residuos sólidos y líquidos.",
+      "La organización de actividades recreativas para comensales."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 11,
+    "q": "¿Qué se entiende por \"eficiencia en la gestión administrativa\" en un comedor?",
+    "o": [
+      "La organización de eventos especiales para el personal.",
+      "La maximización de la facturación de bebidas.",
+      "La gestión eficaz de recursos y personal para lograr los objetivos del comedor.",
+      "El control de los costos de alimentos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 12,
+    "q": "¿Por qué es importante la formación y desarrollo del personal en un comedor?",
+    "o": [
+      "Para gestionar la nómina del personal de limpieza.",
+      "Para organizar eventos especiales para comensales.",
+      "Para mejorar las habilidades de servicio al cliente y la eficiencia del personal.",
+      "Para controlar los costos de alimentos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 13,
+    "q": "¿Qué son las tecnologías educativas en el contexto del servicio de alimentos?",
+    "o": [
+      "El uso de sistemas de reservas en línea y software de gestión de restaurantes.",
+      "La organización de eventos especiales para comensales.",
+      "La administración de la facturación médica.",
+      "La programación de actividades para el personal."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 14,
+    "q": "¿Por qué es importante la ética y el profesionalismo en un comedor?",
+    "o": [
+      "Para controlar los costos de alimentos.",
+      "Para mejorar las habilidades de servicio al cliente.",
+      "Para mantener la higiene en la cocina.",
+      "Para mantener altos estándares éticos en todas las interacciones y actividades de formación."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 15,
+    "q": "¿Cuál es el propósito principal de la limpieza y el mantenimiento en un entorno de atención médica?",
+    "o": [
+      "Mejorar la calidad de los servicios de atención al paciente.",
+      "Mantener un registro de eventos especiales en el hospital.",
+      "Optimizar la facturación médica.",
+      "Facilitar la organización de actividades recreativas para el personal."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 16,
+    "q": "¿Por qué es importante la limpieza frecuente de superficies en un hospital?",
+    "o": [
+      "Para mantener una apariencia agradable.",
+      "Para prevenir la propagación de infecciones.",
+      "Para gestionar el inventario de suministros.",
+      "Para organizar eventos especiales para pacientes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 17,
+    "q": "¿Qué tipo de productos de limpieza se utilizan comúnmente en entornos de atención médica?",
+    "o": [
+      "Ingredientes para preparar platos gourmet.",
+      "Productos desinfectantes.",
+      "Suministros de oficina.",
+      "Medicamentos para pacientes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 18,
+    "q": "¿Cuál es el objetivo de la desinfección en un entorno de atención médica?",
+    "o": [
+      "Hacer que las superficies brillen.",
+      "Eliminar gérmenes y patógenos para prevenir infecciones.",
+      "Mantener los suministros ordenados y limpios.",
+      "Mantener todo limpio."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 19,
+    "q": "¿Qué es un plan de mantenimiento preventivo en un hospital?",
+    "o": [
+      "Un plan para organizar eventos sociales para el personal.",
+      "Un programa para prevenir la propagación de enfermedades infecciosas.",
+      "Un conjunto de actividades programadas para mantener equipos y sistemas en buen estado de funcionamiento.",
+      "Un plan para gestionar la facturación médica."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 20,
+    "q": "¿Cuál de las siguientes afirmaciones es cierta sobre la limpieza en áreas de atención médica?",
+    "o": [
+      "La limpieza no es necesaria en un entorno sanitario.",
+      "La limpieza debe realizarse solo una vez al mes.",
+      "La limpieza regular es esencial para prevenir infecciones y garantizar la seguridad.",
+      "La limpieza solo es necesaria en el comedor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 21,
+    "q": "¿Por qué es importante el almacenamiento adecuado de productos químicos de limpieza en un hospital?",
+    "o": [
+      "Para mantener un registro de suministros de oficina.",
+      "Para gestionar eventos especiales.",
+      "Para prevenir accidentes y garantizar la seguridad.",
+      "Para organizar excursiones para pacientes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 22,
+    "q": "¿Qué son las \"buenas prácticas de limpieza\" en un entorno de atención médica?",
+    "o": [
+      "La organización del personal de limpieza para que todo esté limpio.",
+      "Procedimientos estándar recomendados para realizar tareas de limpieza de manera segura y efectiva.",
+      "El uso de productos químicos fuertes para una limpieza profunda.",
+      "La gestión de la facturación médica."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 23,
+    "q": "¿Cuál es una responsabilidad clave de los equipos de mantenimiento en un hospital?",
+    "o": [
+      "Gestionar el inventario de los equipos.",
+      "Programar citas para los pacientes.",
+      "Reparar y mantener equipos médicos y sistemas de HVAC.",
+      "Reparar sólo los equipos de laboratorio."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 24,
+    "q": "¿Qué se entiende por \"control de plagas\" en un entorno de atención médica?",
+    "o": [
+      "El monitoreo de pacientes con enfermedades infecciosas.",
+      "Eliminar gérmenes y patógenos para prevenir infecciones.",
+      "La organización de pacientes con enfermedades infecciosas.",
+      "La gestión y prevención de infestaciones de insectos y roedores."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 25,
+    "q": "¿Cuál es una de las formas más efectivas de prevenir la propagación de infecciones en un hospital?",
+    "o": [
+      "Realizar sólo limpieza de superficies.",
+      "Realizar la limpieza de superficies sólo con productos químicos.",
+      "Practicar una buena higiene de manos y superficies limpias.",
+      "Eliminar gérmenes y patógenos de los pacientes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 26,
+    "q": "¿Qué son los procedimientos de seguridad en el trabajo en un hospital?",
+    "o": [
+      "Instrucciones para preparar a los empleados.",
+      "Normas de comportamiento para el personal.",
+      "Reglas para la formación del personal.",
+      "Protocolos y pautas para garantizar la seguridad de los empleados en el lugar de trabajo."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 27,
+    "q": "¿Cuál es la importancia de mantener un registro de las actividades de limpieza y mantenimiento en un hospital?",
+    "o": [
+      "Facilitar la organización de las tareas del hospital.",
+      "Controlar el suministro de productos de limpieza.",
+      "Evaluar y asegurar que se cumplan las tareas de limpieza y mantenimiento necesarias.",
+      "Preparar el material de limpieza y mantenimiento."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 28,
+    "q": "¿Qué es un equipo de respuesta a emergencias en un hospital?",
+    "o": [
+      "Un grupo de voluntarios que responde a situaciones de emergencia.",
+      "Un grupo especializado que responde a situaciones de emergencia, como derrames químicos o incendios.",
+      "Un equipo que coordina las situaciones de emergencia.",
+      "Un equipo encargado de las urgencias del hospital."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 29,
+    "q": "¿Cuál es el propósito principal de la limpieza y el mantenimiento en un entorno de atención médica?",
+    "o": [
+      "Mejorar la calidad de los servicios de atención al paciente.",
+      "Mantener un registro de eventos especiales en el hospital.",
+      "Optimizar la facturación médica.",
+      "Organizar eventos recreativos para el personal médico."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 30,
+    "q": "¿Cuál es el propósito principal del servicio de despensa-almacén en un entorno de atención médica?",
+    "o": [
+      "Preparar platos gourmet para el personal médico.",
+      "Mantener un registro de eventos especiales en el hospital.",
+      "Gestionar de manera eficiente la entrada y salida de artículos alimenticios.",
+      "Organizar actividades recreativas para los pacientes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 31,
+    "q": "¿Por qué es importante llevar un registro de inventario en el almacén de un hospital?",
+    "o": [
+      "Para mantener un registro de eventos especiales en el hospital.",
+      "Para garantizar que siempre haya suficiente equipo médico disponible.",
+      "Para controlar los costos de los alimentos y evitar el desperdicio.",
+      "Para programar citas médicas para los pacientes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 32,
+    "q": "¿Qué tipo de artículos alimenticios se almacenan comúnmente en un hospital?",
+    "o": [
+      "Alimentos perecederos y no perecederos.",
+      "Suministros de oficina.",
+      "Medicamentos para pacientes.",
+      "Alimentos cocinados."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 33,
+    "q": "¿Cuál es la importancia de la rotación de inventario en el almacén de alimentos de un hospital?",
+    "o": [
+      "Organizar los alimentos para que ocupen poco espacio.",
+      "Minimizar la compra de alimentos.",
+      "Mantener un registro de las temperaturas de almacenamiento.",
+      "Garantizar que los alimentos más antiguos se utilicen antes de los nuevos para evitar el desperdicio."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 34,
+    "q": "¿Qué es el control de calidad en el almacén de alimentos?",
+    "o": [
+      "La organización de alimentos perecederos y no perecederos.",
+      "El proceso de evaluar la frescura y la calidad de los productos antes de su distribución.",
+      "El registro de eventos especiales en el hospital.",
+      "La gestión de eventos para pacientes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 35,
+    "q": "¿Cuál es la responsabilidad principal del personal de almacén en un hospital?",
+    "o": [
+      "Realizar análisis de laboratorio de los alimentos.",
+      "Preparar menús especiales para los pacientes.",
+      "Gestionar eficientemente la entrada y salida de artículos alimenticios.",
+      "Programar dietas para el personal médico."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 36,
+    "q": "¿Qué es el sistema FIFO en la gestión de inventario de alimentos?",
+    "o": [
+      "Un sistema de \"First In\" para comprar alimentos.",
+      "Un sistema para programar eventos sociales para el personal médico.",
+      "El método \"First In, First Out\" que implica usar primero los productos más antiguos antes de los nuevos.",
+      "Un sistema de facturación de alimentos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 37,
+    "q": "¿Por qué es importante mantener la temperatura adecuada en el almacén de alimentos?",
+    "o": [
+      "Para mantener la frescura de los alimentos.",
+      "Para mantener la apariencia agradable de los alimentos.",
+      "Para prevenir el crecimiento de bacterias y garantizar la seguridad alimentaria.",
+      "Para poder utilizarlos en eventos especiales para pacientes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 38,
+    "q": "¿Cuál es el propósito de llevar un registro de entrada y salida de artículos alimenticios?",
+    "o": [
+      "Organizar el almacén.",
+      "Controlar los costos de los alimentos y evitar el desperdicio.",
+      "Programar las dietas especiales.",
+      "Mantener un registro de inventario."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 39,
+    "q": "¿Qué son los procedimientos de seguridad en el trabajo en el almacén de alimentos?",
+    "o": [
+      "Normas de etiqueta para el personal.",
+      "Protocolos y pautas para garantizar la seguridad del personal en el lugar de trabajo.",
+      "Instrucciones para preparar alimentos especiales.",
+      "Reglas para el etiquetado de los alimentos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 40,
+    "q": "¿Cuál es la importancia de la etiqueta y el etiquetado adecuado en el almacén de alimentos?",
+    "o": [
+      "Para mantener un registro de productos especiales en el hospital.",
+      "Para evitar el uso de productos químicos en la limpieza.",
+      "Para identificar claramente los productos y sus fechas de vencimiento.",
+      "Para gestionar los alimentos para pacientes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 41,
+    "q": "¿Cuál es el objetivo principal de la organización en el almacén de alimentos?",
+    "o": [
+      "Preparar menús especiales para los pacientes.",
+      "Mantener un registro de las temperaturas de almacenamiento.",
+      "Facilitar las dietas a los pacientes.",
+      "Maximizar la eficiencia y la accesibilidad de los productos alimenticios."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 42,
+    "q": "¿Qué es el aprovisionamiento de alimentos en el contexto del servicio de despensa-almacén?",
+    "o": [
+      "Un sistema para gestionar los suministros necesarios.",
+      "El proceso de seleccionar, comprar y almacenar alimentos y suministros necesarios.",
+      "El registro de todas las compras del hospital.",
+      "Todas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 43,
+    "q": "¿Cuál es la importancia de la colaboración con proveedores en el servicio de despensa-almacén?",
+    "o": [
+      "Mantener un registro del inventario.",
+      "Facilitar la organización de las compras del hospital.",
+      "Garantizar un suministro constante de alimentos de alta calidad y la gestión eficiente de inventario.",
+      "Gestionar eventos para pacientes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 44,
+    "q": "¿Cuál es el propósito principal del control de inventario en el servicio de despensa-almacén?",
+    "o": [
+      "Organizar los costos del material.",
+      "Gestionar de manera eficiente la entrada y salida de suministros y alimentos.",
+      "Garantizar que los materiales estén disponibles.",
+      "Programar las compras necesarias."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 45,
+    "q": "¿Qué es un pedido de suministros en el contexto del servicio de despensa-almacén?",
+    "o": [
+      "Una solicitud para organizar los pedidos.",
+      "Un documento que solicita la entrega de productos y suministros necesarios.",
+      "Un registro de los suministros.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 46,
+    "q": "¿Cuál es la importancia de la gestión de pedidos en un hospital?",
+    "o": [
+      "Mantener un registro de eventos especiales en el hospital.",
+      "Controlar los costos de los alimentos en el comedor.",
+      "Garantizar que los suministros necesarios estén disponibles cuando se requieran.",
+      "Organizar los costos del material."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 47,
+    "q": "¿Qué es el proceso de recepción de suministros en el almacén de un hospital?",
+    "o": [
+      "La organización de los materiales en el almacén.",
+      "La inspección y verificación de la cantidad y calidad de los productos entregados.",
+      "La verificación del almacenamiento de los alimentos.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 48,
+    "q": "¿Por qué es importante llevar un registro de pedidos y entregas en el servicio de despensa-almacén?",
+    "o": [
+      "Para mantener un registro de las compras.",
+      "Para evaluar y rastrear los pedidos y asegurarse de que se cumplan los plazos de entrega.",
+      "Para controlar los costos de los productos.",
+      "Las respuestas A y C son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 49,
+    "q": "¿Qué es la gestión de suministros en el servicio de despensa-almacén?",
+    "o": [
+      "El proceso de selección, adquisición y seguimiento de los suministros necesarios.",
+      "Un sistema para adquirir los suministros.",
+      "Un proceso para seleccionar los suministros de oficina.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 50,
+    "q": "¿Cuál es el propósito de llevar un registro de inventario de suministros en un hospital?",
+    "o": [
+      "Sólo para organizar los almacenes.",
+      "Para controlar los costos de los alimentos en el comedor.",
+      "Para garantizar que siempre haya suficientes suministros disponibles y evitar escasez.",
+      "Para controlar los pedidos de suministros."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 51,
+    "q": "¿Qué son los suministros de \"alto giro\" en el contexto del servicio de despensa-almacén?",
+    "o": [
+      "Suministros utilizados exclusivamente en eventos especiales.",
+      "Suministros que se agotan con frecuencia y se reponen regularmente.",
+      "Suministros utilizados solo en el comedor.",
+      "Suministros destinados a actividades especiales."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 52,
+    "q": "¿Por qué es importante seguir un proceso de aprobación de pedidos en un hospital?",
+    "o": [
+      "Para garantizar que no haya desabastecimiento.",
+      "Para controlar los costos de los pedidos.",
+      "Para garantizar que los pedidos sean autorizados y ajustados al presupuesto.",
+      "Ninguna opción es cierta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 53,
+    "q": "¿Cuál es la importancia de la fecha de vencimiento en la gestión de inventario de suministros en un hospital?",
+    "o": [
+      "Mantener un registro de entradas y salidas de los productos.",
+      "Evaluar la calidad de los suministros.",
+      "Controlar los almacenes de suministros.",
+      "Garantizar que los suministros se utilicen antes de caducar."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 54,
+    "q": "¿Qué es un sistema de seguimiento de inventario en el contexto del servicio de despensa-almacén?",
+    "o": [
+      "Un sistema para organizar los servicios.",
+      "Un sistema de registro que permite rastrear la cantidad y la ubicación de los suministros en tiempo real.",
+      "Un sistema de control de la calidad de los suministros.",
+      "Las respuestas B y C son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 55,
+    "q": "La importancia de la colaboración con proveedores en la gestión de suministros es:",
+    "o": [
+      "Mantener un registro de las entradas de los suministros.",
+      "Garantizar que los suministros se utilicen antes de caducar.",
+      "Garantizar un abastecimiento constante de suministros de alta calidad y la gestión eficiente de inventario.",
+      "Gestionar las citas con los proveedores."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 56,
+    "q": "El propósito principal del control de inventario en el servicio de despensa-almacén es: Señale la opción CORRECTA.",
+    "o": [
+      "Mantener en orden el almacén.",
+      "Gestionar de manera eficiente la entrada y salida de suministros y alimentos.",
+      "Garantizar la adquisición de los suministros.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 57,
+    "q": "¿Qué es un pedido de suministros en el contexto del servicio de despensa-almacén?",
+    "o": [
+      "Un registro de entradas y salidas del almacén.",
+      "Un documento que solicita la entrega de productos y suministros necesarios.",
+      "Un sistema de facturación para el almacén.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 58,
+    "q": "Señale cuál es la importancia de la gestión de pedidos en un hospital.",
+    "o": [
+      "Mantener la cantidad y calidad de los productos entregados.",
+      "Controlar los costos de los alimentos almacenados.",
+      "Garantizar que los suministros necesarios estén disponibles cuando se requieran.",
+      "Controlar la calidad de los productos adquiridos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 59,
+    "q": "¿Cuáles son las características que deben reunir los líderes?",
+    "o": [
+      "Decisión, iniciativa y responsabilidad.",
+      "Inteligencia, capacidad y experiencia profesional.",
+      "Equilibrio emotivo.",
+      "Todas son verdaderas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 60,
+    "q": "La facultad que tienen los sujetos para responder de sus actos, asumirlos y aceptar sus consecuencias, se refiere a:",
+    "o": [
+      "La eficacia.",
+      "La responsabilidad.",
+      "La cooperación.",
+      "Todas son falsas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 61,
+    "q": "El trabajo en equipo y la división del trabajo facilita la eficacia y unas relaciones laborales más fluidas, esta definición hace referencia a:",
+    "o": [
+      "La eficacia.",
+      "La responsabilidad.",
+      "La cooperación.",
+      "Todas son falsas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 62,
+    "q": "Las funciones del líder, en relación al grupo, deben ser:",
+    "o": [
+      "Definir la misión y el papel del grupo.",
+      "Ordenar y controlar los conflictos internos.",
+      "Imbuir el espíritu del grupo.",
+      "Todas son verdaderas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 63,
+    "q": "¿Cuáles son las características que debe tener una reunión para que sea eficaz?",
+    "o": [
+      "Fijar el orden del día.",
+      "Equilibrio emotivo.",
+      "Inteligencia, capacidad y experiencia profesional.",
+      "Ordenar y controlar los conflictos internos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 64,
+    "q": "El personal no sanitario de plantilla de las instituciones sanitarias de la seguridad social se integra en los grupos:",
+    "o": [
+      "Personal técnico.",
+      "Personal de servicios especiales y función administrativa.",
+      "De oficio y subalterno.",
+      "Todas son verdaderas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 65,
+    "q": "Señale la respuesta CORRECTA, \"tienen a su cargo el servicio de la despensa, vigilando la entrada, salida y conservación de los artículos alimenticios. Así mismo, atienden al servicio de ropero y pueden asumir, por delegación administrador, la jefatura del personal que preste servicios de costura, plancha, lavandería y limpieza en general\":",
+    "o": [
+      "Jefe de cocina y comedor.",
+      "Jefe de taller.",
+      "Gobernanta.",
+      "Cocineros."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 66,
+    "q": "El grupo de personal de oficio está compuesto, entre otros, por las siguientes categorías, señale la respuesta VERDADERA:",
+    "o": [
+      "Albañiles.",
+      "Locutores.",
+      "Monitores.",
+      "Profesores de logofonía y logopedia."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 67,
+    "q": "Señale la respuesta CORRECTA, respecto al jefe de personal subalterno le corresponde la ejecución de las siguientes misiones:",
+    "o": [
+      "Vigilará personalmente la limpieza de la institución.",
+      "Cuidará del orden del edificio, dando cuenta a los órganos de dirección sobre los desperfectos o alteraciones que encuentre.",
+      "Instruirá convenientemente al personal a sus órdenes para que la realización de su trabajo sea eficaz y de calidad.",
+      "Todas son verdaderas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 68,
+    "q": "El personal técnico está integrado por los siguientes subgrupos, señale la respuesta FALSA:",
+    "o": [
+      "Personal técnico titulado.",
+      "Personal no titulado.",
+      "El grupo de la función administrativa.",
+      "Otros profesionales."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 69,
+    "q": "Señale la respuesta CORRECTA en relación a las funciones de las costureras:",
+    "o": [
+      "Corte y confección de los uniformes de enfermeras, matronas, auxiliares de clínica, auxiliares administrativos, telefonistas, cocineras, costureras y personal subalterno.",
+      "La limpieza y mantenimiento de las instalaciones de fontanería en general.",
+      "Se ocuparán de la condimentación de víveres, con sujeción al menú y regímenes alimenticios que se les facilite.",
+      "Todas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 70,
+    "q": "Señale la respuesta CORRECTA en relación a las habilidades necesarias para la dirección de grupos de trabajo eficaces:",
+    "o": [
+      "Afrontamiento constructivo del conflicto.",
+      "Comunicación abierta, precisa y eficaz de ideas y sentimientos.",
+      "Confianza, aceptación y apoyo elevados entre los miembros.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 71,
+    "q": "Señale las obligaciones de la gobernanta como jefe de personal:",
+    "o": [
+      "El personal debe identificar fielmente su función, cooperar con el funcionamiento de los servicios y con la consecución de los fines de la unidad en la que se hallen destinados.",
+      "Rendimiento normal en el trabajo, observancia del secreto profesional y cumplimiento de las órdenes recibidas.",
+      "Observar la debida conducta, evitando que sus actos puedan repercutir en descrédito de la institución o de los que a ella pertenezcan.",
+      "Todas son obligaciones de la gobernanta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 72,
+    "q": "La escala de servicios está compuesta por distintas clases, señale la respuesta VERDADERA:",
+    "o": [
+      "Fogoneros.",
+      "Planchadoras.",
+      "Lavanderas.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 73,
+    "q": "Señale la respuesta CORRECTA en relación al tipo de aguja utilizado para tapizar:",
+    "o": [
+      "Una aguja larga.",
+      "Una aguja de guarnicionero.",
+      "Una aguja fina.",
+      "Una aguja especial gruesa de punta redondeada."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 74,
+    "q": "La lavandería es un local:",
+    "o": [
+      "Semihúmedo.",
+      "Seco.",
+      "Húmedo.",
+      "Ventilado."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 75,
+    "q": "El término tejido se aplica:",
+    "o": [
+      "Sólo para telas tejidas.",
+      "Sólo para filamentos e hilos sintéticos.",
+      "Sólo para trenzados, adheridos o bordados.",
+      "Para telas tejidas, filamentos, trenzados, acolchados, prensados, etc."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 76,
+    "q": "Entre las funciones de las lavanderas están:",
+    "o": [
+      "Efectuar trabajos relacionados con el lavado de las ropas.",
+      "Limpiar los locales de los servicios de lavandería.",
+      "Procesar la ropa sucia y contaminada.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 77,
+    "q": "En las zonas de planchado-secado, la altura del techo no deberá ser inferior a:",
+    "o": [
+      "1.5 metros.",
+      "2.5 metros.",
+      "3.5 metros.",
+      "4.5 metros."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 78,
+    "q": "Las gobernantas:",
+    "o": [
+      "Atenderán el servicio de ropero, en cualquier caso.",
+      "Atenderán el servicio de ropero siempre que la ropa sea de uso en la cocina.",
+      "No atenderán al servicio de ropero.",
+      "Atenderán el servicio de ropero cuando afecten al orden y distribución de las ropas que se usen en la institución."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 79,
+    "q": "La limpieza de los locales destinados a los servicios de lavandería será realizada:",
+    "o": [
+      "Por las propias lavanderas.",
+      "Por un servicio especializado.",
+      "Por las limpiadoras.",
+      "Por un servicio externo."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 80,
+    "q": "Los componentes de los instrumentos de costura son:",
+    "o": [
+      "Equipo de costura.",
+      "Las agujas y los alfileres.",
+      "Las tijeras.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 81,
+    "q": "¿Qué características debe tener la ropa hospitalaria?",
+    "o": [
+      "Ser cómoda, suave y una higiene óptima.",
+      "Será holgada, amplia y de tejidos delicados.",
+      "Debe ser cómoda y en todos los casos será de color blanco.",
+      "Todas las respuestas son falsas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 82,
+    "q": "¿Qué factores determinan el tratamiento que se debe dar a la ropa en la lavandería?",
+    "o": [
+      "Uso.",
+      "Color.",
+      "Tejido.",
+      "Las respuestas A, B y C son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 83,
+    "q": "¿Qué tipo de ropa son los pijamas?",
+    "o": [
+      "De línea.",
+      "De forma.",
+      "Lisa.",
+      "Las opciones A y C son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 84,
+    "q": "Las agujas se diferencian por tres características distintas. Señale la respuesta FALSA:",
+    "o": [
+      "Su longitud.",
+      "Su grosor.",
+      "La forma.",
+      "El material."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 85,
+    "q": "En el equipo de costura hay materiales complementarios, señale la respuesta VERDADERA:",
+    "o": [
+      "Una tiza de sastre.",
+      "Un cúter.",
+      "Una cinta métrica.",
+      "Un lápiz."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 86,
+    "q": "Los principales puntos a máquina son:",
+    "o": [
+      "Punto derecho.",
+      "Punto zigzag.",
+      "Surjete.",
+      "Todas las respuestas son verdaderas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 87,
+    "q": "Señale la respuesta CORRECTA en relación al esquema divisional de una cocina de gran volumen:",
+    "o": [
+      "Salsero, entremetier, cuarto frío y pastelero.",
+      "Salsero, asador, pescadero, entremetier, guarnicero, cuarto frío, despensero, pescadería, pastelero, repostero, panadería, potajier, buffetier y bollería.",
+      "Confitería, heladería, entremetier.",
+      "Repostería, salsero, asador."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 88,
+    "q": "¿Cuál de los siguientes profesionales es el responsable directo del área de cocina?",
+    "o": [
+      "Jefe de pastelería.",
+      "Jefe de partida.",
+      "Cocinero.",
+      "Jefe de cocina."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 89,
+    "q": "Indique qué partida desarrolla el siguiente cometido: \"La preparación de todos los platos de carnes y aves, los asados en sus distintas modalidades, las salsas calientes y los fondos oscuros\".",
+    "o": [
+      "Partida de cuarto frío.",
+      "Partida de salsero.",
+      "Partida de entremetier.",
+      "Partida de pescadero."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 90,
+    "q": "Señale las características que debe tener la situación de la cocina hospitalaria:",
+    "o": [
+      "Luminosidad natural y proximidad al comedor.",
+      "Acercamiento al economato y bodega.",
+      "Fácil acceso a proveedores.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 91,
+    "q": "Señale la respuesta CORRECTA: \"Es el que domina la técnica de conservar frutas u otras cosas con azúcar\":",
+    "o": [
+      "Repostero.",
+      "Panadero.",
+      "Bollero.",
+      "Confitero."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 92,
+    "q": "\"Es la persona experta y responsable del lugar donde se trabajan los distintos dulces, y como tal, se encarga de los trabajos más delicados o de difícil ejecución\":",
+    "o": [
+      "Dulcero.",
+      "Repostero.",
+      "Pastelero.",
+      "Confitero."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 93,
+    "q": "Señale las principales funciones del cuarto frío:",
+    "o": [
+      "Despiece, limpieza y fraccionamiento todas las carnes.",
+      "Sopas, cremas y consomés.",
+      "Asados en general.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 94,
+    "q": "¿A qué se le conoce como marmitón?",
+    "o": [
+      "El cuarto de verduras.",
+      "El cocedero de mariscos.",
+      "El fregadero de cocina.",
+      "La plonge."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 95,
+    "q": "¿Cuáles son las especialidades que complementan la brigada de cocina? Señale la respuesta FALSA.",
+    "o": [
+      "Asador.",
+      "Pescadero.",
+      "Potagier.",
+      "Cuarto de verduras."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 96,
+    "q": "¿Quién se encarga de la preparación de pastas y arroces?",
+    "o": [
+      "Partida de salsero.",
+      "Partida de entremetier.",
+      "Partida de arrocero.",
+      "Pinche de cocina."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 97,
+    "q": "La dotación del salsero, señale la respuesta CORRECTA:",
+    "o": [
+      "Baño María.",
+      "Freidoras.",
+      "Breseras.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 98,
+    "q": "Realizar el plan de trabajo semanal, marcando los descansos semanales y vacacionales que procedan, es función de:",
+    "o": [
+      "Jefe de pastelería.",
+      "Jefe de cocina.",
+      "Jefe de partida.",
+      "Cocinero."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 99,
+    "q": "La partida del entremetier se compone de:",
+    "o": [
+      "Un jefe de partida, un cocinero, dos ayudantes - pinches.",
+      "Un jefe de partida, dos cocineros, dos ayudantes - pinches.",
+      "Un jefe de partida, dos cocineros, tres ayudantes.",
+      "Un maestro pastelería, tres oficiales, un ayudante."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 100,
+    "q": "\"Quién a base de harina, agua, grasas y/u otros elementos confecciona pasta que rellena o mezcla con productos dulces o salados\". Señale la respuesta CORRECTA:",
+    "o": [
+      "Dulcero.",
+      "Heladero.",
+      "Pastelero.",
+      "Repostero."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 101,
+    "q": "¿Cómo se realizará la limpieza de equipos y zonas que estén en contacto con instalaciones eléctricas?",
+    "o": [
+      "Se utilizarán productos no conductivos y se evitará derramar agua sobre ellos.",
+      "Se utilizarán productos conductivos y se evitará derramar agua sobre ellos.",
+      "Se desconectarán de la corriente y se limpiarán con agua abundante y jabón neutro.",
+      "Se utilizarán productos conductivos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 102,
+    "q": "El servicio de alimentación es el responsable de proporcionar y elaborar las dietas apropiadas a los pacientes ingresados en el centro hospitalario, atendiendo a las prescripciones médicas. Respecto a las funciones propias de este servicio, señale la respuesta CORRECTA:",
+    "o": [
+      "Adquisición y almacenamiento de los alimentos.",
+      "Preparación de las comidas.",
+      "Presentación de las comidas con el mejor aspecto posible.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 103,
+    "q": "Indique las áreas que se suelen establecer en una cocina. Señale la respuesta FALSA:",
+    "o": [
+      "De almacén: general, de utensilios y cámaras frigoríficas.",
+      "De preparados: carnes, pescados y verduras.",
+      "De cocción.",
+      "Materias primas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 104,
+    "q": "Indique las fases del procesado de alimentos, señale la respuesta CORRECTA:",
+    "o": [
+      "La recepción y almacenamiento de los productos.",
+      "Coste de la preparación de los alimentos.",
+      "Recursos humanos disponibles en la cocina.",
+      "Coste de materias primas en función de la temporada."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 105,
+    "q": "Para llevar a cabo un mejor proceso de lavado, en los lavavajillas se suelen usar tres productos. Señale la respuesta CORRECTA:",
+    "o": [
+      "Detergente.",
+      "Sal.",
+      "Líquido abrillantador.",
+      "Todas las respuestas correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 106,
+    "q": "Las operaciones de limpieza de vajilla requieren de varios tiempos, indique la respuesta CORRECTA:",
+    "o": [
+      "Lavado con agua fría y caliente que contenga detergente.",
+      "Aclarado con agua caliente a temperatura de 82ºC como mínimo.",
+      "Tratamiento germicida.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 107,
+    "q": "La limpieza de la picadora de hielo requiere, indica la respuesta CORRECTA:",
+    "o": [
+      "Un buen secado y abrillantado.",
+      "Se llena de agua caliente añadiendo un chorro de vinagre.",
+      "Si tiene café, se vaciará en un plato y se procederá a enjabonarla y aclararla con agua tibia.",
+      "Con desengrasantes, agua y lejía."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 108,
+    "q": "Indique la respuesta CORRECTA: \"se usa para que funcione óptimamente el sistema de descalcificación del agua, pues esto facilita la limpieza\":",
+    "o": [
+      "El detergente.",
+      "La sal.",
+      "El líquido abrillantador.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 109,
+    "q": "El espacio destinado a la cocina deberá cumplir una serie de requisitos. Señale la respuesta CORRECTA:",
+    "o": [
+      "Se dispondrá de 0.7m²/unidad de comida, con un mínimo de 30 m².",
+      "Se ubicará en un lugar que resulte centrado respecto a las zonas de hospitalización.",
+      "Se establecerán circuitos independientes para la salida de comida preparada y otro para los desperdicios y restos.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 110,
+    "q": "\"Tiene como misión principal, impedir, después del lavado, la formación de gotas de agua en la vajilla, así como la de dar brillo a sus superficies\":",
+    "o": [
+      "El detergente.",
+      "La sal.",
+      "El abrillantador.",
+      "El antigrasa."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 111,
+    "q": "¿Cuáles son las ventajas de los ciclos de menús?, indique la respuesta CORRECTA:",
+    "o": [
+      "Reducir el tiempo que se dedica a la planificación del menú.",
+      "Simplifica las compras.",
+      "Se puede aprovechar el reducido coste de los productos de temporada.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 112,
+    "q": "La distribución de las comidas se realiza atendiendo a dos sistemas generalizados de emplatado. Indique la respuesta CORRECTA:",
+    "o": [
+      "Descentralizado y centralizado.",
+      "Empresa externa.",
+      "Empresa interna.",
+      "Empresas de catering."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 113,
+    "q": "¿Qué son los ciclos de menús?",
+    "o": [
+      "Son aquellos que rotan dependiendo de una pauta.",
+      "Son aquellos menús para festivos.",
+      "Son aquellos menús que varían entre dos o varias semanas.",
+      "Son aquellos menús especiales."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 114,
+    "q": "Indique la respuesta CORRECTA: \"El procedimiento de limpieza consistirá en desmontar la tolva, que está sujeta con unos tornillos que hay que aflojar para sacarla\". ¿A qué tipo de limpieza corresponde dicho procedimiento?",
+    "o": [
+      "Limpieza de picadora de hielo.",
+      "Limpieza de termo para leche.",
+      "Limpieza de molinillo dosificador del café.",
+      "Limpieza de plancha."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 115,
+    "q": "¿Cuál de las siguientes opciones es una máquina comúnmente utilizada en la cocina hospitalaria para cortar y picar alimentos?",
+    "o": [
+      "Horno.",
+      "Licuadora.",
+      "Autoclave.",
+      "Microondas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 116,
+    "q": "¿Qué máquina de cocina se usa comúnmente para cocinar al vapor alimentos en una cocina hospitalaria?",
+    "o": [
+      "Grill.",
+      "Exprimidor de cítricos.",
+      "Vaporera.",
+      "Horno de convección."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 117,
+    "q": "¿Cuál de las siguientes herramientas de cocina se utiliza para medir con precisión pequeñas cantidades de ingredientes líquidos?",
+    "o": [
+      "Taza medidora.",
+      "Termómetro infrarrojo.",
+      "Cuchara de madera.",
+      "Mortero y maja."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 118,
+    "q": "¿Qué tipo de maquinaria de cocina se emplea típicamente para calentar líquidos y salsas de manera controlada?",
+    "o": [
+      "Licuadora.",
+      "Estufa.",
+      "Microondas.",
+      "Batidora de mano."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 119,
+    "q": "¿Qué herramienta de cocina se utiliza para voltear alimentos en una sartén o en una parrilla?",
+    "o": [
+      "Tenedor.",
+      "Tapa.",
+      "Batidor.",
+      "Espátula."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 120,
+    "q": "De las siguientes máquinas, ¿cuál se utiliza para mezclar ingredientes líquidos y sólidos de manera uniforme?",
+    "o": [
+      "Horno.",
+      "Batidora.",
+      "Tostadora.",
+      "Espátula."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 121,
+    "q": "¿Qué se usa, comúnmente, en la cocina para mantener los alimentos a una temperatura específica durante un período prolongado?",
+    "o": [
+      "Microondas.",
+      "Tostadora.",
+      "Horno de convección.",
+      "Baño María."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 122,
+    "q": "El \"SAUTÉ\" se usa para:",
+    "o": [
+      "Preparar caldos y fondos, principalmente consomés.",
+      "No es un utensilio de cocina.",
+      "Rehogar, saltear y estofar géneros.",
+      "Como su nombre indica, para elaborar patatas \"Sautignon\"."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 123,
+    "q": "¿Cuál de las siguientes máquinas de cocina se usa para la cocción a presión de alimentos, permitiendo tiempos de cocción más cortos y conservando nutrientes?",
+    "o": [
+      "Grill.",
+      "Horno de convección.",
+      "Autoclave.",
+      "Exprimidor de cítricos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 124,
+    "q": "¿Qué herramienta de cocina se utiliza comúnmente para medir temperaturas internas de alimentos y líquidos?",
+    "o": [
+      "Termómetro de cocina.",
+      "Balanza.",
+      "Rodillo de amasar.",
+      "Ninguna es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 125,
+    "q": "¿Cuál de las siguientes máquinas se utiliza para cortar alimentos en rodajas delgadas y uniformes?",
+    "o": [
+      "Tostadora.",
+      "Rallador.",
+      "Procesador de alimentos.",
+      "Licuadora."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 126,
+    "q": "¿Cuál de las siguientes máquinas de cocina se utiliza para hacer puré de alimentos?",
+    "o": [
+      "Tostadora.",
+      "Procesador de alimentos.",
+      "Batidora de mano.",
+      "Microondas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 127,
+    "q": "¿Qué máquina de cocina se utiliza para cocinar alimentos sumergiéndolos en aceite caliente?",
+    "o": [
+      "Horno de convección.",
+      "Plancha.",
+      "Freidora.",
+      "Microondas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 128,
+    "q": "¿Qué herramienta de cocina se utiliza para recoger y transferir alimentos cortados a un plato o recipiente?",
+    "o": [
+      "Pinzas.",
+      "Tostadora.",
+      "Tenedor.",
+      "Cuchillo de chef."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 129,
+    "q": "¿Cuál de las siguientes máquinas se usa comúnmente para mantener alimentos calientes antes de servirlos en una cocina hospitalaria?",
+    "o": [
+      "Microondas.",
+      "Horno de convección.",
+      "Mesa caliente.",
+      "Exprimidor de cítricos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 130,
+    "q": "¿Cuál de las siguientes máquinas se utiliza para enfriar rápidamente alimentos cocidos y evitar la proliferación de bacterias?",
+    "o": [
+      "Horno de convección.",
+      "Congelador rápido.",
+      "Roner sous-vide.",
+      "Molino coloidal."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 131,
+    "q": "¿Cuál es el objetivo principal de la dieta basal?",
+    "o": [
+      "Promover la pérdida de peso.",
+      "Mantener el equilibrio de nutrientes en personas sanas.",
+      "Tratar enfermedades crónicas.",
+      "Aumentar la ingesta de calorías."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 132,
+    "q": "¿Cuál de los siguientes NO es un macronutriente?",
+    "o": [
+      "Proteínas.",
+      "Vitaminas.",
+      "Hidratos de carbono.",
+      "Grasas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 133,
+    "q": "¿Cuál de las siguientes NO es una función principal de las proteínas en el cuerpo humano?",
+    "o": [
+      "Estructura y reparación de tejidos.",
+      "Fuente principal de energía.",
+      "Enzimas para procesos químicos.",
+      "Sistema inmunológico."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 134,
+    "q": "¿Qué tipo de dieta se prescribe para reducir la ingesta de sodio en pacientes hipertensos?",
+    "o": [
+      "Dieta hipoproteica.",
+      "Dieta hipercalórica.",
+      "Dieta hiposódica.",
+      "Dieta hiperproteica."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 135,
+    "q": "¿Cuál de los siguientes NO es un tipo de textura modificada en las dietas para disfagia?",
+    "o": [
+      "Líquida.",
+      "Blanda.",
+      "Normal.",
+      "Pura."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 136,
+    "q": "¿Cuál de los siguientes alimentos es una fuente principal de hidratos de carbono complejos?",
+    "o": [
+      "Pan blanco.",
+      "Arroz integral.",
+      "Galletas azucaradas.",
+      "Helado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 137,
+    "q": "¿Cuál de las siguientes grasas se considera saludable en cantidades moderadas?",
+    "o": [
+      "Grasas saturadas.",
+      "Grasas trans.",
+      "Grasas monoinsaturadas.",
+      "Grasas transaturadas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 138,
+    "q": "¿Qué tipo de dieta se prescribe para pacientes con diabetes tipo 2?",
+    "o": [
+      "Dieta alta en azúcar.",
+      "Dieta cetogénica.",
+      "Dieta baja en carbohidratos.",
+      "Dieta alta en grasas saturadas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 139,
+    "q": "¿Cuál es el propósito principal de las dietas de restricción de nutrientes?",
+    "o": [
+      "Promover la pérdida de peso.",
+      "Mantener el equilibrio de nutrientes en personas sanas.",
+      "Tratar enfermedades específicas.",
+      "Aumentar la ingesta de calorías."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 140,
+    "q": "¿Qué nutriente proporciona la mayor cantidad de calorías por gramo?",
+    "o": [
+      "Proteínas.",
+      "Carbohidratos.",
+      "Grasas.",
+      "Fibra dietética."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 141,
+    "q": "¿Cuál de las siguientes dietas terapéuticas se usa comúnmente para tratar la enfermedad celíaca?",
+    "o": [
+      "Dieta cetogénica.",
+      "Dieta sin gluten.",
+      "Dieta alta en sodio.",
+      "Dieta baja en proteínas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 142,
+    "q": "¿Qué porcentaje de la dieta diaria deben ser de carbohidratos según las pautas dietéticas recomendadas?",
+    "o": [
+      "5-10%.",
+      "20-30%.",
+      "40-50%.",
+      "55-60%."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 143,
+    "q": "¿Cuál es el papel principal de los carbohidratos en la dieta?",
+    "o": [
+      "Proporcionar energía.",
+      "Construir tejidos musculares.",
+      "Facilitar la absorción de calcio.",
+      "Regular el colesterol."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 144,
+    "q": "Para la elaboración de platos triturados de consumo inmediato debemos tener en cuenta lo siguiente:",
+    "o": [
+      "Una vez triturado el alimento permanecerá en la mesa caliente hasta su consumo.",
+      "Se procederá a su triturado y posterior ebullición.",
+      "El alimento triturado debe permanecer tapado.",
+      "Ninguna de las respuestas son correctas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 145,
+    "q": "La leche, carne, huevos y pescados:",
+    "o": [
+      "Tienen una función reguladora porque son ricos en vitaminas y minerales.",
+      "Tienen una función energética porque son ricos en hidratos de carbono y grasas.",
+      "Tienen una función plástica puesto que son ricos en proteínas de alto valor biológico.",
+      "No tienen ninguna de las funciones descritas anteriormente."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 146,
+    "q": "¿Cuál de las siguientes dietas se utiliza para controlar la hipertensión arterial?",
+    "o": [
+      "Dieta hipoproteica.",
+      "Dieta hipocalórica.",
+      "Dieta hiposódica.",
+      "Dieta hipercalórica."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 147,
+    "q": "¿Qué es importante hacer antes de cortar alimentos en una cocina hospitalaria?",
+    "o": [
+      "Descongelarlos completamente.",
+      "Lavarlos a fondo.",
+      "Cocinarlos parcialmente.",
+      "Marinarlos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 148,
+    "q": "¿Cuál es una técnica adecuada de descongelación de alimentos?",
+    "o": [
+      "Dejarlos a temperatura ambiente durante horas.",
+      "Cocinarlos directamente desde congelados.",
+      "Descongelar en el refrigerador.",
+      "Sumergir en agua caliente."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 149,
+    "q": "¿Cuál es una de las principales razones para lavar adecuadamente los alimentos en una cocina hospitalaria?",
+    "o": [
+      "Darles un mejor sabor.",
+      "Eliminar gérmenes y contaminantes.",
+      "Hacer que se vean más atractivos.",
+      "Acelerar el proceso de cocción."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 150,
+    "q": "¿Qué se debe hacer antes de manipular alimentos en una cocina hospitalaria?",
+    "o": [
+      "Usar guantes de látex.",
+      "Lavar las manos adecuadamente.",
+      "Usar una bata de chef.",
+      "Usar una mascarilla."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 151,
+    "q": "¿Cuál es una técnica adecuada para conservar alimentos en una cocina hospitalaria?",
+    "o": [
+      "Dejar los alimentos a temperatura ambiente durante horas.",
+      "Guardar los alimentos en un lugar oscuro.",
+      "Utilizar recipientes herméticos.",
+      "Dejar los alimentos al aire libre."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 152,
+    "q": "¿Cuál es la finalidad de etiquetar adecuadamente los alimentos en una cocina hospitalaria?",
+    "o": [
+      "Para que se vean más organizados.",
+      "Facilitar la identificación de ingredientes.",
+      "Prevenir alergias alimentarias.",
+      "Indicar la fecha de preparación y vencimiento."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 153,
+    "q": "¿Qué se debe evitar al descongelar alimentos en una cocina hospitalaria?",
+    "o": [
+      "Utilizar un microondas.",
+      "Dejarlos al aire libre.",
+      "Sumergirlos en agua caliente.",
+      "Descongelar en el refrigerador."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 154,
+    "q": "Señale la técnica adecuada para cortar alimentos de manera segura en una cocina hospitalaria.",
+    "o": [
+      "Usar cuchillos sin filo.",
+      "Mantener los dedos cerca de la hoja del cuchillo.",
+      "Usar tablas de cortar inestables.",
+      "Utilizar un movimiento de corte controlado."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 155,
+    "q": "¿Qué se debe hacer con los alimentos cocidos que no se consumen de inmediato en una cocina hospitalaria?",
+    "o": [
+      "Dejarlos a temperatura ambiente.",
+      "Refrigerarlos de inmediato.",
+      "Reutilizarlos en la próxima comida.",
+      "Dejarlos en el horno caliente."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 156,
+    "q": "¿Cuál es el propósito principal de descongelar alimentos en el refrigerador?",
+    "o": [
+      "Acelerar el proceso de descongelación.",
+      "Evitar el crecimiento de bacterias.",
+      "Mantener los alimentos más fríos.",
+      "Darles sabor a los alimentos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 157,
+    "q": "Indique una técnica adecuada para prevenir la contaminación cruzada en una cocina hospitalaria.",
+    "o": [
+      "Usar el mismo cuchillo para cortar carne y verduras.",
+      "Limpiar las superficies con la misma esponja.",
+      "Almacenar alimentos crudos sobre alimentos cocidos.",
+      "Utilizar tablas de cortar separadas para diferentes tipos de alimentos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 158,
+    "q": "¿Qué es importante hacer al almacenar alimentos en una cocina hospitalaria para garantizar su frescura?",
+    "o": [
+      "Dejar los alimentos en envases abiertos.",
+      "Mantener la nevera a una temperatura alta.",
+      "Rotar los alimentos según su fecha de vencimiento.",
+      "Dejar los alimentos fuera del refrigerador durante la noche."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 159,
+    "q": "¿Cuál es el propósito de utilizar termómetros de alimentos en una cocina hospitalaria?",
+    "o": [
+      "Medir la temperatura ambiente.",
+      "Controlar la humedad en el ambiente.",
+      "Verificar la temperatura interna de los alimentos.",
+      "Calibrar el horno."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 160,
+    "q": "La técnica adecuada para descongelar alimentos en el microondas en una cocina hospitalaria es:",
+    "o": [
+      "Usar una potencia baja.",
+      "Dejarlos en el microondas durante horas.",
+      "Descongelar directamente en la parrilla.",
+      "Sumergir en agua fría."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 161,
+    "q": "¿Cuál es el propósito de utilizar tablas de cortar de colores diferentes en una cocina hospitalaria?",
+    "o": [
+      "Agregar un toque estético a la cocina.",
+      "Facilitar la limpieza.",
+      "Evitar la contaminación cruzada entre tipos de alimentos.",
+      "Hacer que los alimentos se vean más apetitosos."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 162,
+    "q": "¿Qué organismo en España es responsable de la regulación de los comedores colectivos?",
+    "o": [
+      "Ministerio de agricultura.",
+      "Ministerio de sanidad.",
+      "Ministerio de educación.",
+      "Ministerio de trabajo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 163,
+    "q": "¿Cuál es el propósito principal del reglamento técnico sanitario de comedores colectivos?",
+    "o": [
+      "Promover la gastronomía local.",
+      "Garantizar la seguridad alimentaria.",
+      "Fomentar la competencia entre los establecimientos.",
+      "Reducir el costo de los servicios de catering."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 164,
+    "q": "¿Cuál es uno de los principales riesgos asociados a la manipulación de alimentos en comedores colectivos?",
+    "o": [
+      "Pérdida de sabor.",
+      "Incremento de la producción.",
+      "Contaminación alimentaria.",
+      "Mayor rentabilidad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 165,
+    "q": "¿Qué significan las siglas APPCC?",
+    "o": [
+      "Análisis de procedimientos de prevención de control de calidad.",
+      "Análisis de peligros y puntos de control críticos.",
+      "Aprobación de pruebas y prácticas de control de calidad.",
+      "Acuerdo de producción y prevención de contaminación."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 166,
+    "q": "¿Cuál es el primer paso en el desarrollo de un plan APPCC?",
+    "o": [
+      "Identificar los peligros.",
+      "Establecer límites críticos.",
+      "Verificar los registros.",
+      "Realizar una auditoría interna."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 167,
+    "q": "¿Qué se debe hacer una vez que se identifican los peligros en un plan APPCC?",
+    "o": [
+      "Ignorarlos si son poco probables.",
+      "Evaluar la probabilidad de que ocurran.",
+      "Establecer límites críticos.",
+      "Esperar a que se presente un problema."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 168,
+    "q": "¿Cuál es el propósito de establecer límites críticos en un plan APPCC?",
+    "o": [
+      "Definir quién es responsable de la seguridad alimentaria.",
+      "Determinar cuándo se debe tomar una medida correctiva.",
+      "Limitar la cantidad de alimentos que se sirven.",
+      "Reducir los costos de producción."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 169,
+    "q": "¿Qué se debe hacer después de establecer límites críticos en un plan APPCC?",
+    "o": [
+      "Realizar un análisis de peligros.",
+      "Documentar los procedimientos de limpieza.",
+      "Monitorear los puntos de control críticos.",
+      "Planificar el menú del comedor."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 170,
+    "q": "¿Cuál es uno de los principios clave de un plan APPCC?",
+    "o": [
+      "Reducir la cantidad de personal necesario.",
+      "Tomar medidas correctivas solo cuando sea necesario.",
+      "Identificar y prevenir los peligros alimentarios.",
+      "Aumentar la velocidad de producción."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 171,
+    "q": "¿Cuál es el objetivo de la etapa de verificación en un plan APPCC?",
+    "o": [
+      "Documentar todos los procedimientos.",
+      "Evaluar si el plan se está siguiendo adecuadamente.",
+      "Realizar pruebas de sabor en las comidas.",
+      "Aumentar la producción de alimentos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 172,
+    "q": "De las siguientes opciones, ¿quién es el responsable de implementar un plan APPCC en un comedor colectivo?",
+    "o": [
+      "Solo el chef principal.",
+      "El personal de limpieza.",
+      "Todos los empleados que manipulan alimentos.",
+      "Un auditor externo."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 173,
+    "q": "¿Cuál de las siguientes NO es una medida correctiva común en un plan APPCC?",
+    "o": [
+      "Retirar un producto defectuoso.",
+      "Capacitar al personal.",
+      "Aumentar el precio de las comidas.",
+      "Realizar una limpieza exhaustiva."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 174,
+    "q": "¿Cuál de las siguientes NO es una buena práctica en la recepción de alimentos en un comedor colectivo?",
+    "o": [
+      "Verificar las fechas de caducidad.",
+      "Almacenar productos perecederos a temperatura ambiente.",
+      "Inspeccionar visualmente los alimentos.",
+      "Rechazar productos en mal estado."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 175,
+    "q": "¿Qué se debe hacer si se encuentra un producto en mal estado durante la recepción de alimentos en un comedor colectivo?",
+    "o": [
+      "Utilizarlo de todas formas.",
+      "Guardarlo en un lugar fresco.",
+      "Rechazarlo y documentar la incidencia.",
+      "Cocinarlo a alta temperatura."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 176,
+    "q": "En la organización de cocina, ¿cuál es el propósito de la fase de emplatado?",
+    "o": [
+      "Preparar los ingredientes principales.",
+      "Llevar los platos a la mesa de los comensales.",
+      "Servir la comida en platos individuales.",
+      "Limpiar los utensilios de cocina."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 177,
+    "q": "¿Cuál es una de las principales ventajas de la cocina hospitalaria centralizada?",
+    "o": [
+      "Mayor variedad de menús.",
+      "Mayor control de porciones.",
+      "Menor eficiencia en la producción.",
+      "Menor calidad de los alimentos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 178,
+    "q": "¿Qué etapa de la organización de cocina implica la preparación de los alimentos?",
+    "o": [
+      "Emplatado.",
+      "Distribución.",
+      "Preparación.",
+      "Limpieza."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 179,
+    "q": "¿Qué etapa de la organización de cocina implica la limpieza de los utensilios y equipos?",
+    "o": [
+      "Preparación.",
+      "Emplatado.",
+      "Distribución.",
+      "Limpieza."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 180,
+    "q": "¿Cuál es la última etapa en la organización de cocina antes de que la comida se sirva a los comensales?",
+    "o": [
+      "Preparación.",
+      "Emplatado.",
+      "Distribución.",
+      "Limpieza."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 181,
+    "q": "¿Qué significa el concepto de \"marcha adelante\" en la cocina?",
+    "o": [
+      "Cocinar solo alimentos fríos.",
+      "Mantener un flujo constante de trabajo.",
+      "Retroceder en el proceso de preparación.",
+      "Cocinar solo platos principales."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 182,
+    "q": "En la cocina hospitalaria centralizada, ¿qué se busca lograr con la estandarización de recetas?",
+    "o": [
+      "Mayor variedad de platos.",
+      "Menor control de calidad.",
+      "Consistencia en la preparación de alimentos.",
+      "Mayor desperdicio de ingredientes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 183,
+    "q": "¿Cuál es uno de los desafíos más comunes en la organización de cocina en entornos hospitalarios?",
+    "o": [
+      "Falta de personal de limpieza.",
+      "Falta de ingredientes frescos.",
+      "Cumplir con las necesidades dietéticas de los pacientes.",
+      "No hay desafíos en la organización de cocina."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 184,
+    "q": "¿Qué objetivo se busca al implementar un sistema de distribución eficiente en una cocina hospitalaria centralizada?",
+    "o": [
+      "Aumentar el costo de producción.",
+      "Reducir el desperdicio de alimentos.",
+      "Generar una mayor variedad de platos.",
+      "Minimizar el control de porciones."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 185,
+    "q": "¿Cuál es una de las principales consideraciones en la distribución de alimentos en un hospital?",
+    "o": [
+      "Servir los alimentos a temperatura ambiente.",
+      "Entregar los alimentos de manera oportuna y segura.",
+      "No considerar las restricciones dietéticas de los pacientes.",
+      "Distribuir los alimentos solo una vez al día."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 186,
+    "q": "¿Qué significa \"marcha atrás\" en el contexto de la cocina hospitalaria?",
+    "o": [
+      "Preparar los alimentos antes del servicio.",
+      "Reducir la producción de alimentos.",
+      "Servir la comida después del horario establecido.",
+      "Deshacerse de ingredientes no utilizados."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 187,
+    "q": "¿Por qué es importante la estandarización de recetas en la cocina hospitalaria centralizada?",
+    "o": [
+      "Para aumentar la variedad de platos.",
+      "Para reducir la eficiencia en la producción.",
+      "Para garantizar la consistencia en la calidad de los alimentos.",
+      "Para aumentar el desperdicio de ingredientes."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 188,
+    "q": "Las ventajas de la cocina centralizada, frente a la descentralizada, son las siguientes:",
+    "o": [
+      "Ahorro de materia prima.",
+      "Mayor higiene.",
+      "Mejor presentación y temperatura adecuada en el momento de la distribución.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 189,
+    "q": "Los fogones en cocina, según su fuente de energía o combustibles, pueden ser:",
+    "o": [
+      "De propano, gas ciudad, gasoil, eléctricos y carbón mineral.",
+      "Nitrógeno.",
+      "Queroseno.",
+      "Ninguna de las respuestas anteriores son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 190,
+    "q": "Entre los generadores de calor se encuentran:",
+    "o": [
+      "La salmantina.",
+      "La purrusalda.",
+      "Metacrilato.",
+      "Mesas calientes, freidoras y baños María."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 191,
+    "q": "¿Qué es la prusiana en cocina?",
+    "o": [
+      "Generalmente zona destinada para conservar las cremas prusianas.",
+      "Generador de calor que funciona con calor vegetal.",
+      "Pieza de hierro caliente que se utiliza para marcar la crema pastelera.",
+      "Tratamiento de vacío a carnes muy grasas."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 192,
+    "q": "La mesa caliente, en cocina, se utiliza para:",
+    "o": [
+      "Cocinar asados en gastronorm por encima de temperaturas de 150º C.",
+      "Calentamiento a temperaturas menores de 100º C, es un mueble metálico.",
+      "Aparato que se utiliza en cuarto frío de pescadería, para el marisco que se consume en caliente.",
+      "No se utiliza ese mueble en cocina en ningún caso."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 193,
+    "q": "¿Qué condiciones deben tener las cámaras frigoríficas?",
+    "o": [
+      "Superficies impermeables y de fácil limpieza.",
+      "Las puertas con cierres herméticos y aperturas exteriores e interiores.",
+      "Todas los estantes serán desmontables y de fácil limpieza.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 194,
+    "q": "¿Cuál de estas afirmaciones es INCORRECTA?",
+    "o": [
+      "Las carnes congeladas son sometidas al frío hasta que alcancen los -12º C y -18º C.",
+      "Los pescados congelados, en menos de 2 horas pasarán de 0º C a -5º C.",
+      "Las verduras congeladas pueden tener gusanos para su congelación, ya que el frío los mata.",
+      "Las hortalizas deben estar frescas y en perfectas condiciones para congelarlas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 195,
+    "q": "¿Cuál de estas hortalizas se producen en todas las estaciones?",
+    "o": [
+      "Tomates.",
+      "Zanahorias.",
+      "Puerros.",
+      "Calabacines."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 196,
+    "q": "¿Qué fruta se da todo el año?",
+    "o": [
+      "Manzanas.",
+      "Peras.",
+      "Naranjas.",
+      "Plátanos."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 197,
+    "q": "¿Cuál de los siguientes NO es un cuchillo de uso en cocina, como norma general?",
+    "o": [
+      "Cebollero.",
+      "Naife.",
+      "Puntilla.",
+      "Deshuesador."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 198,
+    "q": "Qué tipos de corte se pueden utilizar en las verduras: Señale la opción CORRECTA.",
+    "o": [
+      "Brunoisse.",
+      "Juliana.",
+      "Mirepoix.",
+      "Todos son cortes de verduras."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 199,
+    "q": "Para una persona adulta, sin restricciones, ¿qué cantidad de pasta se pondría como guarnición?",
+    "o": [
+      "90 gramos.",
+      "150 gramos.",
+      "Si es italiano, el doble que un español, 200 gramos.",
+      "200 gramos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 200,
+    "q": "¿Cómo debemos limpiar un rape?",
+    "o": [
+      "Desescamar solamente.",
+      "Destripar, dejando la cabeza.",
+      "Descabezar y tirar de la piel desde la cabeza hacia abajo.",
+      "No se limpia, se cocina entero."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 201,
+    "q": "Qué norma debe seguir un manipulador de alimentos:",
+    "o": [
+      "Puede fumar si no lo ven.",
+      "Se puede ir al baño con guantes y lavarse las manos con ellos puestos.",
+      "Se debe llevar una buena higiene personal, usar ropa de colores claros y gorro.",
+      "La ropa debe ser oscura para evitar no se note la suciedad."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 202,
+    "q": "Con respecto a los uniformes de personal, ¿cuál de los siguientes se debe de mantener en soportes o percha?",
+    "o": [
+      "Chaquetillas de cocinero.",
+      "Delantales.",
+      "Pantalón de cocinero.",
+      "Personal de recepción."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 203,
+    "q": "La ropa una vez lavada, ¿dónde se coloca?",
+    "o": [
+      "En el comedor, si son manteles.",
+      "En el quirófano, si es pijama verde.",
+      "En armarios.",
+      "Si es ropa de cocinero, en cocina."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 204,
+    "q": "Señale cómo se clasifican los uniformes del personal:",
+    "o": [
+      "Por tallas.",
+      "Por colores.",
+      "Por función.",
+      "Según el gusto de quién lo coloca."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 205,
+    "q": "En los uniformes de cocina, que prendas se necesitan:",
+    "o": [
+      "Chaquetillas.",
+      "Pantalones.",
+      "Gorros.",
+      "Todas las respuestas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 206,
+    "q": "¿Qué uniformes se clasifican en percheros?",
+    "o": [
+      "Ninguno.",
+      "Porteros, recepción y conserjes.",
+      "Todos.",
+      "Solo los de los jefes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 207,
+    "q": "¿Quién se encarga de garantizar la ropa?",
+    "o": [
+      "El servicio de lencería.",
+      "El personal de recepción.",
+      "El paciente trae la sábana.",
+      "El personal de quirófano."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 208,
+    "q": "En el organigrama de un hospital, ¿dónde se encuentra el servicio de lencería?",
+    "o": [
+      "En la gerencia.",
+      "En servicios generales.",
+      "En enfermería.",
+      "En recursos humanos."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 209,
+    "q": "¿Qué funciones tiene la lencería hospitalaria?",
+    "o": [
+      "Que la ropa esté bien colocada en su sitio.",
+      "Que no entren desconocidos.",
+      "Recoger la ropa sucia y repartir la ropa limpia.",
+      "Probar los uniformes al personal para que estén presentables."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 210,
+    "q": "¿Cuántas subzonas tiene la lencería de un hospital?",
+    "o": [
+      "No tiene subzonas.",
+      "Lencería central, lencería ropero y almacén.",
+      "Tiene 7.",
+      "Lencería sucia y lencería limpia."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 211,
+    "q": "¿Tiene el servicio de lencería una función económica?",
+    "o": [
+      "Si, para optimizar y rentabilizar el servicio.",
+      "Ese tema depende de suministros.",
+      "No debe de tener funciones.",
+      "Eso lo lleva un economista."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 212,
+    "q": "Las funciones de la lencería de ropero son:",
+    "o": [
+      "Recogida de uniformes.",
+      "Entrega de uniformes.",
+      "Entrega de batas.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 213,
+    "q": "¿Cuándo se cambia la ropa de cama y las toallas?",
+    "o": [
+      "Cuando quiera el paciente.",
+      "Una vez a la semana.",
+      "Todas las mañanas.",
+      "Cuando se ensucien."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 214,
+    "q": "La ropa de pacientes infecto-contagiosos se pone en bolsas de color:",
+    "o": [
+      "Roja.",
+      "Butano.",
+      "Negra.",
+      "Transparente."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 215,
+    "q": "Entre las funciones de los lavanderos están:",
+    "o": [
+      "Lavar las habitaciones de los pacientes.",
+      "Lavar los quirófanos después de operar.",
+      "Lavar las ropas y prendas del hospital.",
+      "Recoger la ropa sucia de quirófanos y plantas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 216,
+    "q": "¿Cuál es la clasificación de las lavanderías según su capacidad de producción?",
+    "o": [
+      "Pequeña, mediana y grande.",
+      "Lavandería a mano o a máquina.",
+      "Lavandería familiar.",
+      "Lavandería vertical y lavandería horizontal."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 217,
+    "q": "Según el modelo de gestión, la lavandería se clasifica:",
+    "o": [
+      "Lavandería industrial.",
+      "Lavandería en seco.",
+      "Lavandería.",
+      "Lavandería institucional y lavandería centralizada."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 218,
+    "q": "¿Cómo deben ser los suelos de la lavandería?",
+    "o": [
+      "Rugosos y discontinuos.",
+      "Continuos y antideslizantes.",
+      "Puede ser de cualquier material.",
+      "Que no tenga muchas pendientes."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 219,
+    "q": "Es función del servicio de ropa y lencería:",
+    "o": [
+      "Garantizar que la ropa esté limpia e higienizada.",
+      "Vigilar el aspecto de la ropa y los tejidos, reparar los descosidos.",
+      "Gestionar la compra de prendas para reponer.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 220,
+    "q": "¿Cómo se debe distribuir la ropa?",
+    "o": [
+      "Aprovechando los carros de la comida para reducir costes.",
+      "No se distribuyen, el personal va a lencería a buscar su ropa.",
+      "En carros limpios y perfectamente cerrados.",
+      "En carros abiertos al exterior para airear la ropa."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 221,
+    "q": "Las zonas diferenciadas en la lavandería son:",
+    "o": [
+      "Costura y plancha.",
+      "Lavado y secado.",
+      "Recepción y esterilizadas.",
+      "Recepción, lavado y almacenes."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 222,
+    "q": "La salida de vahos de la lavadora está:",
+    "o": [
+      "En la zona sucia.",
+      "En la zona limpia.",
+      "Al aire libre.",
+      "En los vestuarios del personal."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 223,
+    "q": "¿Dónde se almacena la ropa sucia?",
+    "o": [
+      "Junto a los productos químicos.",
+      "En el exterior del hospital.",
+      "En los locales bien ventilados y exclusivos para ese menester.",
+      "En locales cerrados."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 224,
+    "q": "¿La ropa debe ser pesada?",
+    "o": [
+      "No, se separa por colores.",
+      "Sí, para controlar la producción.",
+      "Sí, para lavar cuanto más se pueda.",
+      "No hace falta que se pese."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 225,
+    "q": "¿Qué proceso térmico debe sufrir la ropa?",
+    "o": [
+      "15 minutos a 90º C.",
+      "30 minutos a 120º C.",
+      "Toda la noche a 50º C.",
+      "Igual que se hace en casa."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 226,
+    "q": "¿Qué es la barrera sanitaria?",
+    "o": [
+      "Barrera que hay entre lavandería y zona sanitaria.",
+      "Barrera entre lavado y secado.",
+      "Barrera entre la zona limpia y sucia.",
+      "Barrera para tirar la ropa a la lavadora."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 227,
+    "q": "¿Qué ropa se lava en los túneles de lavado?",
+    "o": [
+      "Solo toallas.",
+      "Solo ropa de quirófanos.",
+      "Todo lo que se quiera.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 228,
+    "q": "¿Qué capacidad debe tener el compartimiento de carga de un túnel de lavado?",
+    "o": [
+      "Entre 30 y 50 Kilogramos.",
+      "Entre 1 y 6 Kilogramos.",
+      "Más de 80 Kilogramos.",
+      "Entre 50 y 100 Kilogramos."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 229,
+    "q": "De entre todos los túneles, ¿cuáles son los más utilizados en lavanderías?",
+    "o": [
+      "El Milnor y Grimau.",
+      "Irinox.",
+      "Robot coupé.",
+      "Mac."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 230,
+    "q": "¿Qué capacidad tienen las secadoras con respecto a las lavadoras?",
+    "o": [
+      "Mayor.",
+      "Menor.",
+      "Igual.",
+      "Da lo mismo una cosa con otra."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 231,
+    "q": "Qué ropa no precisa plancharse:",
+    "o": [
+      "Toallas.",
+      "Ropa de felpa.",
+      "Ropa pequeña.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 232,
+    "q": "¿Qué es una calandra?",
+    "o": [
+      "Un sistema de planchado.",
+      "Un tipo de sartén.",
+      "Una máquina de bricolaje.",
+      "Un sistema de lavado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 233,
+    "q": "¿Se utilizan maniquíes como sistema de planchado?",
+    "o": [
+      "Si, para prendas como batas y pijamas.",
+      "No, solo se usa en costura.",
+      "Si, para trajes de noche.",
+      "No se utiliza en lavandería."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 234,
+    "q": "¿Qué son las plegadoras?",
+    "o": [
+      "Máquinas de recortes.",
+      "Equipo que se dedica a doblar prendas.",
+      "Equipos que se dedica hacer ojales.",
+      "Ninguna es correcta."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 235,
+    "q": "¿Para qué se hace mantenimiento en la máquina de lavandería?",
+    "o": [
+      "Para mantener la calidad de la ropa.",
+      "Para tener un mínimo coste.",
+      "Para obtener un buen rendimiento energético.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 236,
+    "q": "El empaquetado tiene como cometido:",
+    "o": [
+      "Recoger la ropa planchada y transportar.",
+      "Que quede más bonita.",
+      "Que ocupe menos espacio.",
+      "Hacer prácticas de empaquetado."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 237,
+    "q": "El mantenimiento preventivo consiste:",
+    "o": [
+      "Cambiar piezas.",
+      "Reparar pequeños fallos.",
+      "Limpiar y engrasar las máquinas.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 238,
+    "q": "En base a qué factores se planifica el mantenimiento:",
+    "o": [
+      "El tiempo.",
+      "La salud de los trabajadores.",
+      "La vida media de los componentes de un equipo.",
+      "Para dar trabajo al personal de mantenimiento."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 239,
+    "q": "¿Qué característica debe tener la ropa hospitalaria?",
+    "o": [
+      "Que sea bonita.",
+      "Que nos siente bien.",
+      "Que sea bastante ajustada y que impida el trabajo cómodo.",
+      "Todas las anteriores son incorrectas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 240,
+    "q": "¿Qué fibra tarda menos en arder?",
+    "o": [
+      "Triacetatos.",
+      "Acrílicos.",
+      "Poliéster.",
+      "Nylon."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 241,
+    "q": "¿Cómo se calcula la producción en lavandería en base a su peso?",
+    "o": [
+      "Ropa tratada.",
+      "Ropa lavada.",
+      "Ropa producida.",
+      "Todas las anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 242,
+    "q": "¿De qué depende la duración de la ropa?",
+    "o": [
+      "Del precio.",
+      "Del tamaño.",
+      "Si es de invierno dura más.",
+      "De la calidad, del uso, del agua."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 243,
+    "q": "Son propiedades fundamentales del agua de lavado para que sea eficaz:",
+    "o": [
+      "La de Canarias no es de calidad.",
+      "La dureza y la acidez.",
+      "La mejor es la de río.",
+      "La del mar es más eficaz."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 244,
+    "q": "Para eliminar manchas de grasa debemos:",
+    "o": [
+      "Actuar con lejía.",
+      "Lavar con agua fría.",
+      "Lavar con detergente y agua caliente.",
+      "Planchar la ropa con calandra."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 245,
+    "q": "Las manchas de bolígrafo se quitan:",
+    "o": [
+      "Con alcohol.",
+      "Con spray con tensioactivos.",
+      "Con lejía.",
+      "Con detergente y agua caliente."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 246,
+    "q": "¿Qué funciones debe de tener el uniforme?",
+    "o": [
+      "Viscosidad.",
+      "Que tengan muchos bolsillos.",
+      "Que se note la diferencia entre categorías.",
+      "Distinguir entre pacientes y personal, proteger de contagios y proteger a los pacientes."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 247,
+    "q": "¿Cuántas clases de tejidos existen?",
+    "o": [
+      "3.",
+      "10.",
+      "Más de 20.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 248,
+    "q": "¿Cuáles de estas fibras son sintéticas?",
+    "o": [
+      "Nylon.",
+      "Poliéster.",
+      "Rayón.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 249,
+    "q": "¿Qué otras aplicaciones tienen los textiles?",
+    "o": [
+      "Bolsas salvavidas.",
+      "Piscinas.",
+      "Cascos de seguridad.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 250,
+    "q": "¿Es el amianto una fibra mineral?",
+    "o": [
+      "No.",
+      "Si, aunque no se usa ya.",
+      "Solo sirve para la construcción.",
+      "Depende del uso."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 251,
+    "q": "Método en el sistema de lavado:",
+    "o": [
+      "Es el sistema que se aplica a cada tipo, en relación con el tejido, el color y el grado de suciedad.",
+      "Son las diferentes fases del lavado.",
+      "Son diferentes ciclos de lavado en máquina.",
+      "Todas las anteriores son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 252,
+    "q": "Entre los diferentes sistemas de lavado para ropa hospitalaria se encuentran:",
+    "o": [
+      "Sistema europeo, sistema americano, sistema oriental o de turbina.",
+      "Prelavado, lavado y centrifugado.",
+      "Aclarado y lavado.",
+      "Ninguna de las anteriores son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 253,
+    "q": "Señale la temperatura máxima de lavado para la ropas blancas de algodón (sábanas, toallas...):",
+    "o": [
+      "Temperatura máxima de 60° C.",
+      "Temperatura máxima de 40° C.",
+      "Temperatura máxima 120° C.",
+      "Temperatura máxima de 95° C."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 254,
+    "q": "Según su origen, las fibras textiles pueden ser:",
+    "o": [
+      "Fibras animales, fibras vegetales y sintéticas.",
+      "Fibras polivinícalas, acrílicas y poliamidas.",
+      "Fibras vegetales y acrílicas.",
+      "Ninguna de las anteriores son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 255,
+    "q": "Entre las propiedades de las fibras textiles se encuentran:",
+    "o": [
+      "Propiedades estructurales, propiedades físicas, propiedades mecánicas y propiedades químicas.",
+      "Suavidad, durabilidad, flexibilidad.",
+      "Dureza.",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 256,
+    "q": "¿Qué acción pueden tener los ácidos sobre las fibras y tejidos?",
+    "o": [
+      "Un efecto blanqueante.",
+      "No les pasa nada al ser tratadas con ácido.",
+      "Se derriten y estiran.",
+      "Pueden dañarlas especialmente a las fibras que derivan de la celulosa."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 257,
+    "q": "La reposición de productos en las máquinas lavadoras se efectuará :",
+    "o": [
+      "Al principio de la jornada.",
+      "Al final de la jornada.",
+      "Cuando se acaben.",
+      "Nunca."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 258,
+    "q": "Los aditivos de blanqueo se dosifican mediante:",
+    "o": [
+      "Bombas eléctricas.",
+      "Bombas semióticas.",
+      "Bombas peristálticas.",
+      "Difusores."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 259,
+    "q": "La temperatura en el lavado de ropa:",
+    "o": [
+      "No tiene límites.",
+      "Cuanto más alta sea mejor.",
+      "Está limitada por la resistencia de las fibras.",
+      "Ninguna de las anteriores es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 260,
+    "q": "Señale cual de los siguientes componentes realiza la acción química en el lavado de la ropa:",
+    "o": [
+      "Los detergentes y demás productos de lavado.",
+      "La temperatura.",
+      "El tiempo de lavado.",
+      "La resistencia."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 261,
+    "q": "Los materiales utilizados en el mobiliario de un hospital deben ser:",
+    "o": [
+      "Lavables y resistir la desinfección rutinaria.",
+      "Porosos y de fácil limpieza.",
+      "Da igual el tipo de material del que estén compuestos.",
+      "Duros para que raspen bien la suciedad."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 262,
+    "q": "Entre los microorganismos que pueden trasmitir infecciones se encuentran:",
+    "o": [
+      "Bacterias.",
+      "Virus.",
+      "A y B son correctas.",
+      "Ninguna es correcta."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 263,
+    "q": "El aislamiento inverso se utiliza:",
+    "o": [
+      "Cuando el paciente es especialmente susceptible de contagiarse cuando está en contacto con otros enfermos.",
+      "Cuando un paciente puede infectar a otros pacientes.",
+      "A y B son correctas.",
+      "Todas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 264,
+    "q": "¿La infección nosocomial es?",
+    "o": [
+      "Aquella que aparece durante la hospitalización del paciente.",
+      "Tipo de técnica hospitalaria.",
+      "Técnica de desinfección.",
+      "Infección por la que ingresa el paciente."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 265,
+    "q": "Entre las principales medidas generales para la prevención y control de las infecciones hospitalarias se encuentra:",
+    "o": [
+      "Normas de higiene.",
+      "Medidas de aislamiento.",
+      "Higiene de manos.",
+      "Todas son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 266,
+    "q": "Señale cómo se clasifican las áreas hospitalarias en función del riesgo:",
+    "o": [
+      "Zonas de bajo riesgo, zonas de medio riesgo.",
+      "Zonas de alto riesgo.",
+      "A y B son correctas.",
+      "Todas son incorrectas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 267,
+    "q": "¿El barrido húmedo se utiliza en las zonas de alto riesgo?",
+    "o": [
+      "Si.",
+      "No.",
+      "No siempre.",
+      "Nunca."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 268,
+    "q": "En las zonas de medio riesgo:",
+    "o": [
+      "Se vaciarán las papeleras y recogerán todas las bolsas de basura tantas veces como sea necesario.",
+      "Se recogerán 1 vez al día.",
+      "Todas son correctas.",
+      "Todas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 269,
+    "q": "Después de una intervención contaminante en quirófanos se debe:",
+    "o": [
+      "Retirar todo el material, limpiar y desinfectar todas las superficies.",
+      "La limpieza puede ser superficial.",
+      "No es necesario limpiar, solo hay que retirar basuras.",
+      "Solo hay que limpiar de vez en cuando."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 270,
+    "q": "¿Cómo se debe realizar siempre la limpieza hospitalaria?",
+    "o": [
+      "En húmedo.",
+      "En seco.",
+      "A y B son correctas.",
+      "Todas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 271,
+    "q": "La limpieza de los equipos de oficina, ordenadores se realizará:",
+    "o": [
+      "Solo se limpiarán cuando estén apagados y desconectados.",
+      "Cuando estén encendidos.",
+      "Se pueden limpiar apagados, encendidos o enchufados.",
+      "Todas las respuestas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 272,
+    "q": "Las emulsiones se pueden aplicar:",
+    "o": [
+      "Con fregona industrial y aplicador.",
+      "Con máquina de alta velocidad.",
+      "Las respuestas A y B son correctas.",
+      "Todas son incorrectas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 273,
+    "q": "En el sistema de limpieza de superficies con el sistema Sweep, se pueden utilizar diferentes bayetas, siendo la bayeta verde de micro fibra la utilizada para:",
+    "o": [
+      "El barrido húmedo.",
+      "Los baños.",
+      "Zonas metálicas.",
+      "Todas son correctas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 274,
+    "q": "Los jabones se pueden clasificar en:",
+    "o": [
+      "En naturales y sintéticos o detergentes.",
+      "En compuestos o simples.",
+      "Las respuestas A y B son correctas.",
+      "Todas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 275,
+    "q": "Indique la respuesta CORRECTA. En el fregado con mopa de doble cubo:",
+    "o": [
+      "El cubo azul será el \"cubo limpio\" y el cubo rojo será el \"cubo sucio\" o de aclarar.",
+      "El cubo rojo será el \"cubo limpio\" y el cubo azul será el \"cubo sucio\" o de aclarar.",
+      "No se establece ningún orden, lo determinara el operario de limpieza.",
+      "Las respuestas A y C son correctas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 276,
+    "q": "Todos los detergentes deben ser diluidos en agua:",
+    "o": [
+      "Si, en la proporción adecuada.",
+      "No, se pueden utilizar sin diluir.",
+      "Lo determina el operario de limpieza al utilizar el producto.",
+      "Cualquier cantidad es válida."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 277,
+    "q": "En cualquier operación de limpieza es preciso respetar escrupulosamente los datos:",
+    "o": [
+      "La concentración del detergente y tiempo que ha de actuar.",
+      "La temperatura y la acción mecánica.",
+      "A y B son correctas.",
+      "Todas son incorrectas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 278,
+    "q": "La desinfección es:",
+    "o": [
+      "La operación que permite reducir el volumen de gérmenes en la proporción aproximadamente, de 10 a 2.",
+      "Es la reducción de la suciedad.",
+      "Todas son correctas.",
+      "Todas son incorrectas ."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 279,
+    "q": "El sistema swep es:",
+    "o": [
+      "Un sistema de limpieza rasante con utilización de micro fibra.",
+      "Un sistema de planchado.",
+      "Un sistema de limpieza de cocinas.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 280,
+    "q": "¿Cuántos litros de agua se tiene que poner en el cubo azul para el procedimiento de fregado con mopa de doble cubo?",
+    "o": [
+      "9 litros.",
+      "12 litros.",
+      "15 litros.",
+      "30 litros."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 281,
+    "q": "La utilización del mopsec, en qué zonas es recomendable su uso:",
+    "o": [
+      "Zonas con poco polvo.",
+      "Zonas con poca tierra y poco polvo.",
+      "Zonas con abundante polvo o tierra.",
+      "Ninguna de las anteriores."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 282,
+    "q": "El fregado con mopa de doble cubo nos permite:",
+    "o": [
+      "Fregar el suelo siempre con una solución detergente limpia.",
+      "Hacer un raspado de los suelos.",
+      "Las respuestas A y B son correctas.",
+      "Todas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 283,
+    "q": "En el sistema de doble cubo, cuántos litros de agua lleva el cubo rojo \"o cubo sucio\":",
+    "o": [
+      "3 litros.",
+      "9 litros.",
+      "12 litros.",
+      "30 litros."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 284,
+    "q": "¿En qué proporción se utilizan los detergentes para su disolución en agua fría?",
+    "o": [
+      "Proporción de 9 a 10 litros de agua y las dosis marcadas por el fabricante del producto desinfectante a utilizar.",
+      "Proporción de 12 a 15 litros de agua y las dosis marcadas por el fabricante del producto desinfectante a utilizar.",
+      "Proporción de 3 a 6 litros de agua y las dosis marcadas por el fabricante del producto desinfectante a utilizar.",
+      "Ninguna respuesta es correcta."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 285,
+    "q": "El barrido húmedo tiene como principal objetivo:",
+    "o": [
+      "La eliminación total del polvo en el suelo.",
+      "Dar brillo al suelo.",
+      "No es recomendable en los centros sanitarios.",
+      "Todas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 286,
+    "q": "¿Qué técnicas de limpieza hospitalaria se utilizar en la limpieza del suelo?",
+    "o": [
+      "Barrido húmedo.",
+      "Fregado con mopa de doble cubo.",
+      "Todas son incorrectas.",
+      "Las respuestas A y B son correctas."
+    ],
+    "a": 3
+  },
+  {
+    "numero": 287,
+    "q": "Para la técnica del fregado con doble cubo:",
+    "o": [
+      "El operario debe de ser adiestrado adecuadamente.",
+      "No se necesita ningún tipo de formación.",
+      "Lo puede realizar cualquier operario.",
+      "Todas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 288,
+    "q": "En la técnica y utilización de barrido húmedo el suelo debe de ser :",
+    "o": [
+      "Perfectamente homogéneo.",
+      "Da igual en el estado en que se encuentre.",
+      "Se debe hacer sólo en suelo de parquet.",
+      "Todas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 289,
+    "q": "En el sistema de doble cubo cuál de los 2 , el rojo o el azul es el cubo denominado \"limpio\":",
+    "o": [
+      "El rojo.",
+      "El azul.",
+      "Cualquiera de los 2.",
+      "No hay un sistema de cubo."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 290,
+    "q": "La ley que reforma el marco normativo de la seguridad y salud en el trabajo determina que la prevención de riesgos laborales:",
+    "o": [
+      "Representa una excepción a la dirección unipersonal de la dirección de la empresa.",
+      "Supone la cogestión en la dirección democrática de la empresa.",
+      "Deberá integrarse en el sistema general de gestión de la empresa.",
+      "No tiene ningún orden."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 291,
+    "q": "La estructura organizativa, así como las responsabilidades, funciones, prácticas, los procedimientos, los procesos y los recursos necesarios para realizar la acción de prevención de la empresa se determinará:",
+    "o": [
+      "Reglamentariamente.",
+      "Legalmente.",
+      "Mediante ley orgánica.",
+      "De ninguna forma."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 292,
+    "q": "La norma que regula la prevención y riesgos laborales es:",
+    "o": [
+      "Ley 15 de 16 de Septiembre de 2010.",
+      "Ley 31/1995 de 8 de noviembre, de prevención de riesgos laborales.",
+      "Ley de 7 de junio de 1981.",
+      "No existe tal ley."
+    ],
+    "a": 1
+  },
+  {
+    "numero": 293,
+    "q": "Forma parte de la ley de prevención de riesgos laborales:",
+    "o": [
+      "La obligación del empresario a reducir al mínimo compatible con el trabajo tanto la insalubridad como la peligrosidad del medio.",
+      "Proporcionales a los trabajadores 60 días de vacaciones anuales.",
+      "La organización y distribución del trabajo.",
+      "Todas las respuestas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 294,
+    "q": "La normativa de riesgos laborales será de aplicación en :",
+    "o": [
+      "Las sociedades cooperativas en las que existan socios con prestación de su trabajo personal.",
+      "Todo tipo de edificios.",
+      "Las respuestas A y B son correctas.",
+      "Todas las respuestas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 295,
+    "q": "Los conceptos básicos de la Ley de prevención son :",
+    "o": [
+      "Prevención, riesgos laborales.",
+      "Daños derivados del trabajo, riesgos laborales graves o inminentes.",
+      "Las respuestas A y B son correctas.",
+      "Todas las respuestas son incorrectas."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 296,
+    "q": "Un equipo de trabajo lo constituye:",
+    "o": [
+      "Cualquier máquina aparato, instrumento o instalación utilizada en el trabajo.",
+      "Grupo de amigos.",
+      "Sólo el personal que realiza el trabajo.",
+      "Todas las respuestas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 297,
+    "q": "En la vigilancia de la salud:",
+    "o": [
+      "El empresario garantizará a los trabajadores la vigilancia periódica.",
+      "Se harán un reconocimiento médico cada 2 años.",
+      "El empresario no se ocupa de la vigilancia de la salud.",
+      "Todas las respuestas son incorrectas."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 298,
+    "q": "Las gobernantas:",
+    "o": [
+      "Atenderán al servicio de ropero, en cualquier caso.",
+      "Atenderán al servicio de ropero, siempre que la ropa sea de uso en cocina.",
+      "Atenderán al servicio de ropero cuando afecten al orden y distribución de las ropas que se usen en la institución.",
+      "Ninguna de las anteriores."
+    ],
+    "a": 2
+  },
+  {
+    "numero": 299,
+    "q": "La limpieza de los locales destinados a los servicios de lavandería será realizada:",
+    "o": [
+      "Por las propias lavanderas.",
+      "Por un servicio especializado.",
+      "Por las limpiadoras.",
+      "Por nadie."
+    ],
+    "a": 0
+  },
+  {
+    "numero": 300,
+    "q": "Como medidas preventivas para mejorar la seguridad en los servicios de lavandería y planchado:",
+    "o": [
+      "Deberán comprarse herramientas y maquinarias fabricadas en la CE.",
+      "Podrán comprarse maquinaria con certificado de seguridad.",
+      "Comprar las herramientas y maquinarias con el marcado CE.",
+      "Cualquier tipo de maquinaria vale."
+    ],
+    "a": 2
+  }
+]
