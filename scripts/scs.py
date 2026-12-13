@@ -84,8 +84,12 @@ def parse(pdf,row):
         block=data[pos:key.start()].strip()
         pos+=len(data[pos:key.start()])-len(data[pos:key.start()].lstrip())
         prev=key.end()
-        start=re.search(r'(?m)^(\d{1,3})\s*[.)-]\s*',block)
+        start=re.search(r'(?m)^(\d{1,3})\s*[.,)-]\s*',block)
         if not start:
+            if not block and issues and numbers and issues[-1]['numero']==numbers[-1]:
+                issues[-1]['reason']+=' · clave repetida'
+                issues[-1]['raw']+='\n'+key[0]
+                continue
             issue(None,'Numeración no reconocida',block+'\n'+key[0],pos)
             continue
         num=int(start[1])
@@ -112,9 +116,12 @@ def parse(pdf,row):
             issue(num,'Texto incompleto o pie de página',block+'\n'+key[0],pos)
             continue
         reasons=[]
+        if ',' in start[0]: reasons.append('Número con coma')
+        if re.search(r'(?im)^Respuesta correcta\s*:',body): reasons.append('Comprobar clave adicional')
         if original!='ABCD': reasons.append('Etiquetas '+original+' · clave '+answer)
         if re.search(r'(?m)^\d{1,3}\.\s+',body): reasons.append('Posible pregunta adicional')
         if numbers and num!=numbers[-1]+1: reasons.append('Salto después de '+str(numbers[-1]))
+        if any(len(x.strip())<2 for x in o): reasons.append('Opción muy corta')
         if len(set(o))!=4: reasons.append('Opciones repetidas')
         if row.get('ocr'): reasons.append('OCR')
         numbers.append(num)
@@ -162,6 +169,14 @@ def main():
     print('TOTAL',len(valid),sum(r['count'] for r in valid),flush=True)
     if valid:
         (OUT/'catalogo.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+    print('INCIDENCIAS',sum(r.get('issues',0) for r in rows))
+    for row in valid:
+        items=json.loads((OUT/row['file']).read_text(encoding='utf8'))
+        assert len(items)==row['count']
+        assert all(q['q'] and len(q['o'])==4 and all(q['o']) and q['a'] in range(4) for q in items)
+        if row.get('issues'):
+            issues=json.loads((OUT/'revision'/row['file']).read_text(encoding='utf8'))
+            assert len(issues)==row['issues'] and all(i['page']>=1 for i in issues)
     if len(valid)!=len(rows):
         raise SystemExit(1)
 
