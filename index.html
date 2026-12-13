@@ -3,21 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Web gratuita de tests SCS – Preguntas oficiales del Servicio Canario de la Salud</title>
+  <title>Tests SCS – Función Administrativa</title>
   <style>
     :root{--bg:#0b1020;--card:#111832;--ink:#e9ecf1;--muted:#bac2cf;--accent:#6dd6ff;--good:#1bc47d;--bad:#ff5869}
     *{box-sizing:border-box}
     body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Inter,Arial,sans-serif;background:linear-gradient(180deg,#0b1020,#0b1020 40%,#0a142a 100%);color:var(--ink)}
-    .container{max-width:1000px;margin:0 auto;padding:24px}
+    .container{max-width:980px;margin:0 auto;padding:24px}
     header{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
     h1{font-size:22px;margin:0;letter-spacing:.3px}
     .badge{font-size:12px;color:#091022;background:var(--accent);padding:4px 8px;border-radius:999px;font-weight:700}
     .card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:18px;box-shadow:0 6px 22px rgba(0,0,0,.25)}
     .row{display:flex;gap:16px;flex-wrap:wrap}
-    .grow{flex:1 1 560px}
-    .side{flex:1 1 340px}
-    textarea, select{width:100%}
-    textarea{min-height:180px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0e1530;color:var(--ink);padding:12px;font-size:14px;resize:vertical}
+    .grow{flex:1 1 520px}
+    .side{flex:1 1 320px}
+    textarea{width:100%;min-height:220px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0e1530;color:var(--ink);padding:12px;font-size:14px;resize:vertical}
     button{cursor:pointer;border:0;border-radius:12px;padding:10px 14px;font-weight:700}
     .primary{background:var(--accent);color:#0a1022}
     .ghost{background:transparent;border:1px solid rgba(255,255,255,.15);color:var(--ink)}
@@ -26,9 +25,9 @@
     .muted{color:var(--muted);font-size:13px}
     .qtext{white-space:pre-wrap}
     .options{display:grid;gap:10px;margin:12px 0}
-    .optBtn{background:#0d1735;border:1px solid rgba(255,255,255,.10);border-radius:12px;padding:10px;display:flex;gap:10px;align-items:flex-start;text-align:left}
-    .optBtn.selected{border-color:var(--accent);background:#0b1e40}
-    .pill{display:inline-flex;align-items:center;gap:6px;padding:2px 8px;border-radius:999px;background:#0b1e40;color:var(--muted);font-size:12px;margin-left:6px}
+    .option{background:#0d1735;border:1px solid rgba(255,255,255,.10);border-radius:12px;padding:10px;display:flex;gap:10px;align-items:flex-start}
+    .option input{margin-top:3px}
+    .pill{display:inline-block;padding:2px 8px;border-radius:999px;background:#0b1e40;color:var(--muted);font-size:12px;margin-left:6px}
     .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
     .stat{display:inline-flex;gap:6px;align-items:center;background:#0b1e40;border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:6px 10px}
     .footer{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
@@ -37,154 +36,56 @@
     .toggle{display:inline-flex;align-items:center;gap:6px}
     .toggle input{accent-color:var(--accent)}
     code{background:#0b1e40;padding:2px 6px;border-radius:6px}
-    details.dev{margin-top:16px}
-    details.dev summary{cursor:pointer}
-    .hidden{display:none !important}
-    /* Móvil: prioridad a la pantalla de examen */
-    @media (max-width: 720px){
-      .row{display:block}
-      .grow, .side{flex:1 1 auto}
-      header{align-items:flex-start;gap:8px}
-      .pill{margin-top:6px}
-    }
-    @media (max-width:720px) and (orientation: landscape){
-      body,html{height:100vh;width:100vw;overflow:hidden;}
-      .container{height:100vh;width:100vw;padding:12px;}
-      .options{grid-template-columns:1fr 1fr;}
-    }
   </style>
-  <!-- SEO basics -->
-  <meta name="description" content="Web gratuita de tests con preguntas oficiales del Servicio Canario de la Salud (SCS). Practica por categorías A1, A2, C1, C2 y OAP. Simulacros con tiempo. Guarda tu progreso por categoría sin registrarte.">
-  <meta name="robots" content="index,follow">
-  <meta name="keywords" content="Servicio Canario de la Salud, SCS, oposiciones SCS, tests SCS, preguntas oficiales, simulacros, A1, A2, C1, C2 y OAP, enfermería, celador, administrativo, auxiliar, FEA">
-  <meta property="og:locale" content="es_ES">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Web gratuita de tests SCS – Preguntas oficiales del Servicio Canario de la Salud">
-  <meta property="og:description" content="Practica con las preguntas oficiales del SCS por categoría. Tests gratis, simulacros con tiempo y progreso guardado en tu navegador.">
-  
-  <!-- Structured data: Website / App -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"SoftwareApplication",
-    "name":"Web gratuita de tests SCS",
-    "applicationCategory":"EducationalApplication",
-    "operatingSystem":"Any",
-    "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
-    "description":"Practica gratis con preguntas oficiales del Servicio Canario de la Salud por categoría."
-  }
-  </script>
-  
-  <!-- Structured data: FAQ -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"FAQPage",
-    "mainEntity":[
-      {"@type":"Question","name":"¿Las preguntas son oficiales?","acceptedAnswer":{"@type":"Answer","text":"Sí. La web permite cargar bancos oficiales publicados por el SCS. Puedes usar archivos JSON por categoría o pegar el repertorio con formato tipo test."}},
-      {"@type":"Question","name":"¿Tengo que registrarme?","acceptedAnswer":{"@type":"Answer","text":"No. El progreso se guarda en cookies locales por categoría; no se envía información a ningún servidor."}},
-      {"@type":"Question","name":"¿Puedo practicar varias categorías?","acceptedAnswer":{"@type":"Answer","text":"Sí. Cada archivo/categoría tiene su propia cookie (scs_mastered_<archivo.json>) para no mezclar progresos."}}
-    ]
-  }
-  </script>
 </head>
 <body>
   <div class="container">
     <header>
-      <div>
-        <h1>Web gratuita de tests SCS <span class="badge">beta</span></h1>
-        <p class="muted" style="margin:.3rem 0 0">Practica con las <strong>preguntas oficiales del Servicio Canario de la Salud</strong> por categorías (A1, A2, C1, C2 y OAP). Progreso guardado en tu navegador.</p>
-      </div>
-      <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap">
-        <div class="stat" id="statInfo">0/0</div>
-        <span class="pill" id="catLabel" title="Categoría activa">—</span>
-        <span class="pill" id="examBadge" style="display:none"></span>
-      </div>
+      <h1>Tests SCS – Función Administrativa <span class="badge">beta</span></h1>
+      <div class="stat" id="statInfo">0/0</div>
     </header>
 
-    <!-- Pantalla de inicio (selector / importación / simulacro / progreso) -->
-    <section id="startScreen" class="card">
-      <div class="row">
-        <div class="side">
-          <h3 style="margin-top:0">Selecciona la categoría</h3>
-          <label for="selCategory" class="muted">Repertorios por categoría</label>
-          <select id="selCategory" style="max-width:100%;background:#0b1e40;color:var(--ink);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:8px 10px;margin-top:6px">
-            <option value="">— elige categoría —</option>
-            <optgroup label="Archivos originales"><option value="A1-grupo-tecnico-funcion-administrativa.json">A1 · Grupo Técnico de la Función Administrativa (625)</option>
-<option value="A1L-titulado-superior.json">A1 laboral · Titulado Superior (591)</option>
-<option value="C2-conductor-instalaciones.json">C2 · Conductor de instalaciones (325)</option>
-<option value="C2-conductor.json">C2 · Conductor (321)</option>
-<option value="C2L-grupo-auxiliar-administrativo-funcion-administrativa.json">C2 laboral · Auxiliar Administrativo (318)</option>
-<option value="OAP-celador.json">OAP · Celador (325)</option></optgroup>
-<option value="OTRO">Otra / Personalizada…</option>
-          </select>
-<p class="muted" id="coverage" role="status"></p>
-<p><a href="revision.html" id="reviewLink" style="color:var(--accent)">Revisar preguntas dudosas →</a></p>
-<a style="color:var(--accent)" id="source" href="https://www3.gobiernodecanarias.org/sanidad/scs/contenidoGenerico.jsp?idCarpeta=ef9d69bb-4e38-11ee-ad2e-999944865aa9&idDocument=e9e487c7-4e37-11ee-ad2e-999944865aa9" target="_blank" rel="noopener">Repertorios definitivos del SCS · convocatoria de 2022</a>
-
-          <div class="toolbar" style="margin-top:10px">
-            <input type="file" id="fileJson" accept="application/json" style="display:none">
-            <button class="ghost" id="btnLoadJson">Subir JSON…</button>
-            <label class="toggle"><input type="checkbox" id="manualMode"> <span>Modo manual (pegar texto)</span></label>
-          </div>
-
-          <details style="margin-top:10px">
-            <summary class="muted">Pegar preguntas (formato tipo test)</summary>
-            <textarea id="txtInput" placeholder="1. Pregunta...\nA) ...\nB) ...\nC) ...\nD) ...\nRespuesta Correcta: C"></textarea>
-            <div class="toolbar">
-              <button class="primary" id="btnParse">Cargar desde texto</button>
-              <button class="ghost" id="btnSample">Cargar ejemplo</button>
-            </div>
-          </details>
+    <div class="row">
+      <section class="grow card" id="playArea" aria-live="polite">
+        <div class="muted" style="margin-bottom:8px">Pregunta <span id="qIndex">–</span></div>
+        <div id="qText" class="qtext">Carga o pega preguntas en el panel derecho →</div>
+        <div id="optList" class="options"></div>
+        <div class="toolbar">
+          <button class="primary" id="btnCheck" disabled>Comprobar</button>
+          <button class="ghost" id="btnNext" disabled>Siguiente ▶</button>
+          <span class="toggle"><input type="checkbox" id="chkIncludeMastered"> <label for="chkIncludeMastered">Incluir acertadas (maestría)</label></span>
         </div>
-
-        <div class="grow">
-          <h3 style="margin-top:0">Simulacro de examen</h3>
-          <p class="muted">Según BOC 255/2022: A1 (100/120 min), A2 (90/120), C1 (50/90), C2 (50/90).</p>
-          <p class="muted" id="examPlan">Plan: —</p>
-          <div class="toolbar">
-            <button class="primary" id="btnStartPractice" disabled>Empezar práctica</button>
-            <button class="ghost" id="btnStartExam" disabled>Iniciar simulacro</button>
-          </div>
-
-          <hr style="opacity:.15;border:none;height:1px;background:linear-gradient(90deg,transparent,#ffffff33,transparent);margin:14px 0">
-
-          <h3 style="margin:0">Progreso</h3>
-          <p class="muted">Se guarda en <b>cookie</b> por categoría (<code>scs_mastered_&lt;archivo.json&gt;</code>).</p>
-          <div class="toolbar">
-            <button class="danger" id="btnReset">Borrar progreso</button>
-            <button class="success" id="btnExport">Exportar cookie</button>
-          </div>
-          <p class="muted" id="cookieOut" style="word-break:break-all"></p>
-
-          
+        <div class="footer">
+          <div id="feedback" class="toast muted">–</div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Pantalla de examen/práctica (solo lo esencial) -->
-    <section id="quizScreen" class="card hidden" aria-live="polite">
-      <div class="muted" style="margin-bottom:8px">Pregunta <span id="qIndex">–</span></div>
-      <div id="qText" class="qtext">Carga o pega preguntas en la pantalla de inicio →</div>
-      <div id="optList" class="options"></div>
-      <div class="toolbar">
-        <button class="primary" id="btnCheck" disabled>Comprobar</button>
-        <button class="ghost" id="btnNext" disabled>Siguiente ▶</button>
-        <button class="ghost" id="btnExplain">Explicar con ChatGPT</button>
-        <span class="toggle"><input type="checkbox" id="chkIncludeMastered"> <label for="chkIncludeMastered">Incluir acertadas (maestría)</label></span>
-        <span class="grow"></span>
-        <button class="ghost" id="btnBackHome">Volver al inicio</button>
-      </div>
-      <div class="footer">
-        <div id="feedback" class="toast muted">–</div>
-      </div>
-    </section>
+      <aside class="side card">
+        <h3 style="margin-top:0">Importar preguntas</h3>
+        <p class="muted">Pega aquí bloques con este formato (del repertorio):<br>
+          <code>1. Texto...\nA) ...\nB) ...\nC) ...\nD) ...\nRespuesta Correcta: C</code>
+        </p>
+        <textarea id="txtInput" placeholder="Pega aquí…"></textarea>
+        <div class="toolbar">
+          <button class="primary" id="btnParse">Cargar preguntas</button>
+          <button class="ghost" id="btnSample">Cargar ejemplo</button>
+        </div>
+        <hr style="opacity:.15;border:none;height:1px;background:linear-gradient(90deg,transparent,#ffffff33,transparent);margin:14px 0">
+        <h3 style="margin-top:0">Progreso</h3>
+        <p class="muted">Se guarda en <b>cookie</b> (<code>scs_mastered</code>). Puedes vaciarla si quieres reiniciar.</p>
+        <div class="toolbar">
+          <button class="danger" id="btnReset">Borrar progreso</button>
+          <button class="success" id="btnExport">Exportar cookie</button>
+        </div>
+        <p class="muted" id="cookieOut" style="word-break:break-all"></p>
+      </aside>
+    </div>
+
+    <p class="muted" style="margin-top:18px">Privacidad: las cookies se guardan solo en tu navegador. No se envían a ningún servidor.</p>
   </div>
 
 <script>
-// =====================
-// Utilidades de cookies
-// =====================
+// —— Utilidades de cookies ——
 function setCookie(name, value, days=365){
   const d=new Date();d.setTime(d.getTime()+days*24*60*60*1000);
   document.cookie = name+"="+encodeURIComponent(value)+";expires="+d.toUTCString()+";path=/";
@@ -195,189 +96,84 @@ function getCookie(name){
 }
 function delCookie(name){ setCookie(name, "", -1); }
 
-// ==============
-// Estado global
-// ==============
-let QUESTIONS = []; // {id, q, opts:['A','B','C','D'], correct:'A'..'D'}
+// —— Estado global ——
+let QUESTIONS = []; // {id, q, opts:[A,B,C,D], correct:'A'}
 let currentIdx = 0;
 let selected = null;
-let answeredOnce = false; // evitar doble conteo por pregunta
 let mastered = new Set(); // IDs de preguntas acertadas (maestría)
-let currentCategory = 'personalizada';
 
-// Simulacro
-const EXAM_RULES = { A1:{n:100, minutes:120}, A2:{n:90, minutes:120}, C1:{n:50, minutes:90}, C2:{n:50, minutes:90} };
-let examMode = false;
-let exam = { group:null, n:0, minutes:0, start:0, end:0, timer:null, correct:0, answered:0, prevQuestions:null, prevIdx:0 };
-
-// ==============================
-// Elementos del DOM
-// ==============================
 const els = {
-  // cabecera
-  statInfo: document.getElementById('statInfo'),
-  catLabel: document.getElementById('catLabel'),
-  examBadge: document.getElementById('examBadge'),
-
-  // inicio
-  startScreen: document.getElementById('startScreen'),
-  selCategory: document.getElementById('selCategory'),
-  txtInput: document.getElementById('txtInput'),
-  manualMode: document.getElementById('manualMode'),
-  btnParse: document.getElementById('btnParse'),
-  btnSample: document.getElementById('btnSample'),
-  btnLoadJson: document.getElementById('btnLoadJson'),
-  fileJson: document.getElementById('fileJson'),
-  btnStartPractice: document.getElementById('btnStartPractice'),
-  btnStartExam: document.getElementById('btnStartExam'),
-  btnReset: document.getElementById('btnReset'),
-  btnExport: document.getElementById('btnExport'),
-  cookieOut: document.getElementById('cookieOut'),
-  examPlan: document.getElementById('examPlan'),
-  testStatus: document.getElementById('testStatus'),
-
-  // quiz
-  quizScreen: document.getElementById('quizScreen'),
   qIndex: document.getElementById('qIndex'),
   qText: document.getElementById('qText'),
   optList: document.getElementById('optList'),
+  feedback: document.getElementById('feedback'),
+  statInfo: document.getElementById('statInfo'),
+  chkIncludeMastered: document.getElementById('chkIncludeMastered'),
   btnCheck: document.getElementById('btnCheck'),
   btnNext: document.getElementById('btnNext'),
-  btnExplain: document.getElementById('btnExplain'),
-  chkIncludeMastered: document.getElementById('chkIncludeMastered'),
-  btnBackHome: document.getElementById('btnBackHome'),
-  feedback: document.getElementById('feedback'),
+  btnParse: document.getElementById('btnParse'),
+  btnSample: document.getElementById('btnSample'),
+  btnReset: document.getElementById('btnReset'),
+  btnExport: document.getElementById('btnExport'),
+  txtInput: document.getElementById('txtInput'),
+  cookieOut: document.getElementById('cookieOut'),
 };
 
-// =====================================
-// Helpers de navegación / grupo / cookies
-// =====================================
-function showScreen(id){
-  els.startScreen.classList.toggle('hidden', id!=='start');
-  els.quizScreen.classList.toggle('hidden', id!=='quiz');
-}
-function cookieKey(){ return 'scs_mastered_'+currentCategory; }
-function detectGroup(cat){
-  const c = String(cat||'').toUpperCase();
-  if(c.startsWith('A1')) return 'A1';
-  if(c.startsWith('A2')) return 'A2';
-  if(c.startsWith('C1')) return 'C1';
-  if(c.startsWith('C2') || c.startsWith('OAP')) return 'C2';
-  return null;
-}
-function computeExamPlan(cat, available){
-  let g = detectGroup(cat) || 'C2';
-  const rule = EXAM_RULES[g];
-  const n = Math.min(rule.n, available||0);
-  return { group:g, n, minutes:rule.minutes };
-}
-
-// ==================
-// Parseador de texto
-// ==================
+// —— Parser del repertorio ——
 function parseBlock(text){
+  // Normaliza saltos
   text = text.replace(/\r\n?/g,'\n');
+  // Separa por inicio de número + punto
   const chunks = text.split(/\n?(?=\d+\.\s)/g).filter(s=>s.trim());
   const out = [];
   for(const chunk of chunks){
     const numMatch = chunk.match(/^(\d+)\.\s*/);
     if(!numMatch) continue;
     const id = parseInt(numMatch[1],10);
+    // Extrae opciones A-D y respuesta
+    const qText = chunk.replace(/^\d+\.\s*/,"")
+      .replace(/\nRespuesta\s*Correcta\s*:\s*[ABCD]\s*$/i,'')
+      .replace(/\n?A\)\s[\s\S]*/,'') // provisional; se reconstruye abajo
+      .trim();
+
+    // Alternativamente, extraemos todo con grupos
     const opts = {A:"",B:"",C:"",D:""};
     const optRegex = /\n([ABCD])\)\s([\s\S]*?)(?=\n[ABCD]\)|\nRespuesta|$)/g;
     let m; let baseText = chunk.replace(/^\d+\.\s*/,"");
     let questionOnly = baseText.split(/\nA\)/)[0]?.trim();
-    while((m = optRegex.exec(chunk))){ opts[m[1]] = m[2].trim(); }
+    if(questionOnly){}
+    while((m = optRegex.exec(chunk))){
+      opts[m[1]] = m[2].trim();
+    }
     const corr = (chunk.match(/Respuesta\s*Correcta\s*:\s*([ABCD])/i)||[])[1] || null;
-    const finalQ = (questionOnly || '').trim();
+    const finalQ = (questionOnly || qText || '').trim();
     if(!finalQ || !opts.A || !opts.B || !opts.C || !opts.D || !corr) continue;
     out.push({ id, q: finalQ, opts:[opts.A,opts.B,opts.C,opts.D], correct: corr.toUpperCase() });
   }
   return out;
 }
 
-// ======================
-// Conversión desde JSON
-// ======================
-function fromJSONBank(arr){
-  const out=[];
-  for(const item of (arr||[])){
-    if(!item || typeof item!== 'object') continue;
-
-    // Interno (pass-through)
-    if('q' in item && Array.isArray(item.opts) && typeof item.correct === 'string'){
-      const qText = String(item.q||'').trim();
-      const opts = item.opts.map(x=>String(x||'').trim()).slice(0,4);
-      const corr = String(item.correct||'').trim().toUpperCase();
-      if(!qText || opts.length<4 || opts.some(x=>!x) || !/[ABCD]/.test(corr)) continue;
-      const id = item.id ?? stableQuestionId(qText, opts);
-      out.push({ id, q:qText, opts, correct:corr });
-      continue;
-    }
-
-    // Compacto
-    if('q' in item && Array.isArray(item.o)){
-      const qText = String(item.q||'').trim();
-      const opts = item.o.map(x=>String(x||'').trim()).slice(0,4);
-      const ansIdx = (typeof item.a==='number') ? item.a : null;
-      if(!qText || opts.length<4 || opts.some(x=>!x) || ansIdx==null || ansIdx<0 || ansIdx>3) continue;
-      const id = stableQuestionId(qText, opts);
-      out.push({ id, q:qText, opts, correct:['A','B','C','D'][ansIdx] });
-      continue;
-    }
-
-    // Clásico SCS
-    if('pregunta' in item){
-      const qText = String(item.pregunta||'').trim();
-      const opts = [item.A,item.B,item.C,item.D].map(x=>String(x||'').trim());
-      const corr = String(item.respuesta_correcta||'').trim().toUpperCase();
-      if(!qText || opts.length<4 || opts.some(x=>!x) || !/[ABCD]/.test(corr)) continue;
-      const id = (item.numero!=null && !isNaN(parseInt(item.numero,10))) ? parseInt(item.numero,10) : stableQuestionId(qText, opts);
-      out.push({ id, q:qText, opts, correct:corr });
-    }
-  }
-  return out;
-}
-
-// ==============================
-// ID estable por contenido (hash)
-// ==============================
-function stableQuestionId(q, opts){
-  const s = q+'|'+opts.join('|');
-  let h=5381; for(let i=0;i<s.length;i++){ h=((h<<5)+h) + s.charCodeAt(i); h|=0 }
-  return Math.abs(h);
-}
-
-// =====================
-// Lógica de cuestionario
-// =====================
+// —— Lógica de test ——
 function shuffle(arr){ for(let i=arr.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [arr[i],arr[j]]=[arr[j],arr[i]] } return arr }
-
-function updateStats(){
-  const total = QUESTIONS.length;
-  const masteredCount = [...mastered].filter(id=>QUESTIONS.some(q=>q.id===id)).length;
-  els.statInfo.textContent = `${masteredCount}/${total}`;
-  els.catLabel.textContent = currentCategory || '—';
-  if(examMode){ updateExamUI(); }
-}
 
 function pickNextIndex(){
   if(QUESTIONS.length===0) return 0;
   const includeMastered = els.chkIncludeMastered.checked;
-  const candidates = QUESTIONS.map((q,i)=>({q,i})).filter(x=> includeMastered || !mastered.has(x.q.id));
-  if(candidates.length===0) return Math.floor(Math.random()*QUESTIONS.length);
+  const candidates = QUESTIONS.map((q,i)=>({q,i}))
+    .filter(x=> includeMastered || !mastered.has(x.q.id));
+  if(candidates.length===0){ return Math.floor(Math.random()*QUESTIONS.length); }
   return candidates[Math.floor(Math.random()*candidates.length)].i;
 }
 
 function render(){
-  updateStats();
   const total = QUESTIONS.length;
-  els.btnCheck.disabled = (total===0);
-  els.btnNext.disabled = (total===0);
+  const masteredCount = [...mastered].filter(id=>QUESTIONS.some(q=>q.id===id)).length;
+  els.statInfo.textContent = `${masteredCount}/${total}`;
   if(total===0){
     els.qIndex.textContent = '–';
-    els.qText.textContent = 'Carga o pega preguntas en la pantalla de inicio →';
+    els.qText.textContent = 'Carga o pega preguntas en el panel derecho →';
     els.optList.innerHTML = '';
+    els.btnCheck.disabled = true; els.btnNext.disabled = true;
     els.feedback.textContent = '–';
     return;
   }
@@ -388,270 +184,77 @@ function render(){
   const labels = ['A','B','C','D'];
   q.opts.forEach((t,idx)=>{
     const lab = labels[idx];
-    const btn = document.createElement('button');
-    btn.className = 'optBtn';
-    btn.textContent = `${lab}) ${t}`;
-    btn.addEventListener('click',()=>{
-      selected = lab;
-      Array.from(els.optList.children).forEach(b=>b.classList.remove('selected'));
-      btn.classList.add('selected');
-    });
-    els.optList.appendChild(btn);
+    const div = document.createElement('label');
+    div.className = 'option';
+    div.innerHTML = `<input type="radio" name="opt" value="${lab}"> <div><b>${lab})</b> ${t}</div>`;
+    div.querySelector('input').addEventListener('change', e=>{ selected = e.target.value; });
+    els.optList.appendChild(div);
   });
-  selected = null; answeredOnce = false;
-  els.feedback.textContent = examMode ? 'Responde y pulsa Comprobar.' : 'Elige una opción y pulsa Comprobar.';
+  selected = null;
+  els.btnCheck.disabled = false; els.btnNext.disabled = false;
+  els.feedback.textContent = 'Elige una opción y pulsa Comprobar.';
 }
 
 function check(){
-  if(answeredOnce) return; // evita doble click
   if(selected==null){ els.feedback.textContent = 'Selecciona una opción.'; return; }
   const q = QUESTIONS[currentIdx];
   const ok = (selected === q.correct);
-  answeredOnce = true; els.btnCheck.disabled = true;
-
-  if(examMode){
-    // No desvelar resultado en modo examen
-    exam.answered += 1; if(ok) exam.correct += 1;
-    els.feedback.textContent = 'Respuesta registrada.';
-    // Avanzar siempre en examen
-    setTimeout(()=>{ next(); }, 150);
+  if(ok){
+    els.feedback.textContent = `✅ ¡Correcta! La respuesta es ${q.correct}. Marcada como dominada.`;
+    mastered.add(q.id);
+    persistMastered();
   } else {
-    if(ok){
-      els.feedback.textContent = `✅ ¡Correcta! La respuesta es ${q.correct}.`;
-      mastered.add(q.id);
-      persistMastered();
-      // Auto-avance al acertar (fix solicitado)
-      setTimeout(()=>{ next(); }, 300);
-    } else {
-      els.feedback.textContent = `❌ Incorrecta. La correcta es ${q.correct}.`;
-    }
+    els.feedback.textContent = `❌ Incorrecta. La correcta es ${q.correct}.`;
   }
-  updateStats(); // no re-render para no borrar el feedback
+  render(); // actualiza stats
 }
 
 function next(){
-  if(QUESTIONS.length===0) return;
-  if(examMode){
-    if(currentIdx < QUESTIONS.length-1){ currentIdx++; render(); }
-    else { finishExam('completed'); }
-  } else {
-    currentIdx = pickNextIndex();
-    render();
-  }
-}
-
-function explain(){
-  if(QUESTIONS.length===0) return;
-  const q = QUESTIONS[currentIdx];
-  const labels = ['A','B','C','D'];
-  const prompt = 'Explica la siguiente pregunta y sus opciones:\n'+q.q+'\n'+q.opts.map((o,i)=>labels[i]+') '+o).join('\\n');
-  const url = 'https://chat.openai.com/?q='+encodeURIComponent(prompt);
-  window.open(url, '_blank');
-}
-// Simulacro de examen
-// ==================
-function updateExamUI(){
-  if(!examMode){ els.examBadge.style.display='none'; return; }
-  const now = Date.now();
-  const rem = Math.max(0, exam.end - now);
-  const mm = Math.floor(rem/60000);
-  const ss = String(Math.floor((rem%60000)/1000)).padStart(2,'0');
-  els.examBadge.style.display='inline-flex';
-  els.examBadge.textContent = `Simulacro ${exam.group} — ${Math.min(currentIdx+1,exam.n)}/${exam.n} — ⏱ ${mm}:${ss}`;
-  els.examPlan.textContent = `Plan: ${exam.group} — ${exam.n} preguntas — ${exam.minutes} minutos.`;
-}
-
-function startExam(){
-  if(QUESTIONS.length===0){ els.feedback.textContent = 'Carga primero un banco de preguntas en la pantalla de inicio.'; return; }
-  const plan = computeExamPlan(currentCategory, QUESTIONS.length);
-  if(plan.n === 0){ els.feedback.textContent = 'No hay preguntas suficientes para el simulacro.'; return; }
-  // Guardar estado previo
-  exam.prevQuestions = QUESTIONS.slice();
-  exam.prevIdx = currentIdx;
-  // Selección aleatoria del subconjunto
-  const pool = QUESTIONS.slice();
-  shuffle(pool);
-  QUESTIONS = pool.slice(0, plan.n);
-  currentIdx = 0;
-  // Inicializar estado del examen
-  exam.group = plan.group; exam.n = plan.n; exam.minutes = plan.minutes;
-  exam.correct = 0; exam.answered = 0;
-  exam.start = Date.now(); exam.end = exam.start + exam.minutes*60*1000;
-  examMode = true;
-  if(exam.timer) clearInterval(exam.timer);
-  exam.timer = setInterval(()=>{
-    updateExamUI();
-    if(Date.now() >= exam.end){ finishExam('time'); }
-  }, 500);
-  updateExamUI();
-  showScreen('quiz');
+  currentIdx = pickNextIndex();
   render();
 }
 
-function finishExam(reason){
-  if(exam.timer){ clearInterval(exam.timer); exam.timer=null; }
-  const total = exam.n; const aciertos = exam.correct; const fallos = total - aciertos;
-  const msg = `Fin del simulacro (${exam.group}). Aciertos: ${aciertos}/${total}` + (reason==='time' ? ' — Tiempo agotado.' : '.');
-  // Restaurar
-  examMode = false;
-  QUESTIONS = exam.prevQuestions || QUESTIONS;
-  currentIdx = exam.prevIdx || 0;
-  els.examBadge.style.display='none';
-  showScreen('start');
-  render();
-  // Mostrar resumen en inicio
-  els.cookieOut.textContent = msg + ` / Fallos: ${fallos}.`;
-}
-
-// ==================
-// Persistencia cookie
-// ==================
+// —— Persistencia en cookie ——
 function persistMastered(){
   const value = [...mastered].sort((a,b)=>a-b).join(',');
-  setCookie(cookieKey(), value, 365);
+  setCookie('scs_mastered', value, 365);
 }
 function loadMastered(){
-  const value = getCookie(cookieKey());
+  const value = getCookie('scs_mastered');
   mastered = new Set((value? value.split(',') : []).map(x=>parseInt(x,10)).filter(n=>!isNaN(n)));
 }
 
-// ==================
-// Carga de bancos
-// ==================
-function refreshExamPlan(){
-  const plan = computeExamPlan(currentCategory, QUESTIONS.length);
-  els.examPlan.textContent = `Plan: ${plan.group} — ${plan.n} preguntas — ${plan.minutes} minutos.`;
-  const hasQs = QUESTIONS.length>0;
-  els.btnStartPractice.disabled = !hasQs;
-  els.btnStartExam.disabled = !hasQs || plan.n===0;
-}
-
-function loadFromJSONFile(file){
-  const reader = new FileReader();
-  reader.onload = e => {
-    try{
-      const data = JSON.parse(e.target.result);
-      const blocks = fromJSONBank(data);
-      if(blocks.length===0){ els.cookieOut.textContent = 'El JSON no tiene el formato esperado.'; refreshExamPlan(); return; }
-      QUESTIONS = blocks; shuffle(QUESTIONS); currentIdx=0; loadMastered(); render(); refreshExamPlan();
-    }catch(err){ els.cookieOut.textContent = 'JSON inválido: '+err.message; }
-  };
-  reader.readAsText(file,'utf-8');
-}
-
-const source = document.getElementById('source');
-const coverage = document.getElementById('coverage');
-const sourceURL = source.href;
-const banks = new Map();
-async function catalog(){
-  try {
-    const response = await fetch('bancos/catalogo.json');
-    if(!response.ok) throw Error();
-    const rows = await response.json();
-    const groups = new Map();
-    let total = 0;
-    for(const row of rows){
-      if(!row.count) continue;
-      if(!groups.has(row.group)){
-        const group=document.createElement('optgroup');
-        group.label=row.group;
-        groups.set(row.group, group);
-        els.selCategory.insertBefore(group,els.selCategory.querySelector('optgroup[label="Archivos originales"]'));
-      }
-      banks.set(row.file,row);
-      groups.get(row.group).append(new Option(row.name+' ('+row.count+')'+(row.issues?' · en revisión':''),row.file));
-      total += row.count;
-    }
-    coverage.textContent = banks.size+' de '+rows.length+' repertorios · '+total.toLocaleString('es-ES')+' preguntas';
-  }catch{ coverage.textContent='Catálogo no disponible. Puedes usar los archivos originales.'; }
-}
-catalog();
-function fetchCategoryFile(file){
-  const row=banks.get(file);
-  document.getElementById('reviewLink').href=row?.issues?'revision.html?file='+encodeURIComponent(file):'revision.html';
-  source.href=row?.url || sourceURL;
-  source.textContent=row ? 'PDF oficial · '+row.name : 'Repertorios definitivos del SCS';
-  fetch(row ? 'bancos/'+file : file)
-    .then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
-    .then(data=>{ if(currentCategory!==file) return;
-      const parsed=fromJSONBank(data);
-      if(!parsed.length || parsed.length!==data.length) throw Error();
-      QUESTIONS=parsed; shuffle(QUESTIONS); currentIdx=0; loadMastered(); render(); refreshExamPlan(); })
-    .catch(()=>{ if(currentCategory!==file)return; els.cookieOut.textContent='No se encontró el archivo '+file; loadMastered(); render(); refreshExamPlan(); });
-}
-
-// =================
-// Eventos de la UI
-// =================
-// Inicio → acciones de carga
-els.btnLoadJson?.addEventListener('click', ()=> els.fileJson.click());
-els.fileJson?.addEventListener('change', (e)=>{ const f=e.target.files?.[0]; if(!f){return;} currentCategory = f.name || 'subida.json'; loadFromJSONFile(f); });
-
-els.selCategory?.addEventListener('change', (e)=>{
-  if(els.manualMode?.checked){ currentCategory='manual'; els.cookieOut.textContent='Modo manual activo: el selector no carga JSON.'; refreshExamPlan(); return; }
-  QUESTIONS=[]; currentIdx=0; render(); refreshExamPlan();
-  source.href=sourceURL; source.textContent='Repertorios definitivos del SCS';
-  const file = e.target.value || '';
-  if(!file || file==='OTRO'){ currentCategory='personalizada'; loadMastered(); render(); refreshExamPlan(); return; }
-  currentCategory = file; fetchCategoryFile(file);
-});
-
+// —— Acciones UI ——
 els.btnParse.addEventListener('click', ()=>{
-  const v = els.selCategory?.value || '';
-  currentCategory = (els.manualMode?.checked || !v || v==='OTRO') ? 'manual' : v;
-  const blocksClassic = parseBlock(els.txtInput.value.trim());
-  if(blocksClassic.length===0){ els.cookieOut.textContent = 'No se detectaron preguntas con el formato esperado.'; refreshExamPlan(); return; }
-  const classic = blocksClassic.map(b=>({numero:b.id,pregunta:b.q,A:b.opts[0],B:b.opts[1],C:b.opts[2],D:b.opts[3],respuesta_correcta:b.correct}));
-  QUESTIONS = fromJSONBank(classic);
-  shuffle(QUESTIONS); currentIdx=0; loadMastered(); render(); refreshExamPlan();
+  const blocks = parseBlock(els.txtInput.value.trim());
+  if(blocks.length===0){ els.feedback.textContent = 'No se detectaron preguntas con el formato esperado.'; return; }
+  QUESTIONS = blocks; shuffle(QUESTIONS);
+  currentIdx = 0; render();
 });
 
 els.btnSample.addEventListener('click', ()=>{
-  els.manualMode.checked = true;
-  const sample = `1. En el art. 43 de la Constitución Española se dispone:
-A) Los poderes públicos mantendrán un régimen público de Seguridad Social...
-B) Los poderes públicos aseguran la protección social, económica y jurídica de la familia.
-C) Compete a los poderes públicos organizar y tutelar la salud pública...
-D) Se reconoce el derecho a la propiedad privada y a la herencia.
-Respuesta Correcta: C
-
-2. ¿En qué artículo de la Constitución Española se reconoce el derecho a la protección de la salud?
-A) Artículo 40 de la CE.
-B) Artículo 43 de la CE.
-C) Artículo 14 de la CE.
-D) Artículo 10 de la CE.
-Respuesta Correcta: B`;
+  const sample = `1. En el art. 43 de la Constitución Española se dispone:\nA) Los poderes públicos mantendrán un régimen público de Seguridad Social...\nB) Los poderes públicos aseguran la protección social, económica y jurídica de la familia.\nC) Compete a los poderes públicos organizar y tutelar la salud pública...\nD) Se reconoce el derecho a la propiedad privada y a la herencia.\nRespuesta Correcta: C\n\n2. ¿En qué artículo de la Constitución Española se reconoce el derecho a la protección de la salud?\nA) Artículo 40 de la CE.\nB) Artículo 43 de la CE.\nC) Artículo 14 de la CE.\nD) Artículo 10 de la CE.\nRespuesta Correcta: B\n\n3. La Constitución Española de 1978 consta de:\nA) 169 artículos, y se estructura en un Preámbulo, un Título Preliminar y 10 Títulos.\nB) 168 artículos, y se estructura en un Preámbulo, un Título Preliminar y 10 Capítulos.\nC) 170 artículos, y se estructura en un Preámbulo, un Título Preliminar y 10 Capítulos.\nD) 169 artículos, y se estructura en un Título Preliminar y 10 Capítulos.\nRespuesta Correcta: A`;
   els.txtInput.value = sample; els.btnParse.click();
 });
 
-// Inicio → empezar
-els.btnStartPractice.addEventListener('click', ()=>{ showScreen('quiz'); render(); });
-els.btnStartExam.addEventListener('click', startExam);
-
-// Quiz → interacciones
-els.btnCheck.addEventListener('click', check);
-els.btnNext.addEventListener('click', next);
-els.btnExplain.addEventListener('click', explain);
-els.chkIncludeMastered.addEventListener('change', ()=>updateStats());
-els.btnBackHome.addEventListener('click', ()=>{
-  if(examMode){ finishExam('user'); } else { showScreen('start'); }
+els.btnReset.addEventListener('click', ()=>{
+  mastered.clear(); persistMastered();
+  delCookie('scs_mastered');
+  els.cookieOut.textContent = '';
+  render();
 });
 
-// Progreso
-els.btnReset.addEventListener('click', ()=>{ mastered.clear(); delCookie(cookieKey()); els.cookieOut.textContent = ''; updateStats(); els.cookieOut.textContent = 'Progreso borrado para '+(currentCategory||'—'); });
-els.btnExport.addEventListener('click', ()=>{ els.cookieOut.textContent = document.cookie || '(sin cookies)'; });
+els.btnExport.addEventListener('click', ()=>{
+  els.cookieOut.textContent = document.cookie || '(sin cookies)';
+});
 
-// ==========================
-// Tests mínimos de regresión
-// ==========================
-// =====
+els.btnCheck.addEventListener('click', check);
+els.btnNext.addEventListener('click', next);
+els.chkIncludeMastered.addEventListener('change', ()=>render());
+
 // Init
-// =====
-showScreen('start');
-currentCategory = els.selCategory.value || 'personalizada';
 loadMastered();
 render();
-refreshExamPlan();
 </script>
 </body>
 </html>
