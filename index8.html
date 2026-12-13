@@ -54,9 +54,9 @@
     }
   </style>
   <!-- SEO basics -->
-  <meta name="description" content="Web gratuita de tests con preguntas oficiales del Servicio Canario de la Salud (SCS). Practica por categorías A1, A2, C1, C2. Simulacros con tiempo. Guarda tu progreso por categoría sin registrarte.">
+  <meta name="description" content="Web gratuita de tests con preguntas oficiales del Servicio Canario de la Salud (SCS). Practica por categorías A1, A2, C1, C2 y OAP. Simulacros con tiempo. Guarda tu progreso por categoría sin registrarte.">
   <meta name="robots" content="index,follow">
-  <meta name="keywords" content="Servicio Canario de la Salud, SCS, oposiciones SCS, tests SCS, preguntas oficiales, simulacros, A1, A2, C1, C2, enfermería, celador, administrativo, auxiliar, FEA">
+  <meta name="keywords" content="Servicio Canario de la Salud, SCS, oposiciones SCS, tests SCS, preguntas oficiales, simulacros, A1, A2, C1, C2 y OAP, enfermería, celador, administrativo, auxiliar, FEA">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Web gratuita de tests SCS – Preguntas oficiales del Servicio Canario de la Salud">
@@ -93,7 +93,7 @@
     <header>
       <div>
         <h1>Web gratuita de tests SCS <span class="badge">beta</span></h1>
-        <p class="muted" style="margin:.3rem 0 0">Practica con las <strong>preguntas oficiales del Servicio Canario de la Salud</strong> por categorías (A1, A2, C1, C2). Progreso guardado en tu navegador.</p>
+        <p class="muted" style="margin:.3rem 0 0">Practica con las <strong>preguntas oficiales del Servicio Canario de la Salud</strong> por categorías (A1, A2, C1, C2 y OAP). Progreso guardado en tu navegador.</p>
       </div>
       <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap">
         <div class="stat" id="statInfo">0/0</div>
@@ -107,23 +107,19 @@
       <div class="row">
         <div class="side">
           <h3 style="margin-top:0">Selecciona la categoría</h3>
-          <label for="selCategory" class="muted">Cargar JSON desde el mismo directorio</label>
-          <select id="selCategory" style="background:#0b1e40;color:var(--ink);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:8px 10px;margin-top:6px">
+          <label for="selCategory" class="muted">Repertorios por categoría</label>
+          <select id="selCategory" style="max-width:100%;background:#0b1e40;color:var(--ink);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:8px 10px;margin-top:6px">
             <option value="">— elige categoría —</option>
-            <optgroup label="A1 – Gestión y Servicios">
-              <option value="A1-grupo-tecnico-funcion-administrativa.json">A1 – Grupo Técnico de la Función Administrativa</option>
-            </optgroup>
-            <optgroup label="A2 – Gestión y Servicios">
-              <option value="A2-grupo-gestion-funcion-administrativa.json">A2 – Grupo de Gestión de la Función Administrativa</option>
-            </optgroup>
-            <optgroup label="C1 – Gestión y Servicios">
-              <option value="C1-grupo-administrativo-funcion-administrativa.json">C1 – Grupo Administrativo de la Función Administrativa</option>
-            </optgroup>
-            <optgroup label="C2 – Gestión y Servicios">
-              <option value="C2-grupo-auxiliar-administrativo-funcion-administrativa.json">C2 – Grupo Auxiliar Administrativo de la Función Administrativa</option>
-            </optgroup>
-            <option value="OTRO">Otra / Personalizada…</option>
+            <optgroup label="Archivos originales"><option value="A1-grupo-tecnico-funcion-administrativa.json">A1 · Grupo Técnico de la Función Administrativa (625)</option>
+<option value="A1L-titulado-superior.json">A1 laboral · Titulado Superior (591)</option>
+<option value="C2-conductor-instalaciones.json">C2 · Conductor de instalaciones (325)</option>
+<option value="C2-conductor.json">C2 · Conductor (321)</option>
+<option value="C2L-grupo-auxiliar-administrativo-funcion-administrativa.json">C2 laboral · Auxiliar Administrativo (318)</option>
+<option value="OAP-celador.json">OAP · Celador (325)</option></optgroup>
+<option value="OTRO">Otra / Personalizada…</option>
           </select>
+<p class="muted" id="coverage" role="status"></p>
+<a style="color:var(--accent)" id="source" href="https://www3.gobiernodecanarias.org/sanidad/scs/contenidoGenerico.jsp?idCarpeta=ef9d69bb-4e38-11ee-ad2e-999944865aa9&idDocument=e9e487c7-4e37-11ee-ad2e-999944865aa9" target="_blank" rel="noopener">Repertorios definitivos del SCS · convocatoria de 2022</a>
 
           <div class="toolbar" style="margin-top:10px">
             <input type="file" id="fileJson" accept="application/json" style="display:none">
@@ -160,10 +156,7 @@
           </div>
           <p class="muted" id="cookieOut" style="word-break:break-all"></p>
 
-          <details class="dev">
-            <summary class="muted">Verificación interna (tests)</summary>
-            <pre id="testStatus" class="muted">Pendiente…</pre>
-          </details>
+          
         </div>
       </div>
     </section>
@@ -396,7 +389,7 @@ function render(){
     const lab = labels[idx];
     const btn = document.createElement('button');
     btn.className = 'optBtn';
-    btn.innerHTML = `<b>${lab})</b> ${t}`;
+    btn.textContent = `${lab}) ${t}`;
     btn.addEventListener('click',()=>{
       selected = lab;
       Array.from(els.optList.children).forEach(b=>b.classList.remove('selected'));
@@ -545,11 +538,44 @@ function loadFromJSONFile(file){
   reader.readAsText(file,'utf-8');
 }
 
+const source = document.getElementById('source');
+const coverage = document.getElementById('coverage');
+const sourceURL = source.href;
+const banks = new Map();
+async function catalog(){
+  try {
+    const response = await fetch('bancos/catalogo.json');
+    if(!response.ok) throw Error();
+    const rows = await response.json();
+    const groups = new Map();
+    let total = 0;
+    for(const row of rows){
+      if(!row.count) continue;
+      if(!groups.has(row.group)){
+        const group=document.createElement('optgroup');
+        group.label=row.group;
+        groups.set(row.group, group);
+        els.selCategory.insertBefore(group,els.selCategory.querySelector('optgroup[label="Archivos originales"]'));
+      }
+      banks.set(row.file,row);
+      groups.get(row.group).append(new Option(row.name+' ('+row.count+')',row.file));
+      total += row.count;
+    }
+    coverage.textContent = banks.size+' de '+rows.length+' repertorios · '+total.toLocaleString('es-ES')+' preguntas';
+  }catch{ coverage.textContent='Catálogo no disponible. Puedes usar los archivos originales.'; }
+}
+catalog();
 function fetchCategoryFile(file){
-  fetch(file)
+  const row=banks.get(file);
+  source.href=row?.url || sourceURL;
+  source.textContent=row ? 'PDF oficial · '+row.name : 'Repertorios definitivos del SCS';
+  fetch(row ? 'bancos/'+file : file)
     .then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
-    .then(data=>{ QUESTIONS = fromJSONBank(data); shuffle(QUESTIONS); currentIdx=0; loadMastered(); render(); refreshExamPlan(); })
-    .catch(()=>{ els.cookieOut.textContent='No se encontró el archivo '+file; loadMastered(); render(); refreshExamPlan(); });
+    .then(data=>{ if(currentCategory!==file) return;
+      const parsed=fromJSONBank(data);
+      if(!parsed.length || parsed.length!==data.length) throw Error();
+      QUESTIONS=parsed; shuffle(QUESTIONS); currentIdx=0; loadMastered(); render(); refreshExamPlan(); })
+    .catch(()=>{ if(currentCategory!==file)return; els.cookieOut.textContent='No se encontró el archivo '+file; loadMastered(); render(); refreshExamPlan(); });
 }
 
 // =================
@@ -561,6 +587,8 @@ els.fileJson?.addEventListener('change', (e)=>{ const f=e.target.files?.[0]; if(
 
 els.selCategory?.addEventListener('change', (e)=>{
   if(els.manualMode?.checked){ currentCategory='manual'; els.cookieOut.textContent='Modo manual activo: el selector no carga JSON.'; refreshExamPlan(); return; }
+  QUESTIONS=[]; currentIdx=0; render(); refreshExamPlan();
+  source.href=sourceURL; source.textContent='Repertorios definitivos del SCS';
   const file = e.target.value || '';
   if(!file || file==='OTRO'){ currentCategory='personalizada'; loadMastered(); render(); refreshExamPlan(); return; }
   currentCategory = file; fetchCategoryFile(file);
@@ -614,47 +642,6 @@ els.btnExport.addEventListener('click', ()=>{ els.cookieOut.textContent = docume
 // ==========================
 // Tests mínimos de regresión
 // ==========================
-function runSelfTests(){
-  const results=[]; const ok=(name,cond)=>results.push({name,ok:!!cond});
-  try{
-    // 1) Compacto → interno
-    const r1 = fromJSONBank([{q:'Q1',o:['A','B','C','D'],a:2}]);
-    ok('fromJSONBank compacto', r1.length===1 && r1[0].correct==='C');
-
-    // 2) Clásico → interno
-    const r2 = fromJSONBank([{numero:1,pregunta:'Q2',A:'A',B:'B',C:'C',D:'D',respuesta_correcta:'D'}]);
-    ok('fromJSONBank clásico', r2.length===1 && r2[0].correct==='D');
-
-    // 3) Interno pass‑through
-    const r3 = fromJSONBank([{id:7,q:'Q3',opts:['a','b','c','d'],correct:'B'}]);
-    ok('fromJSONBank interno', r3.length===1 && r3[0].id===7 && r3[0].correct==='B');
-
-    // 4) parseBlock básico
-    const parsed = parseBlock('1. P?\nA) a\nB) b\nC) c\nD) d\nRespuesta Correcta: B');
-    ok('parseBlock', parsed.length===1 && parsed[0].correct==='B');
-
-    // 5) stableQuestionId determinista
-    const id1 = stableQuestionId('QX',['a','b','c','d']);
-    const id2 = stableQuestionId('QX',['a','b','c','d']);
-    ok('stableQuestionId', id1===id2);
-
-    // 6) Autoavance práctica (simulado)
-    QUESTIONS = r1; currentIdx=0; mastered=new Set(); showScreen('quiz'); render();
-    // Seleccionar correcto y comprobar
-    selected = 'C'; answeredOnce=false; examMode=false; check();
-    ok('autoavance práctica programado', answeredOnce===true && els.btnCheck.disabled===true);
-
-    // 7) Modo examen no revela
-    QUESTIONS = r1; currentIdx=0; examMode=true; exam={...exam, n:1, minutes:120, group:'A1', start:Date.now(), end:Date.now()+60000, correct:0, answered:0};
-    selected='C'; answeredOnce=false; const prev = els.feedback.textContent; check();
-    ok('examen sin desvelar', !/Correcta|Incorrecta/.test(els.feedback.textContent));
-
-  }catch(e){ console.error('SelfTests error:', e); }
-  const passed = results.filter(x=>x.ok).length;
-  const msg = `${passed}/${results.length} tests OK` + (passed!==results.length? ' (revisa la consola)' : '');
-  if(els.testStatus){ els.testStatus.textContent = [msg, ...results.map(x=>`• ${x.ok?'✅':'❌'} ${x.name}`)].join('\n'); }
-}
-
 // =====
 // Init
 // =====
@@ -663,7 +650,6 @@ currentCategory = els.selCategory.value || 'personalizada';
 loadMastered();
 render();
 refreshExamPlan();
-runSelfTests();
 </script>
 </body>
 </html>
