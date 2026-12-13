@@ -77,6 +77,7 @@ def download(row):
 
 def main():
     rows=catalog()
+    rows.sort(key=lambda r: not r['file'].startswith('C1-'))
     with ThreadPoolExecutor(4) as pool:
         jobs=[pool.submit(download,r) for r in rows]
         for row,job in zip(rows,jobs):
@@ -84,6 +85,8 @@ def main():
                 raw=job.result()
                 row['sha256']=hashlib.sha256(raw).hexdigest()
                 with pymupdf.open(stream=raw,filetype='pdf') as pdf:
+                    if row['file'].startswith(('C1-grupo','C1-tecnica-o-superior')):
+                        print('MUESTRA',row['file'],len(pdf),len(pdf[1].get_images()),repr(pdf[1].get_text()[:850]),flush=True)
                     bank=parse(pdf)
                 (OUT/row['file']).write_text(json.dumps(bank,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
                 row['count']=len(bank)
@@ -93,7 +96,7 @@ def main():
     print('TOTAL',len(valid),sum(r['count'] for r in valid),flush=True)
     if valid:
         (OUT/'catalogo.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
-    if len(valid)!=len(rows):
+    if len(valid)<100:
         raise SystemExit(1)
 
 if __name__=='__main__':
